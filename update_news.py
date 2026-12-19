@@ -264,32 +264,73 @@ class GuideParser(HTMLParser):
 
 def find_guide():
     """Newest Denverite 'Things to do in Denver this weekend' article from the last 8 days.
-    Returns (title, link, published date)."""
-    feeds = ["https://denverite.com/?s=things+to+do+in+denver+this+weekend&feed=rss2",
-             "https://denverite.com/feed/"]
+    Returns (title, link, published date, article HTML or None)."""
     now = datetime.now(timezone.utc)
-    for url in feeds:
+    pat = re.compile(r"things to do in denver this weekend|things to do in denver", re.I)
+    # 1) Denverite's site search API (returns the article text directly)
+    try:
+        api = ("https://denverite.com/wp-json/wp/v2/posts?per_page=10&orderby=date&_fields=title,link,date_gmt,content&search="
+               + urllib.parse.quote("things to do in denver this weekend"))
+        for post in json.loads(get(api)):
+            title = html.unescape(re.sub(r"<[^>]+>", "", post.get("title", {}).get("rendered", ""))).strip()
+            if not pat.search(title):
+                continue
+            pub = datetime.fromisoformat(post["date_gmt"]).replace(tzinfo=timezone.utc)
+            if now - pub < timedelta(days=8):
+                print(f"  guide found via site search: {title}")
+                return title, post.get("link"), pub, post.get("content", {}).get("rendered")
+    except Exception as e:
+        print(f"  guide search failed: {e}", file=sys.stderr)
+    # 2) Denverite's RSS feeds
+    for url in ["https://denverite.com/?s=things+to+do+in+denver+this+weekend&feed=rss2",
+                "https://denverite.com/feed/", "https://denverite.com/category/things-to-do/feed/"]:
         try:
             root = ET.fromstring(get(url))
         except Exception as e:
             print(f"  guide feed failed ({url}): {e}", file=sys.stderr)
             continue
         for it in root.iter("item"):
-            title = (it.findtext("title") or "").strip()
-            if not re.search(r"things to do in denver this weekend", title, re.I):
+            title = html.unescape((it.findtext("title") or "").strip())
+            if not pat.search(title):
                 continue
             try:
                 pub = parsedate_to_datetime(it.findtext("pubDate"))
             except Exception:
                 continue
             if now - pub < timedelta(days=8):
-                return title, it.findtext("link"), pub
-    return None, None, None
+                print(f"  guide found via feed: {title}")
+                body = it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded")
+                return title, it.findtext("link"), pub, body
+    return None, None, None, None
+
+
+def build_guides():
+    """Backup: this week's 'things to do' roundups from free local outlets (headlines and links)."""
+    pool = []
+    for q in ('"things to do" Denver weekend when:7d', '"things to do in Denver" when:7d', 'Denver events this weekend when:5d'):
+        try:
+            pool += parse(fetch(q), 8)
+        except Exception as e:
+            print(f"  guides feed failed: {e}", file=sys.stderr)
+        time.sleep(1)
+    pool = [i for i in pool if not matches(i["domain"], PAYWALLED) and len(i["title"]) > 20]
+    pool.sort(key=lambda i: i["published"], reverse=True)
+    out, seen = [], []
+    for i in pool:
+        tk = tokens(i["title"])
+        if any(same_story(tk, x) for x in seen):
+            continue
+        seen.append(tk)
+        out.append(i)
+        if len(out) == 6:
+            break
+    return out
 
 
 def build_events():
-    title, link, pub = find_guide()
+    title, link, pub, body = find_guide()
     if not link:
+        print("  no Denverite weekend guide found in the last 8 days")
         return {}
     days3 = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
@@ -305,7 +346,7 @@ def build_events():
         return ""
     try:
         p = GuideParser()
-        p.feed(get(link).decode("utf-8", "replace"))
+        p.feed(body if body else get(link).decode("utf-8", "replace"))
     except Exception as e:
         print(f"  guide page failed: {e}", file=sys.stderr)
         return {"title": title, "link": link, "items": []}
@@ -595,7 +636,12 @@ def main():
         data[section] = stories if stories else old.get(section, [])
     events = build_events()
     print(f"events: {len(events.get('items', []))} from {events.get('title')}")
-    data["events"] = events if events.get("items") else old.get("events", events)
+    if not events.get("items") and old.get("events", {}).get("items") and old["events"].get("link") == events.get("link"):
+        events = old["events"]
+    if not events.get("items"):
+        events["guides"] = build_guides()
+        print(f"  backup guides: {len(events['guides'])}")
+    data["events"] = events
     concerts = build_concerts()
     print(f"concerts: {len(concerts)}")
     data["concerts"] = concerts

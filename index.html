@@ -138,14 +138,13 @@ section{position:relative}
   <path d="M92 72 L95 67" stroke="currentColor" stroke-width="2.6"/>
   <path d="M92 62 C95 59 100 62 98 66 L95 67 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5"/>
 </g></symbol>
-<symbol id="skier" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="70" cy="22" r="9" fill="currentColor"/>
-  <path d="M66 32 L54 58 L70 72 L60 94"/>
-  <path d="M54 58 L42 70 L50 92"/>
-  <path d="M64 38 L82 50 L96 46"/><path d="M62 40 L46 50 L38 46"/>
-  <path d="M96 46 L104 92" stroke-width="2.2"/><path d="M38 46 L30 88" stroke-width="2.2"/>
-  <path d="M22 98 C40 100 70 104 100 98 C104 97 108 94 110 90" stroke-width="3.2"/>
-  <path d="M30 90 C46 92 66 94 86 90" stroke-width="3.2"/>
+<symbol id="skier" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="78" cy="26" r="10.5" fill="currentColor" stroke="none"/>
+  <path d="M68 42 C60 50 52 56 44 62" stroke-width="12"/>
+  <path d="M44 62 L68 72 L58 94" stroke-width="10"/>
+  <path d="M68 44 L88 58" stroke-width="7"/>
+  <path d="M88 58 L40 104" stroke-width="3.2"/>
+  <path d="M6 92 L104 110 Q114 112 116 103" stroke-width="5.5"/>
 </g></symbol>
 <symbol id="flake" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
   <g id="arm"><path d="M50 50 V8"/><path d="M50 22 L40 14 M50 22 L60 14 M50 34 L42 28 M50 34 L58 28"/></g>
@@ -832,6 +831,8 @@ function renderEvents(d){
   if (items.length) {
     html += `<div class="ev-cols"><div><ul class="ev"><h4><span class="badge free">Free</span> No ticket needed</h4>${free.map(line).join('') || '<li class="muted">Nothing free listed yet.</li>'}</ul></div>
       <div><ul class="ev"><h4><span class="badge paid">Tickets</span> Worth the price</h4>${paid.map(line).join('') || '<li class="muted">Nothing ticketed listed yet.</li>'}</ul></div></div>`;
+  } else if ((ev.guides || []).length) {
+    html += `<ul class="ev"><h4>This week’s event roundups</h4>` + ev.guides.map(g => `<li><a class="t" href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.title)}</a><div class="w">${esc(g.source)} · ${ago(g.published)}</div></li>`).join('') + '</ul>';
   } else {
     html += '<p class="muted">This week’s events arrive with the next delivery.</p>';
   }
@@ -854,9 +855,15 @@ function renderCostco(d){
   $('costco').innerHTML = html;
 }
 function renderShows(d){
-  const rr = (d.redrocks || []).filter(r => r.date >= TODAY).slice(0, 6);
+  // Shows that repeat on back-to-back nights (like Christmas in Color) become one line with a date range
+  const rr = [];
+  (d.redrocks || []).filter(r => r.date >= TODAY).forEach(r => {
+    const prev = rr.find(x => x.name === r.name && isoPlus(x.last, 1) >= r.date);
+    if (prev) prev.last = r.date; else rr.push({...r, last: r.date});
+  });
+  rr.splice(6);
   $('redrocks').innerHTML = (rr.length ? '<ul class="ev">' + rr.map(r => `<li><a class="t" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>
-      <div class="w">${prettyDate(r.date)}${r.support ? ' · with ' + esc(r.support) : ''}</div>${calLink({title: r.name + ' at Red Rocks', date: r.date, location: 'Red Rocks Amphitheatre, 18300 W Alameda Pkwy, Morrison, CO', details: r.url})}</li>`).join('') + '</ul>'
+      <div class="w">${prettyDate(r.date)}${r.last !== r.date ? ' – ' + prettyDate(r.last) : ''}${r.support ? ' · with ' + esc(r.support) : ''}</div>${calLink({title: r.name + ' at Red Rocks', date: r.date, location: 'Red Rocks Amphitheatre, 18300 W Alameda Pkwy, Morrison, CO', details: r.url})}</li>`).join('') + '</ul>'
       : '<p class="muted">The Red Rocks lineup arrives with the next delivery. Winter is quiet there; the big season runs spring through fall.</p>') +
     `<div class="btns"><a class="btn" href="https://www.redrocksonline.com/events/" target="_blank" rel="noopener">Full Red Rocks calendar</a></div>`;
   const al = (d.alerts || []).filter(a => a.date >= TODAY);

@@ -1,11 +1,11 @@
-name: Update news
+name: Deliver the Jenquirer
 
 on:
   schedule:
-    # Times are UTC. These land around 5:15 a.m. and 1:15 p.m. in Denver.
+    # 5:15 a.m. and 1:15 p.m. Denver time (MST). GitHub runs these a few minutes late sometimes.
     - cron: "15 12 * * *"
     - cron: "15 20 * * *"
-  workflow_dispatch:
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -18,16 +18,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch the news, events and deals
+      - name: Fetch the news, cases and events
         env:
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          GOODREADS_READ_RSS: ${{ secrets.GOODREADS_READ_RSS }}
+          GOODREADS_CURRENT_RSS: ${{ secrets.GOODREADS_CURRENT_RSS }}
         run: python scripts/update_news.py
-      - name: Save
+      - name: Save data.json
         run: |
-          git config user.name "Tuba Tribune Bot"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "jenquirer-bot"
+          git config user.email "jenquirer-bot@users.noreply.github.com"
           git add data.json
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Morning edition $(date -u +%Y-%m-%dT%H:%M)"
-          git pull --rebase
+          git diff --staged --quiet || git commit -m "Morning edition $(date -u +%F)"
           git push

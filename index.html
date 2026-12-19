@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tuba Tribune</title>
+<meta name="theme-color" content="#f4efe3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Tuba Tribune">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe3; --paper2:#ebe3d0; --ink:#1d1a16; --soft:#5a5246; --rule:#1d1a16;
+  --accent:#9b2c22; --icon:#b8862b; --hi:#e3c77d; --blue:#1f4e79;
+  --head:'Playfair Display',Georgia,serif; --body:'Libre Caslon Text',Georgia,serif; --label:'Oswald','Arial Narrow',sans-serif;
+}
+body.ski{ --accent:#1f5f8b; --icon:#5b93bd; --hi:#cfe3f1; }
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:var(--body);font-size:16px;line-height:1.5;overflow-x:clip;
+  background-image:radial-gradient(rgba(120,95,50,.06) 1px,transparent 1px);background-size:4px 4px}
+a{color:inherit}
+.page{max-width:1120px;margin:0 auto;padding:18px 18px 40px;position:relative}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- Masthead ---------- */
+.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--label);
+  text-transform:uppercase;letter-spacing:.08em;font-size:12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+.mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:10px 0 4px;position:relative}
+.mast .art{width:96px;height:112px;color:var(--ink)}
+.mast .art.l{justify-self:end}
+.mast .art.r{justify-self:start}
+.mast h1{margin:0;font-family:'Grenze Gotisch',var(--head);font-weight:700;font-size:clamp(44px,9vw,104px);line-height:.95;text-align:center;white-space:nowrap;position:relative;z-index:1}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-12px;width:7px;height:7px;border-radius:50%;background:#9cc3dd;opacity:.75;animation:snow linear infinite}
+@keyframes snow{to{transform:translate(18px,150px);opacity:0}}
+.tagline{text-align:center;font-style:italic;font-size:15px;margin:2px 0 8px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;border-top:3px double var(--rule);border-bottom:3px double var(--rule);
+  padding:6px 2px;font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.divider{display:block;width:100%;height:34px;margin:14px 0 10px;color:var(--ink)}
+
+/* ---------- Date reminders ---------- */
+#banner:empty{display:none}
+#banner{margin:12px 0 0;display:grid;gap:6px}
+.remind{display:flex;align-items:center;gap:12px;background:var(--hi);border:2px solid var(--ink);padding:9px 14px;font-family:var(--head);font-size:18px;line-height:1.3}
+.remind.today{background:var(--ink);color:var(--paper)}
+.remind .big{font-size:26px;line-height:1}
+.remind small{font-family:var(--body);font-size:14px;opacity:.85;display:block}
+.dates{list-style:none;margin:0;padding:0}
+.dates li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dotted #b9ae98;font-size:15px}
+.dates li b{font-family:var(--head)}
+.dates .n{font-family:var(--label);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+
+/* ---------- Layout ---------- */
+.row{display:grid;gap:26px;margin:18px 0}
+.r-main{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.r-half{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.r-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.col-rule>*+*{border-left:1px solid #b9ae98;padding-left:26px}
+section{position:relative}
+.kicker{font-family:var(--label);text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--accent);
+  display:flex;align-items:center;gap:7px;border-bottom:2px solid var(--rule);padding-bottom:4px;margin:0 0 10px}
+.kicker svg{width:20px;height:22px;color:var(--icon);flex:none}
+.banner{text-align:center;margin:28px 0 6px}
+.banner h2{font-family:'Grenze Gotisch',var(--head);font-size:clamp(32px,5vw,48px);margin:0;line-height:1}
+.banner p{margin:2px 0 0;font-style:italic;color:var(--soft)}
+.banner .icons{display:flex;justify-content:center;gap:10px;color:var(--icon);margin-bottom:2px}
+.banner .icons svg{width:24px;height:28px}
+.note{font-size:12.5px;color:var(--soft);font-style:italic;margin-top:8px}
+.muted{color:var(--soft)}
+.loading{color:var(--soft);font-style:italic}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--ink);padding:7px 11px;background:var(--paper);display:inline-block}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
+.badge{font-family:var(--label);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;padding:1px 6px;white-space:nowrap;display:inline-block}
+.badge.free{color:#2f6b3a}.badge.paid{color:var(--accent)}
+.cal{font-family:var(--label);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;color:var(--accent);margin-left:8px;white-space:nowrap}
+.cal:hover{text-decoration:underline}
+.sub-h{font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;margin:14px 0 4px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="tuba" viewBox="0 0 120 150"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 12 C38 20 44 30 46 48 L46 120 C46 136 76 136 76 120 L76 48 C78 30 92 20 108 12 Z" fill="#c9a24a" fill-opacity=".4"/>
+  <ellipse cx="65" cy="12" rx="43" ry="8" fill="#e3c77d"/>
+  <ellipse cx="65" cy="12" rx="35" ry="4.6"/>
+  <path d="M72 130 C80 140 96 138 96 124 V92" stroke-width="4.2"/>
+  <path d="M72 130 C80 140 96 138 96 124 V92" stroke="#e3c77d" stroke-width="1.4"/>
+  <path d="M52 44 C60 48 68 48 72 44" stroke-width="1.3"/>
+  <rect x="70" y="58" width="36" height="34" rx="3" fill="#f4efe3"/>
+  <path d="M79 58v34M88 58v34M97 58v34" stroke-width="1.4"/>
+  <path d="M79 58v-8M88 58v-8M97 58v-8"/>
+  <ellipse cx="79" cy="48" rx="3.4" ry="2" fill="currentColor"/><ellipse cx="88" cy="48" rx="3.4" ry="2" fill="currentColor"/><ellipse cx="97" cy="48" rx="3.4" ry="2" fill="currentColor"/>
+  <path d="M106 64 H110 C116 64 116 80 110 80 H106" stroke-width="2"/>
+  <path d="M80 92 v8 c0 5 7 5 7 0 v-8" stroke-width="2"/>
+  <path d="M46 72 H36 C28 72 28 88 36 88 H46" stroke-width="2.2"/>
+  <path d="M70 64 C58 60 46 52 36 46 L24 39"/>
+  <path d="M24 39 L18 36"/><path d="M11 31 C13 28 19 29 19 33 L18 36 Z" fill="currentColor"/>
+</g></symbol>
+<symbol id="euph" viewBox="0 0 120 150"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M78 7 C72 22 66 32 60 46 L56 114 C54 132 80 134 80 116 L80 56 C86 46 100 38 114 33 Z" fill="#c9a24a" fill-opacity=".4"/>
+  <ellipse cx="96" cy="20" rx="22" ry="6.5" transform="rotate(35 96 20)" fill="#e3c77d"/>
+  <ellipse cx="96" cy="20" rx="17" ry="3.6" transform="rotate(35 96 20)"/>
+  <rect x="62" y="62" width="34" height="28" rx="3" fill="#f4efe3"/>
+  <path d="M69 62v28M76 62v28M83 62v28M90 62v28" stroke-width="1.3"/>
+  <path d="M69 62v-7M76 62v-7M83 62v-7M90 62v-7"/>
+  <ellipse cx="69" cy="53" rx="2.8" ry="1.8" fill="currentColor"/><ellipse cx="76" cy="53" rx="2.8" ry="1.8" fill="currentColor"/><ellipse cx="83" cy="53" rx="2.8" ry="1.8" fill="currentColor"/><ellipse cx="90" cy="53" rx="2.8" ry="1.8" fill="currentColor"/>
+  <path d="M72 90 v10 c0 5 7 5 7 0 v-10M86 90 v14 c0 5 7 5 7 0 v-14" stroke-width="1.8"/>
+  <path d="M57 78 H47 C40 78 40 92 47 92 H57" stroke-width="2"/>
+  <path d="M62 68 C50 64 40 56 30 48 L19 40"/>
+  <path d="M19 40 L14 37"/><path d="M7 32 C9 29 15 30 15 34 L14 37 Z" fill="currentColor"/>
+</g></symbol>
+<symbol id="sousa" viewBox="0 0 160 160"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- main body loop (worn around the player) -->
+  <ellipse cx="64" cy="108" rx="46" ry="42" stroke="currentColor" stroke-width="9"/>
+  <ellipse cx="64" cy="108" rx="46" ry="42" stroke="#e3c77d" stroke-width="4.5"/>
+  <!-- bell neck rising off the top of the loop, then the big forward-facing bell -->
+  <path d="M54 70 C52 54 60 42 74 36 C92 28 112 14 128 6 L128 72 C112 64 96 58 84 60 C76 62 72 68 72 72 Z" fill="#e3c77d" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M60 64 C62 52 70 46 80 42" stroke="currentColor" stroke-width="1.3" opacity=".6"/>
+  <ellipse cx="129" cy="39" rx="9" ry="33" fill="#c9a24a" stroke="currentColor" stroke-width="2.6"/>
+  <ellipse cx="130" cy="39" rx="4.5" ry="26" fill="#8a6420" fill-opacity=".35" stroke="currentColor" stroke-width="1.3"/>
+  <!-- valves at the front, waist height -->
+  <rect x="94" y="104" width="26" height="24" rx="3" fill="#f4efe3" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M101 104v24M107 104v24M113 104v24" stroke="currentColor" stroke-width="1.3"/>
+  <path d="M101 104v-7M107 104v-7M113 104v-7" stroke="currentColor" stroke-width="2.4"/>
+  <g fill="currentColor"><ellipse cx="101" cy="96" rx="3" ry="1.8"/><ellipse cx="107" cy="96" rx="3" ry="1.8"/><ellipse cx="113" cy="96" rx="3" ry="1.8"/></g>
+  <path d="M100 128 v7 c0 5 7 5 7 0 v-7" stroke="currentColor" stroke-width="2"/>
+  <!-- gooseneck up to the mouthpiece -->
+  <path d="M96 110 C84 106 80 94 84 84 C86 78 90 76 92 72" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M92 72 L95 67" stroke="currentColor" stroke-width="2.6"/>
+  <path d="M92 62 C95 59 100 62 98 66 L95 67 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5"/>
+</g></symbol>
+<symbol id="skier" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="70" cy="22" r="9" fill="currentColor"/>
+  <path d="M66 32 L54 58 L70 72 L60 94"/>
+  <path d="M54 58 L42 70 L50 92"/>
+  <path d="M64 38 L82 50 L96 46"/><path d="M62 40 L46 50 L38 46"/>
+  <path d="M96 46 L104 92" stroke-width="2.2"/><path d="M38 46 L30 88" stroke-width="2.2"/>
+  <path d="M22 98 C40 100 70 104 100 98 C104 97 108 94 110 90" stroke-width="3.2"/>
+  <path d="M30 90 C46 92 66 94 86 90" stroke-width="3.2"/>
+</g></symbol>
+<symbol id="flake" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+  <g id="arm"><path d="M50 50 V8"/><path d="M50 22 L40 14 M50 22 L60 14 M50 34 L42 28 M50 34 L58 28"/></g>
+  <use href="#arm" transform="rotate(60 50 50)"/><use href="#arm" transform="rotate(120 50 50)"/><use href="#arm" transform="rotate(180 50 50)"/><use href="#arm" transform="rotate(240 50 50)"/><use href="#arm" transform="rotate(300 50 50)"/>
+</g></symbol>
+<symbol id="peaks" viewBox="0 0 160 100"><g stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+  <path d="M4 96 L56 20 L84 58 L106 30 L156 96 Z" fill="#c9d9e6"/>
+  <path d="M42 40 L56 20 L70 40 L62 36 L56 44 L49 36 Z" fill="#fff"/>
+  <path d="M96 44 L106 30 L118 46 L111 43 L106 50 L101 43 Z" fill="#fff"/>
+  <path d="M24 96 L34 80 L44 96" fill="#2f5d50"/><path d="M128 96 L138 78 L148 96" fill="#2f5d50"/>
+</g></symbol>
+<symbol id="tree" viewBox="0 0 60 80"><g stroke="currentColor" stroke-width="3" stroke-linejoin="round" fill="#2f5d50"><path d="M30 4 L14 30 H22 L8 52 H20 L4 72 H56 L40 52 H52 L38 30 H46 Z"/><path d="M26 72 V80 H34 V72" fill="#6b4a2b"/></g></symbol>
+</defs></svg>
+
+<div class="page">
+  <div class="topline">
+    <span>Denver, Colorado</span>
+    <span class="hide-sm" id="tl-mid">Frank's Edition · Printed with Love</span>
+    <span id="tl-wx">Denver —°</span>
+  </div>
+
+  <style>
+  @media (max-width:520px){ .mast{grid-template-columns:auto 1fr auto;gap:2px} .mast .art{width:38px;height:46px} .mast h1{font-size:11vw;white-space:normal} .topline .hide-sm{display:none} }
+  </style>
+  <header class="mast">
+    <span class="snow" id="snow"></span>
+    <svg class="art l" id="art-l"></svg>
+    <h1>The Tuba Tribune</h1>
+    <svg class="art r" id="art-r"></svg>
+  </header>
+  <div class="tagline" id="tagline">“All the News That’s Fit to Blow”</div>
+  <div class="dateline">
+    <span id="dl-vol">Vol. I · No. 1</span>
+    <span id="dl-date"></span>
+    <span id="dl-ed">Denver Edition · Free of Charge</span>
+  </div>
+  <div id="banner"></div>
+
+  <!-- ===== THIS WEEK (Google Calendar) + NEXT DRILL ===== -->
+  <style>
+  .weekbar{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:18px;margin:14px 0 4px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+  .wk-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+  .wk-head .kicker{border:0;margin:0;padding:0}
+  .wk-head .st{font-size:12.5px;color:var(--soft);font-style:italic}
+  .wk-head button,.drill button{font-family:var(--label);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);background:var(--paper);padding:5px 9px;cursor:pointer;min-height:32px}
+  .wk-head button:hover,.drill button:hover{background:var(--ink);color:var(--paper)}
+  .wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid #b9ae98}
+  .wk>div{padding:5px 6px;min-height:74px;font-size:12.5px;line-height:1.3}
+  .wk>div+div{border-left:1px solid #d6ccb6}
+  .wk .dh{font-family:var(--label);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:3px}
+  .wk .today{background:var(--hi)}
+  .wk .today .dh{color:var(--ink);font-weight:600}
+  .wk .past{opacity:.5}
+  .wk .e{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid var(--c,var(--accent));padding-left:4px;margin:2px 0}
+  .wk .e b{font-weight:700}
+  .wk .more{color:var(--soft);font-style:italic}
+  .drill{border:2px solid var(--ink);padding:8px 10px;text-align:center;background:var(--paper)}
+  .drill .lbl{font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:11.5px;color:var(--accent)}
+  .drill .big{font-family:var(--head);font-weight:900;font-size:34px;line-height:1.05}
+  .drill .when{font-size:13px}
+  .drill .src{font-size:11.5px;color:var(--soft);font-style:italic}
+  .drill details{margin-top:6px;font-size:12.5px;text-align:left}
+  .drill summary{cursor:pointer;font-family:var(--label);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+  .drill input{font-size:16px;width:100%;padding:4px;margin:3px 0;border:1.5px solid var(--ink);background:var(--paper);font-family:var(--body)}
+  @media (max-width:760px){
+    .weekbar{grid-template-columns:1fr}
+    .wk{grid-template-columns:1fr}
+    .wk>div{min-height:0;display:grid;grid-template-columns:62px 1fr;gap:6px;padding:4px 6px}
+    .wk>div+div{border-left:0;border-top:1px solid #d6ccb6}
+    .wk .dh{margin:0}
+    .wk .empty{display:none}
+  }
+  </style>
+  <section class="weekbar" aria-label="This week">
+    <div>
+      <div class="wk-head"><h2 class="kicker"><svg class="k"></svg>This Week</h2><span class="st" id="wk-status"></span><button id="wk-btn" hidden>Connect Google Calendar</button></div>
+      <div class="wk" id="wk"></div>
+    </div>
+    <div class="drill" id="drill"></div>
+  </section>
+
+  <!-- ===== DENVER NEWS & WEATHER ===== -->
+  <style>
+  .lead h3{font-family:var(--head);font-weight:900;font-size:clamp(26px,3.6vw,38px);line-height:1.08;margin:4px 0 6px}
+  .lead h3 a,.stories a{text-decoration:none}
+  .lead h3 a:hover,.stories a:hover{text-decoration:underline}
+  .meta{font-family:var(--label);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--soft)}
+  .stories{list-style:none;margin:12px 0 0;padding:0;columns:2;column-gap:26px;column-rule:1px solid #cfc5ae}
+  .stories li{break-inside:avoid;padding:0 0 11px;margin:0 0 11px;border-bottom:1px solid #d6ccb6}
+  .stories li a{font-family:var(--head);font-weight:700;font-size:17.5px;line-height:1.22;display:block;margin-bottom:3px}
+  .stories.one{columns:1}
+  .wx-now{display:flex;align-items:center;gap:12px;margin:2px 0 8px}
+  .wx-now .big{font-family:var(--head);font-weight:900;font-size:60px;line-height:1}
+  .wx-now .icon{font-size:40px}
+  .wx-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .wx-days.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wx-days>div{padding:6px 2px;font-size:13px}
+  .wx-days>div+div{border-left:1px dotted #a99d85}
+  .wx-days .d{font-family:var(--label);text-transform:uppercase;letter-spacing:.06em;font-size:11.5px}
+  .wx-days .i{font-size:20px;line-height:1.3}
+  .wx-sun{font-size:13px;margin-top:6px;color:var(--soft)}
+  </style>
+  <div class="row r-main col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Denver News</h2>
+      <div id="denver-news"><p class="loading">Warming up the presses…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Denver Weather</h2>
+      <div id="den-wx"><p class="loading">Checking the sky…</p></div>
+      <h2 class="kicker" style="margin-top:22px"><svg class="k"></svg>Dates to Remember</h2>
+      <ul class="dates" id="dates"></ul>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== SKI REPORT ===== -->
+  <style>
+  .bestbet{background:var(--ink);color:var(--paper);padding:8px 12px;font-family:var(--head);font-size:17px;margin:0 0 14px}
+  .bestbet b{color:var(--hi)}
+  .passes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+  .pass h3{font-family:var(--label);text-transform:uppercase;letter-spacing:.14em;font-size:15px;margin:0 0 6px;padding:4px 8px;color:var(--paper);display:inline-block}
+  .pass.ikon h3{background:#1d1a16}.pass.epic h3{background:var(--blue)}
+  table.ski{width:100%;border-collapse:collapse;font-size:14px}
+  table.ski th{font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:11px;text-align:right;color:var(--soft);border-bottom:1px solid var(--rule);padding:3px 4px}
+  table.ski th:first-child{text-align:left}
+  table.ski td{padding:6px 4px;border-bottom:1px dotted #b9ae98;text-align:right;white-space:nowrap}
+  table.ski td:first-child{text-align:left;white-space:normal}
+  table.ski td.mtn a{font-family:var(--head);font-weight:700;font-size:15.5px;text-decoration:none}
+  table.ski .sub{display:block;font-size:11.5px;color:var(--soft)}
+  table.ski .pow{background:var(--hi);font-weight:700}
+  .tag{font-family:var(--label);font-size:10px;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;padding:0 4px;margin-left:4px;color:var(--accent);white-space:nowrap}
+  </style>
+  <section id="ski-sec">
+    <div class="banner"><div class="icons i3"></div><h2>The Ski Report</h2><p>New snow at Frank’s Ikon and Epic mountains</p></div>
+    <div id="ski"><p class="loading">Reading the snow stakes…</p></div>
+  </section>
+
+  <svg class="divider" id="ski-div"></svg>
+
+  <!-- ===== OUT & ABOUT ===== -->
+  <style>
+  .ev{list-style:none;margin:0;padding:0}
+  .ev li{padding:8px 0;border-bottom:1px dotted #b9ae98}
+  .ev li a.t{font-family:var(--head);font-weight:700;font-size:16.5px;line-height:1.25;text-decoration:none}
+  .ev li a.t:hover{text-decoration:underline}
+  .ev .w{font-size:13.5px;color:var(--soft)}
+  .ev h4{font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;margin:14px 0 0;display:flex;gap:8px;align-items:center}
+  .ev-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+  .resto{background:var(--paper2);border:1px solid #cdbf9f;padding:16px 18px}
+  .resto .name{font-family:var(--head);font-weight:900;font-size:clamp(26px,3vw,34px);line-height:1.05;margin:2px 0 4px}
+  .resto .hood{font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;color:var(--accent)}
+  .resto p{margin:8px 0}
+  .why{font-style:italic}
+  @media (max-width:640px){ .ev-cols{grid-template-columns:1fr} }
+  </style>
+  <div class="banner"><div class="icons i5"></div><h2>Out &amp; About</h2><p>Things to do, places to eat, people to meet</p></div>
+  <div class="row r-main col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Things to Do This Week</h2>
+      <div id="events"><p class="loading">Checking the calendar…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Restaurant of the Day</h2>
+      <div id="resto"></div>
+    </section>
+  </div>
+  <div class="row r-half col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Up Next at Red Rocks</h2>
+      <div id="redrocks"><p class="loading">Checking the rocks…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Favorite Bands Coming to Colorado</h2>
+      <div id="alerts"><p class="loading">Scanning tour dates…</p></div>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== MUSIC ===== -->
+  <style>
+  .artist{background:var(--paper2);border:1px solid #cdbf9f;padding:16px 18px 14px;position:relative;overflow:hidden}
+  .artist .name{font-family:var(--head);font-weight:900;font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:2px 0}
+  .artist .style{font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;color:var(--accent)}
+  .artist p{margin:8px 0}
+  .because{font-style:italic;color:var(--soft)}
+  .watermark{position:absolute;right:-6px;bottom:-10px;width:150px;height:180px;color:var(--ink);opacity:.06;pointer-events:none}
+  .history ul{list-style:none;margin:0;padding:0}
+  .history li{padding:7px 0;border-bottom:1px dotted #b9ae98;font-size:15px}
+  .history li b{font-family:var(--head);font-weight:900;font-size:17px;margin-right:6px}
+  .history h4{font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:12px;margin:12px 0 2px;color:var(--soft)}
+  .factbox{border:2px solid var(--ink);padding:12px 14px;background:var(--paper)}
+  .factbox p{margin:0;font-size:16.5px}
+  .dropcap::first-letter{font-family:var(--head);font-weight:900;font-size:2.6em;float:left;line-height:.85;margin:4px 6px 0 0}
+  .exercise h3{font-family:var(--head);font-weight:900;font-size:24px;margin:0 0 4px}
+  </style>
+  <div class="banner"><div class="icons i5"></div><h2>The Oompah Pages</h2><p>Music news you can tap your foot to</p></div>
+  <div class="row r-main col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>New Artist of the Day</h2>
+      <div id="artist"></div>
+    </section>
+    <section class="history">
+      <h2 class="kicker"><svg class="k"></svg>This Day in Music History</h2>
+      <div id="history"><p class="loading">Flipping through the record crates…</p></div>
+    </section>
+  </div>
+  <div class="row r-3 col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Tuba Fact of the Day</h2>
+      <div class="factbox"><p class="dropcap" id="tuba-fact"></p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Music Fact of the Day</h2>
+      <div class="factbox"><p class="dropcap" id="music-fact"></p></div>
+    </section>
+    <section class="exercise">
+      <h2 class="kicker"><svg class="k"></svg>Today’s Practice Room</h2>
+      <div id="exercise"></div>
+    </section>
+  </div>
+  <style>
+  .nola-box{background:#2b1d3a;color:#f4efe3;padding:14px 16px}
+  .nola-box .kicker{color:#e3c77d;border-color:#e3c77d}
+  .nola-box a{color:#f4efe3}
+  .wwoz{width:100%;font-family:var(--label);font-size:16px;letter-spacing:.08em;text-transform:uppercase;background:#e3c77d;color:#1d1a16;border:0;padding:12px;cursor:pointer;min-height:44px}
+  .wwoz:hover{background:#f0d58c}
+  .count{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+  .count>div{border:1px solid rgba(244,239,227,.45);padding:8px;text-align:center}
+  .count .cal{font-size:10.5px;white-space:normal}
+  .count b{display:block;font-family:var(--head);font-size:30px;line-height:1;color:#e3c77d}
+  .count span{font-family:var(--label);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+  .nola-news{list-style:none;margin:0;padding:0}
+  .nola-news li{padding:6px 0;border-top:1px dotted rgba(244,239,227,.4);font-size:14.5px}
+  .streak{font-family:var(--head);font-weight:900;font-size:34px;line-height:1}
+  .dots{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin:10px 0}
+  .dots i{aspect-ratio:1;border:1.5px solid var(--ink);display:block}
+  .dots i.on{background:var(--accent);border-color:var(--accent)}
+  .log{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+  .log input{width:78px;font-size:16px;padding:8px;border:1.5px solid var(--ink);background:var(--paper);font-family:var(--body)}
+  .log button{font-family:var(--label);font-size:13px;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);padding:9px 12px;cursor:pointer;min-height:44px}
+  .log button.alt{background:var(--paper);color:var(--ink)}
+  .gig{padding:8px 0;border-bottom:1px dotted #b9ae98}
+  .gig b{font-family:var(--head);font-size:17px}
+  </style>
+  <div class="row r-3 col-rule">
+    <section class="nola-box">
+      <h2 class="kicker"><svg class="k"></svg>New Orleans Corner</h2>
+      <button class="wwoz" id="wwoz-btn">▶ Listen live: WWOZ 90.7</button>
+      <audio id="wwoz-audio" preload="none"></audio>
+      <div style="font-size:13px;margin-top:6px">New Orleans jazz &amp; heritage radio. <a href="https://www.wwoz.org" target="_blank" rel="noopener">Open WWOZ.org</a></div>
+      <div class="count" id="nola-count"></div>
+      <ul class="nola-news" id="nola-news"></ul>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Practice Log</h2>
+      <div id="practice"></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Frank’s Gig Calendar</h2>
+      <div id="gigs"></div>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== MEMORY / TIP / WISDOM / BOOK ===== -->
+  <style>
+  .polaroid{background:#fff;padding:12px 12px 16px;box-shadow:0 3px 10px rgba(0,0,0,.18);transform:rotate(-1.4deg);max-width:420px;margin:6px auto 0;position:relative}
+  .polaroid img{display:block;width:100%;max-height:420px;object-fit:cover;background:#ddd}
+  .polaroid .cap{font-family:'Grenze Gotisch',var(--head);font-size:22px;text-align:center;margin-top:8px;line-height:1.1}
+  .polaroid .when{text-align:center;font-family:var(--label);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+  .polaroid.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:260px;text-align:center;color:var(--soft)}
+  .polaroid.empty svg{width:70px;height:88px;color:var(--icon);margin-bottom:8px}
+  .tape{position:absolute;top:-10px;left:50%;width:90px;height:22px;margin-left:-45px;background:rgba(227,199,125,.7);transform:rotate(2deg)}
+  .tip{font-family:var(--head);font-size:21px;line-height:1.3;font-weight:700;font-style:italic;margin:0}
+  .quote{font-family:var(--head);font-size:20px;line-height:1.35;font-style:italic;margin:0}
+  .quote+.who{font-family:var(--label);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+  .book{display:flex;gap:14px}
+  .cover{flex:0 0 100px;height:150px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font-family:var(--head);font-weight:700;font-size:13px;box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+  .cover img{width:100%;height:100%;object-fit:cover}
+  .cover.has-img{padding:0;background:#ccc}
+  .book h3{font-family:var(--head);font-weight:900;font-size:20px;line-height:1.15;margin:0}
+  .book .by{font-style:italic;margin:2px 0 6px}
+  .book p{margin:0;font-size:15px}
+  </style>
+  <div class="row r-3 col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Memory of the Day</h2>
+      <div id="memory"><p class="loading">Opening the photo album…</p></div>
+    </section>
+    <section>
+      <div id="tip-wrap">
+        <h2 class="kicker"><svg class="k"></svg>Ski Tip of the Day</h2>
+        <p class="tip" id="ski-tip"></p>
+      </div>
+      <h2 class="kicker" style="margin-top:22px"><svg class="k"></svg><span id="wisdom-head">Words of Wisdom</span></h2>
+      <p class="quote" id="wisdom"></p><div class="who" id="wisdom-who"></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Book of the Week</h2>
+      <div id="book"></div>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== AROUND THE HOUSE ===== -->
+  <style>
+  .handy h3{font-family:var(--head);font-weight:900;font-size:26px;margin:0 0 6px}
+  .handy p{font-size:17px;margin:0}
+  .checklist{list-style:none;margin:0;padding:0}
+  .checklist li{padding:8px 0 8px 28px;border-bottom:1px dotted #b9ae98;position:relative}
+  .checklist li::before{content:"";position:absolute;left:0;top:11px;width:15px;height:15px;border:1.8px solid var(--ink)}
+  </style>
+  <div class="banner"><div class="icons i3"></div><h2>Around the House</h2><p>For the handiest man in Denver</p></div>
+  <div class="row r-main col-rule">
+    <section class="handy">
+      <h2 class="kicker"><svg class="k"></svg>Handyman Tip of the Day</h2>
+      <div id="handy"></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg><span id="month-h">This Month Around the House</span></h2>
+      <ul class="checklist" id="month-list"></ul>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== COSTCO ===== -->
+  <style>
+  .exec{border:2px solid var(--ink);padding:12px 14px;text-align:center;background:var(--paper)}
+  .exec .big{font-family:var(--head);font-weight:900;font-size:30px;line-height:1.1}
+  .exec .lbl{font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--accent)}
+  .verdict{background:var(--hi);padding:8px 12px;font-family:var(--head);font-size:17px;margin:0 0 10px;border-left:5px solid var(--ink)}
+  </style>
+  <div class="banner"><div class="icons i3"></div><h2>Costco Corner</h2><p>Is it a Costco week? Here’s what to know</p></div>
+  <div class="row r-3 col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Deals This Week</h2>
+      <div id="costco"><p class="loading">Pushing a giant cart…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Costco Tip of the Day</h2>
+      <div class="factbox"><p class="dropcap" id="costco-tip"></p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Executive Member Hour</h2>
+      <div class="exec" id="exec"></div>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== TINY DESK ===== -->
+  <style>
+  .td{position:relative;aspect-ratio:16/9;background:#000;border:2px solid var(--ink);cursor:pointer;overflow:hidden}
+  .td img,.td iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+  .td .play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(29,26,22,.85);border:3px solid #f4efe3}
+  .td .play::after{content:"";position:absolute;left:28px;top:20px;border-left:22px solid #f4efe3;border-top:15px solid transparent;border-bottom:15px solid transparent}
+  .td-title{font-family:var(--head);font-weight:900;font-size:22px;line-height:1.2;margin:8px 0 2px}
+  </style>
+  <div class="row r-main col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>The Latest Tiny Desk</h2>
+      <div id="tinydesk"><p class="loading">Clearing off the desk…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Recent Tiny Desks</h2>
+      <ul class="ev" id="tinydesk-more"></ul>
+      <div class="btns"><a class="btn" href="https://www.npr.org/series/tiny-desk-concerts/" target="_blank" rel="noopener">All Tiny Desk concerts</a></div>
+    </section>
+  </div>
+
+  <svg class="divider"></svg>
+
+  <!-- ===== BACK EAST ===== -->
+  <div class="banner"><h2>Back East</h2><p>News and weather from Rutherford and North Jersey</p></div>
+  <div class="row r-main col-rule">
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Rutherford &amp; Bergen County</h2>
+      <div id="nj-news"><p class="loading">Calling home…</p></div>
+    </section>
+    <section>
+      <h2 class="kicker"><svg class="k"></svg>Rutherford Weather</h2>
+      <div id="nj-wx"><p class="loading">Checking the sky…</p></div>
+    </section>
+  </div>
+
+  <style>
+  .parade{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin:30px 0 6px;color:var(--icon)}
+  .parade svg{width:32px;height:38px}
+  .parade svg:nth-child(odd){transform:translateY(-4px) rotate(-6deg)}
+  .parade svg:nth-child(even){transform:translateY(2px) rotate(6deg)}
+  footer{border-top:3px double var(--rule);padding-top:8px;text-align:center;font-size:13px;color:var(--soft)}
+  @media (max-width:860px){
+    .r-main,.r-3,.r-half,.passes{grid-template-columns:minmax(0,1fr)}
+    .col-rule>*+*{border-left:0;padding-left:0;border-top:1px solid #b9ae98;padding-top:18px}
+    .stories{columns:1}
+  }
+  @media (max-width:420px){ .page{padding:12px} table.ski{font-size:13px} table.ski td{padding:6px 2px} }
+  </style>
+  <style>
+  .tiktok{display:block;max-width:520px;margin:34px auto 0;text-align:center;text-decoration:none;background:var(--ink);color:var(--paper);padding:16px 20px;font-family:var(--head);font-size:22px;border:3px double var(--paper);outline:2px solid var(--ink)}
+  .tiktok small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--hi);margin-top:2px}
+  .tiktok:hover{background:var(--accent)}
+  </style>
+  <a class="tiktok" id="tiktok" href="#" target="_blank" rel="noopener" hidden>🎬 Frank’s TikTok Collection<small>A whole bunch of videos Jenna picked out for you</small></a>
+  <div class="parade" id="parade"></div>
+  <footer>
+    <div>The Tuba Tribune · Delivered fresh twice daily to Frank, from Jenna</div>
+    <div id="updated" class="muted"></div>
+  </footer>
+</div>
+
+<style>
+#wrap{position:fixed;inset:0;z-index:50;overflow:hidden;cursor:pointer}
+#wrap .half{position:absolute;top:0;bottom:0;width:50.5%;background-color:#7d1a14;transition:transform 1.3s cubic-bezier(.6,-.1,.7,.4)}
+#wrap .half.l{left:0}#wrap .half.r{right:0}
+#wrap .ribbon-v{position:absolute;top:0;bottom:0;width:46px;background:linear-gradient(90deg,#b8862b,#f0d58c 45%,#b8862b);box-shadow:0 0 8px rgba(0,0,0,.35)}
+#wrap .half.l .ribbon-v{right:-23px}#wrap .half.r .ribbon-v{left:-23px}
+#wrap .ribbon-h{position:absolute;left:0;right:0;top:calc(50% - 23px);height:46px;background:linear-gradient(180deg,#b8862b,#f0d58c 45%,#b8862b);box-shadow:0 0 8px rgba(0,0,0,.35)}
+#wrap .bow{position:absolute;left:50%;top:50%;width:230px;height:150px;margin:-108px 0 0 -115px;z-index:3;transition:opacity .5s}
+#wrap .gtag{position:absolute;left:50%;top:50%;margin:42px 0 0 18px;z-index:4;width:200px;background:#fbf6e6;color:#1d1a16;padding:16px 18px 14px 26px;
+  clip-path:polygon(14% 0,100% 0,100% 100%,14% 100%,0 50%);box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:var(--head);transition:opacity .4s;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(8deg)}50%{transform:rotate(3deg)}}
+#wrap .gtag .hole{position:absolute;left:12px;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:#7d1a14}
+#wrap .gtag div{font-size:22px;line-height:1.35}
+#wrap .gtag span{font-family:'Grenze Gotisch',var(--head);font-size:27px}
+#wrap .hint{position:absolute;left:0;right:0;bottom:7%;text-align:center;color:#fbf6e6;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:15px;text-shadow:0 1px 4px rgba(0,0,0,.6);z-index:4;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+#wrap.open .half.l{transform:translateX(-105%) rotate(-8deg)}
+#wrap.open .half.r{transform:translateX(105%) rotate(8deg)}
+#wrap.open .bow,#wrap.open .gtag,#wrap.open .hint{opacity:0}
+.confetti{position:fixed;top:-40px;z-index:60;pointer-events:none;font-size:26px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media (max-width:520px){ #wrap .gtag{margin:70px 0 0 -100px} #wrap .bow{transform:scale(.8)} }
+</style>
+
+<script src="content.js"></script>
+<script src="dates.js"></script>
+<script src="gigs.js"></script>
+<script>
+{
+/* ================= Settings ================= */
+const MEMORY_REPO = 'thecolefamily/frank-memories';      // GitHub repo for Memory of the Day photos
+const REVEAL_ENDS = Date.UTC(2026, 11, 26, 7, 0, 0);      // midnight Dec 26 in Denver: no wrapping paper after Christmas Day
+const FIRST_ISSUE = '2026-12-18';
+const BOOK_WEEK_START = '2026-12-14';                     // a Monday; the book changes every Monday
+const TIKTOK_URL = '';                                     // paste the TikTok collection link between the quotes
+const JAZZ_FEST = {start: '2027-04-22', end: '2027-05-02'};  // update each year when the dates are announced
+const GOOGLE_CLIENT_ID = '';                               // from Google Cloud (see the setup steps); leave blank until then
+const DRILL_WORDS = /\bdrill\b|\bMUTA\b|battle assembly|\bIDT\b/i;   // how drill events are recognized on his calendar
+const WWOZ_STREAM = 'https://wwoz-sc.streamguys1.com/wwoz-hi.mp3';
+
+/* ================= Helpers ================= */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc = encodeURIComponent;
+const denverISO = d => new Intl.DateTimeFormat('en-CA', {timeZone:'America/Denver', year:'numeric', month:'2-digit', day:'2-digit'}).format(d);
+const NOW = new Date();
+const TODAY = denverISO(NOW);
+const dayNumber = iso => Math.floor(Date.UTC(+iso.slice(0,4), +iso.slice(5,7)-1, +iso.slice(8,10)) / 86400000);
+const DAY = dayNumber(TODAY);
+const pick = (list, offset=0) => list[((DAY + offset) % list.length + list.length) % list.length];
+const YEAR = +TODAY.slice(0,4), MONTH = +TODAY.slice(5,7), MM = TODAY.slice(5,7), DD = TODAY.slice(8,10);
+const WEEKDAY = new Date(Date.UTC(YEAR, MONTH-1, +DD, 12)).getUTCDay();   // 0 = Sunday, in Denver
+
+/* Ski theme from December 1 through the end of February; tuba theme the rest of the year */
+const SKI = MONTH === 12 || MONTH <= 2;
+if (SKI) document.body.classList.add('ski');
+/* The ski report runs from mid-October through June */
+const SKI_SEASON = !(MONTH >= 7 && MONTH <= 9) && !(MONTH === 10 && +DD < 15);
+
+/* Remembers things on this device (the unwrapped gift, cached data). Browser storage, with a cookie backup. */
+const store = {
+  get(k){ try{ const v = localStorage.getItem(k); if (v !== null) return v; }catch(e){}
+          const m = document.cookie.match(new RegExp('(?:^|; )' + k + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : null; },
+  set(k, v){ try{ localStorage.setItem(k, v); }catch(e){}
+             try{ document.cookie = k + '=' + encodeURIComponent(v) + ';max-age=31536000;path=/;SameSite=Lax'; }catch(e){} }
+};
+const cache = {
+  get(k){ try{ const o = JSON.parse(localStorage.getItem('tt-cache-' + k)); return o && o.day === TODAY ? o.v : null; }catch(e){ return null; } },
+  set(k, v){ try{ localStorage.setItem('tt-cache-' + k, JSON.stringify({day:TODAY, v})); }catch(e){} }
+};
+const ago = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 60) return m <= 1 ? 'just now' : m + ' min ago'; const h = Math.round(m/60);
+  if (h < 24) return h + (h === 1 ? ' hour ago' : ' hours ago'); const d = Math.round(h/24); return d === 1 ? 'yesterday' : d + ' days ago'; };
+const use = (id, extra='') => `<use href="#${id}"${extra}/>`;
+const icon = (id, cls='') => `<svg class="${cls}">${use(id)}</svg>`;
+const pad = n => String(n).padStart(2, '0');
+const isoPlus = (iso, days) => new Date(Date.UTC(+iso.slice(0,4), +iso.slice(5,7)-1, +iso.slice(8,10) + days, 12)).toISOString().slice(0, 10);
+const prettyDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric', timeZone:'UTC'});
+const time12h = hm => { if (!hm) return ''; let [h, m] = hm.split(':').map(Number); const ap = h >= 12 ? 'p.m.' : 'a.m.'; h = h % 12 || 12; return `${h}${m ? ':' + pad(m) : ''} ${ap}`; };
+/* Turns "11 a.m.-9 p.m.", "5-10 p.m." or "7:30 p.m." into 24-hour start and end times */
+const parseTimes = t => {
+  if (!t) return {};
+  if (/^noon/i.test(t)) return {start: '12:00'};
+  const m = t.match(/(\d{1,2})(?::(\d\d))?\s*(a\.?m|p\.?m)?\.?(?:\s*[-–]\s*(\d{1,2})(?::(\d\d))?\s*(a\.?m|p\.?m|midnight)?)?/i);
+  if (!m) return {};
+  const to24 = (h, mi, ap) => { h = +h; if (/p/i.test(ap || '') && h < 12) h += 12; if (/a/i.test(ap || '') && h === 12) h = 0; return `${pad(h)}:${pad(+(mi || 0))}`; };
+  const ap1 = m[3] || m[6];
+  return {start: to24(m[1], m[2], ap1), end: m[4] ? to24(m[4], m[5], /midnight/i.test(m[6] || '') ? 'a' : m[6]) : ''};
+};
+/* A link that opens Google Calendar with the event already filled in; he just taps Save */
+const gcal = ({title, date, start, end, endDate, location = '', details = ''}) => {
+  if (!date) return '';
+  const d = date.replace(/-/g, '');
+  let dates;
+  if (start) {
+    const [h, mi] = start.split(':').map(Number);
+    let [eh, em] = end ? end.split(':').map(Number) : [h + 2, mi];
+    let endDay = date;
+    if (eh * 60 + em <= h * 60 + mi || eh >= 24) { endDay = isoPlus(date, 1); eh = eh % 24; }
+    dates = `${d}T${pad(h)}${pad(mi)}00/${endDay.replace(/-/g, '')}T${pad(eh)}${pad(em)}00`;
+  } else {
+    dates = `${d}/${isoPlus(endDate && endDate > date ? endDate : date, 1).replace(/-/g, '')}`;
+  }
+  return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${enc(title)}&dates=${dates}&ctz=America/Denver&location=${enc(location)}&details=${enc(details)}`;
+};
+const calLink = o => { const u = gcal(o); return u ? `<a class="cal" href="${u}" target="_blank" rel="noopener">+ Google Calendar</a>` : ''; };
+
+/* ================= Theme: drawings ================= */
+const INSTRUMENTS = ['tuba','sousa','euph'];
+const ICONSET = SKI ? ['flake','skier','flake','tree','peaks'] : INSTRUMENTS;
+document.querySelectorAll('svg.k').forEach((s, i) => { s.innerHTML = use(ICONSET[i % ICONSET.length]); s.setAttribute('viewBox', ({sousa:'0 0 160 160', skier:'0 0 120 120', flake:'0 0 100 100', peaks:'0 0 160 100', tree:'0 0 60 80'})[ICONSET[i % ICONSET.length]] || '0 0 120 150'); });
+document.querySelectorAll('.banner .icons').forEach(b => {
+  const n = b.classList.contains('i5') ? 5 : 3;
+  b.innerHTML = Array.from({length:n}, (_, i) => icon(SKI ? ['flake','tree','skier','tree','flake'][i % 5] : INSTRUMENTS[(i + DAY) % 3])).join('');
+});
+if (SKI) {
+  $('art-l').innerHTML = use('skier'); $('art-l').setAttribute('viewBox','0 0 120 120');
+  $('art-r').innerHTML = use('peaks'); $('art-r').setAttribute('viewBox','0 0 160 100');
+  $('tagline').textContent = '“All the Snow That’s Fit to Print”';
+  $('snow').innerHTML = Array.from({length:18}, (_, i) => `<i style="left:${(i*37)%100}%;animation-duration:${5 + (i%5)}s;animation-delay:${-(i*0.7)}s;width:${4 + i%4}px;height:${4 + i%4}px"></i>`).join('');
+} else {
+  $('art-l').innerHTML = use('tuba'); $('art-l').setAttribute('viewBox','0 0 120 150');
+  $('art-r').innerHTML = use('sousa'); $('art-r').setAttribute('viewBox','0 0 160 160');
+  $('art-r').style.transform = 'scaleX(-1)';
+}
+$('parade').innerHTML = Array.from({length:9}, (_, i) => icon(SKI ? ['tree','skier','tree','flake'][i % 4] : INSTRUMENTS[i % 3])).join('');
+
+/* Dividers: a music staff (tuba season) or a mountain ridge (ski season), drawn to the screen's width */
+const drawDividers = () => document.querySelectorAll('svg.divider').forEach((el, k) => {
+  const W = Math.max(320, Math.round(el.getBoundingClientRect().width || 1000));
+  el.setAttribute('viewBox', `0 0 ${W} 34`);
+  let h = '';
+  if (SKI) {
+    let ridge = 'M0 30', x = 0, i = 0;
+    while (x < W) { x += 26 + (i * 17) % 30; ridge += ` L${x} ${10 + (i * 13 + k * 7) % 16}`; x += 22 + (i * 11) % 24; ridge += ` L${x} 30`; i++; }
+    h = `<path d="${ridge}" fill="#dfe9f1" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M0 30.5H${W}" stroke="currentColor" stroke-width="1.4"/>`;
+    for (let j = 0; j < Math.floor(W / 140); j++) { const fx = 60 + j * 140 + (k * 31) % 50; if (Math.abs(fx - W/2) > 40) h += `<use href="#flake" x="${fx}" y="2" width="11" height="11" style="color:#5b93bd"/>`; }
+    h += `<rect x="${W/2 - 24}" y="0" width="48" height="34" fill="#f4efe3"/><use href="#skier" x="${W/2 - 17}" y="0" width="34" height="34"/>`;
+  } else {
+    const ys = [23,17,20,11,14,20,26,17,11,14,23,17], n = Math.max(4, Math.floor(W / 90));
+    h = `<path d="M0 5H${W}M0 11H${W}M0 17H${W}M0 23H${W}M0 29H${W}" stroke="currentColor" stroke-width="1"/>` +
+      `<g fill="currentColor"><path d="M22 10 C34 6 44 12 42 22 C40 30 30 33 22 34" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="24" cy="12" r="3.4"/><circle cx="50" cy="12" r="1.8"/><circle cx="50" cy="20" r="1.8"/></g>`;
+    for (let i = 0; i < n; i++) {
+      const x = 80 + i * (W - 120) / n, y = ys[(i + k * 3) % ys.length];
+      if (Math.abs(x - W / 2) < 40) continue;
+      h += `<ellipse cx="${x}" cy="${y}" rx="4.6" ry="3.2" transform="rotate(-20 ${x} ${y})" fill="currentColor"/><path d="M${x + 4} ${y} v-14" stroke="currentColor" stroke-width="1.2"/>`;
+    }
+    const inst = INSTRUMENTS[(k + DAY) % 3];
+    h += `<rect x="${W/2 - 22}" y="0" width="44" height="34" fill="#f4efe3"/><use href="#${inst}" x="${W/2 - 16}" y="0" width="32" height="34" style="color:#1d1a16"/>`;
+  }
+  el.innerHTML = h;
+});
+drawDividers(); addEventListener('resize', drawDividers);
+
+/* ================= Dateline ================= */
+$('dl-date').textContent = new Intl.DateTimeFormat('en-US', {timeZone:'America/Denver', weekday:'long', month:'long', day:'numeric', year:'numeric'}).format(NOW);
+$('dl-vol').textContent = 'Vol. I · No. ' + Math.max(1, DAY - dayNumber(FIRST_ISSUE) + 1);
+if (SKI) $('dl-ed').textContent = 'Winter Edition · Free of Charge';
+
+/* ================= Important dates ================= */
+{
+  const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({1:'st',2:'nd',3:'rd'})[n % 10] || 'th');
+  const list = (TRIB.dates || []).map(e => {
+    let y = YEAR, days = dayNumber(`${y}-${String(e.m).padStart(2,'0')}-${String(e.d).padStart(2,'0')}`) - DAY;
+    if (days < 0) { y++; days = dayNumber(`${y}-${String(e.m).padStart(2,'0')}-${String(e.d).padStart(2,'0')}`) - DAY; }
+    const count = e.y ? y - e.y : 0;
+    const when = new Date(Date.UTC(y, e.m - 1, e.d, 12)).toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric', timeZone:'UTC'});
+    return {...e, days, count, when};
+  }).sort((a, b) => a.days - b.days);
+  const label = e => {
+    if (e.kind === 'us') return `${e.count ? ordinal(e.count) + ' ' : ''}${e.what}`;
+    return `${e.name}’s ${e.count && e.kind !== 'self' ? ordinal(e.count) + ' ' : ''}${e.what}`;
+  };
+  const lead = e => e.kind === 'pet' ? 7 : e.kind === 'self' ? 0 : 21;
+  const msg = e => {
+    const who = e.who ? ` (${esc(e.who)})` : '';
+    if (e.days === 0) {
+      if (e.kind === 'self') return ['🎉', `Happy birthday, Frank!`, 'The whole Tribune staff hopes it’s a great one.'];
+      if (e.kind === 'us') return ['💍', `Happy ${esc(label(e))}!`, `Today is the day, ${esc(e.name)}.`];
+      if (e.kind === 'wife') return ['💐', `Today is Jenna’s ${esc(e.what)}!`, 'Make it a good one.'];
+      if (e.kind === 'pet') return ['🐾', `Happy ${esc(e.what)}, ${esc(e.name)}!`, `Extra treats for ${esc(e.who || e.name)} today.`];
+      return ['🎂', `Today is ${esc(e.name)}’s ${esc(e.what)}${who}.`, e.call ? `Give ${esc(e.name)} a call today 📞` : ''];
+    }
+    const dayWord = e.days === 1 ? 'tomorrow' : `in ${e.days} days, on ${esc(e.when)}`;
+    const head = e.kind === 'us' ? `Your ${esc(label(e))} is ${dayWord}.` : `${esc(e.name)}’s ${esc(e.what)}${who} is ${dayWord}.`;
+    let sub = '';
+    if (e.gift || e.kind === 'us') sub = e.days <= 3 ? 'Gift and card ready?' : e.days <= 10 ? 'Time to order a gift if it needs shipping.' : 'Good time to start thinking about a gift.';
+    if (e.call && e.days <= 3) sub += (sub ? ' ' : '') + 'Set a reminder to call.';
+    return [e.kind === 'pet' ? '🐾' : e.kind === 'us' ? '💍' : '🎁', head, sub];
+  };
+  $('banner').innerHTML = list.filter(e => e.days <= lead(e)).slice(0, 3).map(e => {
+    const [ic, h, s] = msg(e);
+    return `<div class="remind${e.days === 0 ? ' today' : ''}"><span class="big">${ic}</span><div>${h}${s ? `<small>${s}</small>` : ''}</div></div>`;
+  }).join('');
+  $('dates').innerHTML = list.slice(0, 6).map(e => `<li><span><b>${esc(e.kind === 'us' ? e.what.replace(/^./, c => c.toUpperCase()) : e.name)}</b>${e.kind === 'us' ? '' : ' · ' + esc(e.what)}</span>
+    <span class="n">${e.days === 0 ? 'Today!' : e.days === 1 ? 'Tomorrow' : e.days + ' days'}</span></li>`).join('');
+}
+
+/* ================= Gift wrap (first visit on each device, through Christmas Day) ================= */
+if (Date.now() < REVEAL_ENDS && !store.get('tt-unwrapped')) {
+  const sym = id => document.getElementById(id).innerHTML;
+  const tile = `<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130">
+    <g color="#e3c77d" transform="translate(6 6) scale(.36)">${sym('tuba')}</g>
+    <g color="#f4efe3" transform="translate(76 10) scale(.34)">${sym('flake').replace('id="arm"','id="arm2"').replace(/#arm"/g,'#arm2"')}</g>
+    <g color="#e3c77d" transform="translate(68 66) scale(.4)">${sym('sousa')}</g>
+    <g color="#f4efe3" transform="translate(12 82) scale(.3)">${sym('skier')}</g></svg>`;
+  const bg = `url("data:image/svg+xml,${encodeURIComponent(tile)}")`;
+  const w = document.createElement('div');
+  w.id = 'wrap'; w.setAttribute('role','button'); w.setAttribute('aria-label','Unwrap your present'); w.tabIndex = 0;
+  w.innerHTML = `
+    <div class="half l"><div class="ribbon-v"></div><div class="ribbon-h"></div></div>
+    <div class="half r"><div class="ribbon-v"></div><div class="ribbon-h"></div></div>
+    <svg class="bow" viewBox="0 0 230 150"><defs><linearGradient id="gb" x1="0" x2="1"><stop offset="0" stop-color="#b8862b"/><stop offset=".5" stop-color="#f0d58c"/><stop offset="1" stop-color="#b8862b"/></linearGradient></defs>
+      <path d="M115 78 C70 10 10 20 20 70 C28 110 80 95 115 78Z" fill="url(#gb)" stroke="#8a6420" stroke-width="2"/>
+      <path d="M115 78 C160 10 220 20 210 70 C202 110 150 95 115 78Z" fill="url(#gb)" stroke="#8a6420" stroke-width="2"/>
+      <path d="M108 84 L80 148 L96 140 L104 150 L114 88Z M122 84 L150 148 L134 140 L126 150 L116 88Z" fill="url(#gb)" stroke="#8a6420" stroke-width="2"/>
+      <ellipse cx="115" cy="80" rx="17" ry="14" fill="url(#gb)" stroke="#8a6420" stroke-width="2"/></svg>
+    <div class="gtag"><i class="hole"></i><div>To: <span>Frank</span></div><div>Love: <span>Jenna</span></div></div>
+    <div class="hint">Tap to unwrap</div>`;
+  w.querySelectorAll('.half').forEach(h => h.style.backgroundImage = bg);
+  document.body.appendChild(w);
+  document.body.style.overflow = 'hidden';
+  const open = () => {
+    if (w.classList.contains('open')) return;
+    store.set('tt-unwrapped', new Date().toISOString());
+    w.classList.add('open');
+    const glyphs = ['♪','♫','❄','♬','❅','✨'];
+    for (let i = 0; i < 46; i++) {
+      const c = document.createElement('div');
+      c.className = 'confetti'; c.textContent = glyphs[i % glyphs.length];
+      c.style.left = Math.random()*100 + 'vw';
+      c.style.color = ['#b8862b','#9b2c22','#1f4e79','#5b93bd'][i % 4];
+      c.style.animationDuration = (2.2 + Math.random()*2.2) + 's';
+      c.style.animationDelay = (Math.random()*0.8) + 's';
+      document.body.appendChild(c); setTimeout(() => c.remove(), 5600);
+    }
+    setTimeout(() => { w.remove(); document.body.style.overflow = ''; }, 1400);
+  };
+  w.addEventListener('click', open);
+  w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(); });
+}
+
+/* ================= News, events and Costco (from data.json, refreshed twice a day) ================= */
+function renderNews(list, el, withLead){
+  if (!list || !list.length) { el.innerHTML = '<p class="muted">The first edition is still on the presses. Headlines arrive with the next delivery.</p>'; return; }
+  let html = '', rest = list;
+  if (withLead) {
+    const s = list[0]; rest = list.slice(1);
+    html += `<div class="lead"><h3><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a></h3><span class="meta">${esc(s.source)} · ${ago(s.published)}</span></div>`;
+  }
+  html += `<ul class="stories${withLead ? '' : ' one'}">` + rest.map(s => `<li><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a><span class="meta">${esc(s.source)} · ${ago(s.published)}</span></li>`).join('') + '</ul>';
+  el.innerHTML = html;
+}
+const MEET = [
+  ['Meetup groups in Denver','https://www.meetup.com/find/?location=us--co--Denver&source=GROUPS'],
+  ['Free events on Eventbrite','https://www.eventbrite.com/d/co--denver/free--events--this-week/'],
+  ['Denver Public Library events','https://www.denverlibrary.org/events'],
+  ['Visit Denver: this weekend','https://visitdenver.com/events/this-weekend/']
+];
+function renderEvents(d){
+  const ev = d.events || {}, items = ev.items || [], shows = d.concerts || [];
+  const line = e => `<li><a class="t" href="${esc(e.link || ev.link || '#')}" target="_blank" rel="noopener">${esc(e.name)}</a>
+     <div class="w">${esc([e.day, e.venue].filter(Boolean).join(' · '))}${e.time ? ' · ' + esc(e.time) : ''}</div>
+     <span class="badge ${e.free ? 'free' : 'paid'}">${esc(e.price || (e.free ? 'Free' : 'Tickets'))}</span>${calLink({title: e.name, date: e.date, ...parseTimes(e.time), location: e.venue, details: (e.link || '') + (e.price ? '\n' + e.price : '')})}</li>`;
+  const free = items.filter(e => e.free).slice(0, 6), paid = items.filter(e => !e.free).slice(0, 6);
+  let html = '';
+  if (items.length) {
+    html += `<div class="ev-cols"><div><ul class="ev"><h4><span class="badge free">Free</span> No ticket needed</h4>${free.map(line).join('') || '<li class="muted">Nothing free listed yet.</li>'}</ul></div>
+      <div><ul class="ev"><h4><span class="badge paid">Tickets</span> Worth the price</h4>${paid.map(line).join('') || '<li class="muted">Nothing ticketed listed yet.</li>'}</ul></div></div>`;
+  } else {
+    html += '<p class="muted">This week’s events arrive with the next delivery.</p>';
+  }
+  if (shows.length) {
+    html += `<ul class="ev"><h4>Concerts in the next week</h4>` + shows.slice(0, 6).map(s => `<li><a class="t" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>
+      <div class="w">${esc(s.day)}${s.time ? ' · ' + time12h(s.time) : ''} · ${esc(s.venue)}${s.genre ? ' · ' + esc(s.genre) : ''}</div><span class="badge paid">${esc(s.price || 'See prices')}</span>${calLink({title: s.name, date: s.date, start: s.time, location: s.venue, details: s.url})}</li>`).join('') + '</ul>';
+  }
+  if (ev.link) html += `<p class="note">Event picks from <a href="${esc(ev.link)}" target="_blank" rel="noopener">${esc(ev.title || 'Denverite’s weekend guide')}</a>. Prices as listed; check the event page before you go.</p>`;
+  html += `<h4 style="font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;margin:14px 0 0">Meet people &amp; find more</h4><div class="btns">` +
+    MEET.map(([t, u]) => `<a class="btn" href="${u}" target="_blank" rel="noopener">${t}</a>`).join('') + '</div>';
+  $('events').innerHTML = html;
+}
+function renderCostco(d){
+  const posts = d.costco || [];
+  const recentBook = posts.find(p => /coupon book/i.test(p.title) && (Date.now() - new Date(p.published)) < 8 * 86400000);
+  let html = recentBook ? `<p class="verdict">New coupon book this week. Worth a trip!</p>` : '';
+  html += posts.length ? '<ul class="ev">' + posts.slice(0, 5).map(p => `<li><a class="t" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a><div class="w">${esc(p.source || 'Costco Insider')} · ${ago(p.published)}</div></li>`).join('') + '</ul>'
+    : '<p class="muted">This week’s deals arrive with the next delivery.</p>';
+  html += `<div class="btns"><a class="btn" href="https://www.costcoinsider.com/" target="_blank" rel="noopener">Full coupon book</a><a class="btn" href="https://www.costco.com/" target="_blank" rel="noopener">Costco.com</a></div>`;
+  $('costco').innerHTML = html;
+}
+function renderShows(d){
+  const rr = (d.redrocks || []).filter(r => r.date >= TODAY).slice(0, 6);
+  $('redrocks').innerHTML = (rr.length ? '<ul class="ev">' + rr.map(r => `<li><a class="t" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>
+      <div class="w">${prettyDate(r.date)}${r.support ? ' · with ' + esc(r.support) : ''}</div>${calLink({title: r.name + ' at Red Rocks', date: r.date, location: 'Red Rocks Amphitheatre, 18300 W Alameda Pkwy, Morrison, CO', details: r.url})}</li>`).join('') + '</ul>'
+      : '<p class="muted">The Red Rocks lineup arrives with the next delivery. Winter is quiet there; the big season runs spring through fall.</p>') +
+    `<div class="btns"><a class="btn" href="https://www.redrocksonline.com/events/" target="_blank" rel="noopener">Full Red Rocks calendar</a></div>`;
+  const al = (d.alerts || []).filter(a => a.date >= TODAY);
+  const hasKey = (d.concerts && d.concerts.length) || al.length;
+  $('alerts').innerHTML = al.length ? '<ul class="ev">' + al.map(a => `<li><a class="t" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>
+      <div class="w">${prettyDate(a.date)}${a.time ? ' · ' + time12h(a.time) : ''} · ${esc(a.venue)}${a.city && a.city !== 'Denver' ? ', ' + esc(a.city) : ''}</div>
+      ${a.price ? `<span class="badge paid">${esc(a.price)}</span>` : ''}${calLink({title: a.name, date: a.date, start: a.time, location: a.venue, details: a.url})}</li>`).join('') + '</ul>'
+    : `<p class="muted">None of his favorite bands have Colorado dates on sale right now. The moment one does, it shows up here and in the banner at the top.</p>`;
+  $('alerts').innerHTML += `<p class="note">Watching ${TRIB.favoriteBands.length} bands. Edit the list in content.js.</p>`;
+  // Top banner for favorite-band shows in the next 60 days
+  const soon = al.filter(a => dayNumber(a.date) - DAY <= 60).slice(0, 2);
+  $('banner').insertAdjacentHTML('beforeend', soon.map(a => `<div class="remind"><span class="big">🎺</span><div>${esc(a.band)} ${a.band.includes(',') ? 'are' : 'is'} playing ${esc(a.venue)} on ${prettyDate(a.date)}!
+    <small><a href="${esc(a.url)}" target="_blank" rel="noopener">Get tickets</a> ${calLink({title: a.name, date: a.date, start: a.time, location: a.venue, details: a.url})}</small></div></div>`).join(''));
+  $('nola-news').innerHTML = (d.nola || []).slice(0, 3).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span style="opacity:.7">· ${esc(n.source)}</span></li>`).join('');
+}
+fetch('data.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  renderNews(d.denver, $('denver-news'), true);
+  renderNews(d.rutherford, $('nj-news'), false);
+  renderEvents(d); renderCostco(d); renderShows(d);
+  if (d.updated) $('updated').textContent = 'Last delivered ' + new Intl.DateTimeFormat('en-US', {timeZone:'America/Denver', weekday:'short', hour:'numeric', minute:'2-digit'}).format(new Date(d.updated)) + ' Denver time';
+}).catch(() => { renderNews([], $('denver-news'), true); renderNews([], $('nj-news'), false); renderEvents({}); renderCostco({}); renderShows({}); });
+
+/* ================= Weather ================= */
+const WX = c => c === 0 ? ['☀️','Clear'] : c === 1 ? ['🌤️','Mostly clear'] : c === 2 ? ['⛅','Partly cloudy'] : c === 3 ? ['☁️','Cloudy']
+  : c <= 48 ? ['🌫️','Fog'] : c <= 57 ? ['🌦️','Drizzle'] : c <= 67 ? ['🌧️','Rain'] : c <= 77 ? ['🌨️','Snow'] : c <= 82 ? ['🌦️','Showers']
+  : c <= 86 ? ['🌨️','Snow showers'] : ['⛈️','Thunderstorms'];
+const dayName = (iso, i) => i === 0 ? 'Today' : new Date(iso + 'T12:00:00').toLocaleDateString('en-US', {weekday:'short'});
+const time12 = iso => new Date(iso).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone:'UTC'});
+const wxURL = (lat, lon, tz, days) => `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m` +
+  `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=${enc(tz)}&forecast_days=${days}`;
+function renderWx(d, el, days){
+  const c = d.current, D = d.daily, [ic, word] = WX(c.weather_code);
+  const inch = v => d.daily_units.snowfall_sum === 'cm' ? v / 2.54 : v;
+  const cols = D.time.slice(0, days).map((t, i) => {
+    const s = inch(D.snowfall_sum[i] || 0);
+    const extra = s >= 0.5 ? `<div>❄ ${s.toFixed(s < 3 ? 1 : 0)}″</div>` : `<div>${D.precipitation_probability_max[i] ?? 0}% 💧</div>`;
+    return `<div><div class="d">${dayName(t, i)}</div><div class="i">${WX(D.weather_code[i])[0]}</div><div><b>${Math.round(D.temperature_2m_max[i])}°</b> / ${Math.round(D.temperature_2m_min[i])}°</div>${extra}</div>`;
+  }).join('');
+  el.innerHTML = `<div class="wx-now"><span class="icon">${ic}</span><span class="big">${Math.round(c.temperature_2m)}°</span>
+    <span><b>${word}</b><br>Feels like ${Math.round(c.apparent_temperature)}°<br>Wind ${Math.round(c.wind_speed_10m)} mph</span></div>
+    <div class="wx-days${days === 3 ? ' three' : ''}">${cols}</div>
+    <div class="wx-sun">Sunrise ${time12(D.sunrise[0] + 'Z')} · Sunset ${time12(D.sunset[0] + 'Z')}</div>`;
+  return c;
+}
+const wxFail = el => el.innerHTML = '<p class="muted">Weather is taking a coffee break. Try reloading in a few minutes.</p>';
+fetch(wxURL(39.7392, -104.9903, 'America/Denver', 5)).then(r => r.json()).then(d => {
+  const c = renderWx(d, $('den-wx'), 5);
+  $('tl-wx').textContent = `Denver ${Math.round(c.temperature_2m)}° ${WX(c.weather_code)[0]}`;
+}).catch(() => wxFail($('den-wx')));
+fetch(wxURL(40.8265, -74.1068, 'America/New_York', 3)).then(r => r.json()).then(d => renderWx(d, $('nj-wx'), 3)).catch(() => wxFail($('nj-wx')));
+
+/* ================= Ski report ================= */
+// [name, region, pass, lat, lon, mid-mountain elevation in feet, drive from Denver, website, note]
+const MOUNTAINS = [
+  ['Eldora','Front Range, near Nederland','ikon',39.9372,-105.5827,10000,'1¼ hr','https://www.eldora.com',''],
+  ['Winter Park','Grand County','ikon',39.8868,-105.7625,10200,'1½ hr','https://www.winterparkresort.com',''],
+  ['Arapahoe Basin','Summit County','ikon',39.6425,-105.8719,11800,'1½ hr','https://www.arapahoebasin.com',''],
+  ['Copper Mountain','Summit County','ikon',39.5022,-106.1511,11000,'1¾ hr','https://www.coppercolorado.com',''],
+  ['Steamboat','Routt County','ikon',40.4572,-106.8045,9000,'3 hr','https://www.steamboat.com',''],
+  ['Aspen Snowmass','Roaring Fork Valley','ikon',39.2084,-106.9490,10500,'3½ hr','https://www.aspensnowmass.com','Limited days'],
+  ['Keystone','Summit County','epic',39.6045,-105.9440,10500,'1½ hr','https://www.keystoneresort.com',''],
+  ['Breckenridge','Summit County','epic',39.4817,-106.0384,11000,'1¾ hr','https://www.breckenridge.com',''],
+  ['Vail','Vail Valley','epic',39.6061,-106.3550,10500,'2 hr','https://www.vail.com',''],
+  ['Beaver Creek','Vail Valley','epic',39.6042,-106.5165,10000,'2¼ hr','https://www.beavercreek.com',''],
+  ['Crested Butte','Gunnison Valley','epic',38.8986,-106.9650,10500,'4 hr','https://www.skicb.com',''],
+  ['Telluride','San Juan Mountains','epic',37.9375,-107.8123,11000,'6 hr','https://www.tellurideskiresort.com','7 days on Epic'],
+];
+if (!SKI_SEASON) { $('ski-sec').hidden = true; $('ski-div').hidden = true; $('tip-wrap').hidden = true; }
+else {
+  const PTS = MOUNTAINS.concat([['Eisenhower Tunnel','I-70','road',39.6800,-105.9120,11100]]);
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${PTS.map(m => m[3])}&longitude=${PTS.map(m => m[4])}&elevation=${PTS.map(m => Math.round(m[5] * 0.3048))}` +
+    `&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,wind_speed_10m_max&past_days=3&forecast_days=4&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FDenver`;
+  fetch(url).then(r => r.json()).then(res => {
+    const arr = Array.isArray(res) ? res : [res];
+    const rows = MOUNTAINS.map((m, i) => {
+      const d = arr[i].daily, unit = arr[i].daily_units.snowfall_sum;
+      const s = d.snowfall_sum.map(v => unit === 'cm' ? (v || 0) / 2.54 : (v || 0));
+      const ti = d.time.indexOf(TODAY) >= 0 ? d.time.indexOf(TODAY) : 3;
+      return {m, yesterday: s[ti - 1] || 0, today: s[ti] || 0, past3: s.slice(Math.max(0, ti - 3), ti).reduce((a, b) => a + b, 0),
+        next3: s.slice(ti + 1, ti + 4).reduce((a, b) => a + b, 0), hi: Math.round(d.temperature_2m_max[ti]), wind: Math.round(d.wind_speed_10m_max[ti])};
+    });
+    const fmt = v => v < 0.5 ? '—' : (v < 10 ? v.toFixed(1).replace(/\.0$/, '') : Math.round(v)) + '″';
+    const table = pass => `<table class="ski"><thead><tr><th>Mountain</th><th>Past 3 days</th><th>Today</th><th>Next 3 days</th><th>High</th></tr></thead><tbody>` +
+      rows.filter(r => r.m[2] === pass).map(r => `<tr>
+        <td class="mtn"><a href="${r.m[7]}" target="_blank" rel="noopener">${r.m[0]}</a>${r.m[8] ? `<span class="tag">${r.m[8]}</span>` : ''}<span class="sub">${r.m[1]} · ${r.m[6]} drive</span></td>
+        <td class="${r.past3 >= 6 ? 'pow' : ''}">${fmt(r.past3)}</td><td class="${r.today >= 4 ? 'pow' : ''}">${fmt(r.today)}</td>
+        <td class="${r.next3 >= 6 ? 'pow' : ''}">${fmt(r.next3)}</td><td>${r.hi}°${r.wind >= 30 ? `<span class="sub">wind ${r.wind}</span>` : ''}</td></tr>`).join('') + '</tbody></table>';
+    const near = rows.filter(r => !['Steamboat','Aspen Snowmass','Crested Butte','Telluride'].includes(r.m[0]));
+    const fresh = r => r.yesterday + r.today;
+    const best = near.slice().sort((a, b) => fresh(b) - fresh(a))[0], coming = rows.slice().sort((a, b) => b.next3 - a.next3)[0], calm = pick(near);
+    const bb = best && fresh(best) >= 2 ? `Best bet for a day trip: <b>${best.m[0]}</b> (${best.m[1]}), with about ${fmt(fresh(best))} of fresh snow since yesterday.`
+      : coming && coming.next3 >= 3 ? `Snow on the way: <b>${coming.m[0]}</b> (${coming.m[1]}) could pick up ${fmt(coming.next3)} over the next three days.`
+      : `Quiet skies in the high country. A groomers-and-sunshine kind of day. Try <b>${calm.m[0]}</b> (${calm.m[1]}).`;
+    // ----- Ski day helper -----
+    const tn = arr[MOUNTAINS.length] && arr[MOUNTAINS.length].daily, tu = arr[MOUNTAINS.length] && arr[MOUNTAINS.length].daily_units.snowfall_sum;
+    const ti = tn ? Math.max(0, tn.time.indexOf(TODAY)) : 0, tin = v => tu === 'cm' ? (v || 0) / 2.54 : (v || 0);
+    const tunnelSnow = tn ? tin(tn.snowfall_sum[ti]) + tin(tn.snowfall_sum[ti + 1]) : 0;
+    const weekend = WEEKDAY === 0 || WEEKDAY === 6;
+    const traffic = weekend
+      ? 'Weekend traffic: head west before about 6:30 a.m. (or after 10), and try to leave the mountains before 1 p.m. or after 6 p.m. The drive home is slowest in the afternoon.'
+      : WEEKDAY === 5 ? 'Friday: westbound I-70 gets busy after about 2 p.m. as weekenders head up. A morning run up is easy.'
+      : 'Weekday: I-70 is usually much lighter. A great day to ski if he can swing it.';
+    const helper = `<div class="helper" style="border:2px solid var(--ink);padding:12px 14px;margin:16px 0 0;background:var(--paper)">
+      <h3 style="font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:14px;margin:0 0 6px;color:var(--accent)">Ski Day Helper · I-70</h3>
+      ${tn ? `<p style="margin:0 0 6px"><b>At the Eisenhower Tunnel:</b> high ${Math.round(tn.temperature_2m_max[ti])}°, low ${Math.round(tn.temperature_2m_min[ti])}°, wind up to ${Math.round(tn.wind_speed_10m_max[ti])} mph${tunnelSnow >= 0.5 ? `, about ${fmt(tunnelSnow)} of snow today and tomorrow` : ', no snow expected today or tomorrow'}.</p>` : ''}
+      <p style="margin:0 0 6px">${traffic}</p>
+      ${tunnelSnow >= 1 ? `<p style="margin:0 0 6px"><b>Snow on the pass:</b> when Colorado's Traction Law is active, he needs 4WD/AWD or snow, M+S or mountain-snowflake tires, with at least 3/16-inch tread either way.</p>` : ''}
+      <p style="margin:0 0 6px">Skip the drive: CDOT's Snowstang bus runs weekends from Union Station, Federal Center and Wooly Mammoth Park-n-Ride to A-Basin, Breckenridge, Copper and Loveland.</p>
+      <div class="btns"><a class="btn solid" href="https://www.cotrip.org" target="_blank" rel="noopener">Live I-70 map (COtrip)</a><a class="btn" href="https://ridebustang.com" target="_blank" rel="noopener">Snowstang bus</a><a class="btn" href="https://www.arapahoebasin.com" target="_blank" rel="noopener">A-Basin parking reservations</a></div></div>`;
+    $('ski').innerHTML = `<p class="bestbet">${bb}</p>
+      <div class="passes"><div class="pass ikon"><h3>Ikon Pass</h3>${table('ikon')}</div><div class="pass epic"><h3>Epic Pass</h3>${table('epic')}</div></div>
+      <p class="note">Snow totals are weather-model estimates for mid-mountain, in inches. Highlighted cells mean a powder day. For lifts, trails and official snow stakes, tap a mountain’s name.</p>${helper}`;
+  }).catch(() => $('ski').innerHTML = '<p class="muted">The snow report is stuck in I-70 traffic. Try reloading in a few minutes.</p>');
+}
+
+/* ================= Restaurant of the day ================= */
+{
+  const r = pick(TRIB.restaurants, 11);
+  const [name, hood, addr, site, type, what, why] = r;
+  const dest = addr.startsWith(name) ? addr : `${name}, ${addr}`;
+  const BADGE = {vegan:['free','100% vegan'], veg:['free','100% vegetarian'], friendly:['free','Great veggie options'], check:['paid','Meat-forward: Jenna, check the menu']};
+  $('resto').innerHTML = `<div class="resto"><div class="hood">${esc(hood)}</div><div class="name">${esc(name)}</div>
+    <span class="badge ${BADGE[type][0]}">${BADGE[type][1]}</span>
+    <p>${esc(what)}</p><p class="why">${esc(why)}</p>
+    <div class="btns">
+      <a class="btn solid" href="https://maps.apple.com/?daddr=${enc(dest)}&dirflg=d" target="_blank" rel="noopener">Directions</a>
+      <a class="btn" href="${esc(site)}" target="_blank" rel="noopener">Website</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(dest)}" target="_blank" rel="noopener">Google reviews</a>
+    </div>
+    <p class="note">“Directions” opens the iPhone Maps app with driving directions from wherever he is.</p></div>`;
+}
+
+/* ================= This Week + Next Drill =================
+   Frank signs in with Google right on the page. His calendar is read only in his own browser:
+   nothing is saved to GitHub or shown to anyone else. */
+{
+  const MON = isoPlus(TODAY, -((WEEKDAY + 6) % 7));
+  const DAYS = Array.from({length:7}, (_, i) => isoPlus(MON, i));
+  const load = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e) { return null; } };
+  const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+  const hhmm = iso => { const d = new Date(iso); let h = d.getHours(), m = d.getMinutes(); const ap = h >= 12 ? 'p' : 'a'; h = h % 12 || 12; return h + (m ? ':' + pad(m) : '') + ap; };
+  const localISO = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+
+  // Things the Tribune already knows about this week: gigs, birthdays, drills
+  const localItems = () => {
+    const out = [];
+    (TRIB.gigs || []).forEach(g => { if (DAYS.includes(g.date)) out.push({date: g.date, time: g.start ? time12h(g.start).replace(' ', '').replace('.m.', '') : '', title: `Gig: ${g.venue || g.band || ''}`, c: '#9b2c22'}); });
+    (TRIB.dates || []).forEach(e => DAYS.forEach(d => { if (+d.slice(5, 7) === e.m && +d.slice(8, 10) === e.d) out.push({date: d, title: e.kind === 'us' ? e.what : `${e.name}’s ${e.what}`, c: '#b8862b'}); }));
+    return out;
+  };
+
+  const drawWeek = (cal) => {
+    const items = localItems().concat(cal && cal.weekStart === MON ? cal.events : []);
+    $('wk').innerHTML = DAYS.map(d => {
+      const list = items.filter(x => x.date === d).sort((a, b) => (a.sort || '0').localeCompare(b.sort || '0'));
+      const shown = list.slice(0, 3);
+      const dt = new Date(d + 'T12:00:00Z'), label = dt.toLocaleDateString('en-US', {weekday:'short', timeZone:'UTC'}) + ' ' + dt.getUTCDate();
+      return `<div class="${d === TODAY ? 'today' : d < TODAY ? 'past' : ''}${list.length ? '' : ' empty'}"><div class="dh">${d === TODAY ? 'Today' : label}</div><div>` +
+        shown.map(x => `<div class="e" style="--c:${esc(x.c || '#1f5f8b')}" title="${esc(x.title)}">${x.time ? `<b>${esc(x.time)}</b> ` : ''}${esc(x.title)}</div>`).join('') +
+        (list.length > 3 ? `<div class="more">+${list.length - 3} more</div>` : '') + '</div></div>';
+    }).join('');
+    if (![...document.querySelectorAll('#wk > div')].some(x => !x.classList.contains('empty'))) $('wk').innerHTML = '<div style="grid-column:1/-1;min-height:0" class="muted">Nothing on the books this week yet.</div>';
+  };
+
+  // ----- Next drill: from his calendar, from dates.js, or typed in on this device -----
+  const drawDrill = (cal) => {
+    const cands = [];
+    if (cal && cal.drill && cal.drill.end >= TODAY) cands.push({...cal.drill, src: 'From your Google Calendar'});
+    (TRIB.drills || []).forEach(x => { if ((x.end || x.start) >= TODAY) cands.push({start: x.start, end: x.end || x.start, src: 'From the drill list'}); });
+    const man = load('tt-drill'); if (man && (man.end || man.start) >= TODAY) cands.push({start: man.start, end: man.end || man.start, src: 'Entered on this device'});
+    cands.sort((a, b) => a.start.localeCompare(b.start));
+    const nx = cands[0];
+    let html = '<div class="lbl">Next Drill</div>';
+    if (nx) {
+      const n = dayNumber(nx.start) - DAY, on = TODAY >= nx.start && TODAY <= nx.end;
+      const range = prettyDate(nx.start) + (nx.end && nx.end !== nx.start ? ' – ' + prettyDate(nx.end) : '');
+      html += `<div class="big">${on ? 'Today' : n === 1 ? 'Tomorrow' : n + ' days'}</div><div class="when">${range}</div><div class="src">${nx.src}</div>
+        <div>${calLink({title: 'Drill: Colorado National Guard Army Band', date: nx.start, endDate: nx.end, details: 'Drill weekend'}).replace('class="cal"', 'class="cal" style="margin:0"')}</div>`;
+      if (n <= 7) $('banner').insertAdjacentHTML('afterbegin', `<div class="remind${on ? ' today' : ''}"><span class="big">🎖️</span><div>${on ? 'Drill today' : n === 1 ? 'Drill tomorrow' : `Drill in ${n} days`}: ${range}.<small>Uniform pressed, horn packed, ID in the wallet.</small></div></div>`);
+    } else {
+      html += `<div class="when muted" style="margin:6px 0">No drill date yet.</div>`;
+    }
+    html += `<details><summary>${man ? 'Change' : 'Set'} drill date</summary>
+      <label>Starts<input type="date" id="drill-start" value="${man ? esc(man.start) : ''}"></label>
+      <label>Ends<input type="date" id="drill-end" value="${man ? esc(man.end || '') : ''}"></label>
+      <button id="drill-save">Save</button> ${man ? '<button id="drill-clear">Clear</button>' : ''}</details>`;
+    $('drill').innerHTML = html;
+    $('drill-save').onclick = () => { const st = $('drill-start').value, en = $('drill-end').value || st; if (st) { keep('tt-drill', {start: st, end: en < st ? st : en}); drawDrill(load('tt-cal')); } };
+    if ($('drill-clear')) $('drill-clear').onclick = () => { try { localStorage.removeItem('tt-drill'); } catch(e) {} drawDrill(load('tt-cal')); };
+  };
+
+  const cached = load('tt-cal');
+  drawWeek(cached); drawDrill(cached);
+  const status = t => $('wk-status').textContent = t;
+  if (cached && cached.weekStart === MON) status('Updated ' + ago(cached.fetched));
+
+  // ----- Google Calendar (read-only) -----
+  async function fetchCalendar(token){
+    const H = {headers: {Authorization: 'Bearer ' + token}};
+    const api = async path => { const r = await fetch('https://www.googleapis.com/calendar/v3/' + path, H); if (!r.ok) throw new Error(r.status); return r.json(); };
+    status('Loading his calendar…');
+    const list = await api('users/me/calendarList?minAccessRole=reader');
+    const cals = (list.items || []).filter(c => c.selected !== false && !/holiday@group|#contacts|#weather/i.test(c.id)).slice(0, 10);
+    const wkStart = new Date(MON + 'T00:00:00'), wkEnd = new Date(isoPlus(MON, 7) + 'T00:00:00');
+    const far = new Date(); far.setDate(far.getDate() + 200);
+    const events = [], drills = [];
+    for (const c of cals) {
+      const id = enc(c.id);
+      const wk = await api(`calendars/${id}/events?singleEvents=true&orderBy=startTime&maxResults=100&timeMin=${enc(wkStart.toISOString())}&timeMax=${enc(wkEnd.toISOString())}`);
+      (wk.items || []).forEach(e => {
+        if (e.status === 'cancelled') return;
+        const allDay = !!(e.start && e.start.date);
+        const title = e.summary || 'Busy';
+        if (allDay) {
+          for (let d = e.start.date; d < e.end.date && d < isoPlus(MON, 7); d = isoPlus(d, 1)) if (d >= MON) events.push({date: d, title, c: c.backgroundColor, sort: '0'});
+        } else {
+          const st = new Date(e.start.dateTime);
+          events.push({date: localISO(st), time: hhmm(e.start.dateTime), title, c: c.backgroundColor, sort: e.start.dateTime});
+        }
+      });
+      const fut = await api(`calendars/${id}/events?singleEvents=true&orderBy=startTime&maxResults=250&timeMin=${enc(new Date(TODAY + 'T00:00:00').toISOString())}&timeMax=${enc(far.toISOString())}`);
+      (fut.items || []).forEach(e => {
+        if (e.status === 'cancelled' || !DRILL_WORDS.test((e.summary || '') + ' ' + (e.description || '').slice(0, 200))) return;
+        const st = e.start.date || localISO(new Date(e.start.dateTime));
+        const en = e.end.date ? isoPlus(e.end.date, -1) : localISO(new Date(e.end.dateTime));
+        drills.push({start: st, end: en < st ? st : en});
+      });
+    }
+    // Join back-to-back drill days (like Saturday and Sunday) into one drill weekend
+    drills.sort((a, b) => a.start.localeCompare(b.start));
+    let drill = null;
+    for (const d of drills) {
+      if (d.end < TODAY) continue;
+      if (!drill) drill = {...d};
+      else if (d.start <= isoPlus(drill.end, 1)) drill.end = d.end > drill.end ? d.end : drill.end;
+      else break;
+    }
+    const data = {fetched: new Date().toISOString(), weekStart: MON, events, drill};
+    keep('tt-cal', data);
+    drawWeek(data); drawDrill(data); status('Updated just now');
+  }
+
+  if (GOOGLE_CLIENT_ID) {
+    const btn = $('wk-btn');
+    btn.hidden = false; btn.textContent = cached ? 'Refresh' : 'Connect Google Calendar';
+    let saved = null; try { saved = JSON.parse(sessionStorage.getItem('tt-gtoken')); } catch(e) {}
+    if (saved && saved.exp > Date.now()) fetchCalendar(saved.token).catch(() => status('Tap Refresh to reload his calendar'));
+    let client = null;
+    const gsi = document.createElement('script');
+    gsi.src = 'https://accounts.google.com/gsi/client'; gsi.async = true;
+    gsi.onload = () => {
+      client = google.accounts.oauth2.initTokenClient({client_id: GOOGLE_CLIENT_ID, scope: 'https://www.googleapis.com/auth/calendar.readonly',
+        callback: r => {
+          if (r.error || !r.access_token) { status('Calendar sign-in was cancelled'); return; }
+          try { sessionStorage.setItem('tt-gtoken', JSON.stringify({token: r.access_token, exp: Date.now() + (r.expires_in - 60) * 1000})); } catch(e) {}
+          try { localStorage.setItem('tt-gcal-ok', '1'); } catch(e) {}
+          btn.textContent = 'Refresh';
+          fetchCalendar(r.access_token).catch(err => status('Couldn’t load the calendar (' + err.message + '). Tap Refresh to try again.'));
+        }});
+    };
+    document.head.appendChild(gsi);
+    btn.onclick = () => { if (!client) return status('Still loading. Try again in a second.'); client.requestAccessToken({prompt: store.get('tt-gcal-ok') ? '' : 'consent'}); };
+    if (!cached) status('Private: only he can see his calendar here');
+  } else if (!cached) {
+    status('Gigs, birthdays and drills this week');
+  }
+}
+
+/* ================= New Orleans Corner ================= */
+{
+  // Mardi Gras is 47 days before Easter
+  const easter = y => { const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25),
+    g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7,
+    m = Math.floor((a + 11 * h + 22 * l) / 451), mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
+    return `${y}-${pad(mo)}-${pad(da)}`; };
+  let mg = isoPlus(easter(YEAR), -47); if (mg < TODAY) mg = isoPlus(easter(YEAR + 1), -47);
+  // Jazz Fest: use the announced dates, otherwise the usual pattern (ends the first Sunday in May)
+  let jf = JAZZ_FEST;
+  if (jf.end < TODAY) { const y = +jf.end.slice(0, 4) + 1; let e = `${y}-05-01`; while (new Date(e + 'T12:00:00Z').getUTCDay() !== 0) e = isoPlus(e, 1); jf = {start: isoPlus(e, -10), end: e}; }
+  const box = (label, start, end) => { const n = dayNumber(start) - DAY, live = end && TODAY >= start && TODAY <= end;
+    return `<div><b>${live ? 'Now!' : n === 0 ? 'Today!' : n}</b><span>${live || n === 0 ? label : (n === 1 ? 'day' : 'days') + ' to ' + label}</span>
+      <div style="font-size:12px;opacity:.8;margin-top:3px">${prettyDate(start)}</div><div>${calLink({title: label, date: start, location: 'New Orleans, LA'}).replace('class="cal"', 'class="cal" style="color:#e3c77d;margin:0"')}</div></div>`; };
+  $('nola-count').innerHTML = box('Mardi Gras', mg) + box('Jazz Fest', jf.start, jf.end);
+  const btn = $('wwoz-btn'), au = $('wwoz-audio');
+  btn.addEventListener('click', () => {
+    if (!au.paused) { au.pause(); btn.textContent = '▶ Listen live: WWOZ 90.7'; return; }
+    au.src = WWOZ_STREAM;
+    au.play().then(() => btn.textContent = '❚❚ Pause WWOZ').catch(() => { location.href = 'https://www.wwoz.org'; });
+  });
+  au.addEventListener('error', () => { if (au.src) { btn.textContent = 'Open WWOZ.org to listen'; btn.onclick = () => location.href = 'https://www.wwoz.org'; } });
+}
+
+/* ================= Practice log (saved on this device) ================= */
+{
+  const KEY = 'tt-practice';
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) { return {}; } };
+  const save = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch(e) {} };
+  const draw = () => {
+    const log = load();
+    let streak = 0, d = log[TODAY] ? TODAY : isoPlus(TODAY, -1);
+    while (log[d]) { streak++; d = isoPlus(d, -1); }
+    let week = 0; for (let i = 0; i < 7; i++) week += +(log[isoPlus(TODAY, -i)] || 0);
+    const dots = Array.from({length:14}, (_, i) => { const day = isoPlus(TODAY, i - 13); return `<i class="${log[day] ? 'on' : ''}" title="${prettyDate(day)}${log[day] ? ': ' + log[day] + ' min' : ''}"></i>`; }).join('');
+    $('practice').innerHTML = `<div class="streak">${streak} day${streak === 1 ? '' : 's'}</div><div class="muted">practice streak${streak >= 7 ? ' 🔥' : ''}</div>
+      <div class="dots" aria-label="Last 14 days">${dots}</div>
+      <div><b>${week}</b> minutes in the last 7 days${log[TODAY] ? ` · <b>${log[TODAY]}</b> today` : ''}</div>
+      <div class="log"><label for="practice-min" class="muted">Minutes</label><input id="practice-min" type="number" min="1" max="600" inputmode="numeric" value="30">
+      <button id="practice-add">Log practice</button>${log[TODAY] ? '<button class="alt" id="practice-undo">Undo today</button>' : ''}</div>
+      <p class="note">Saved on this device.</p>`;
+    $('practice-add').onclick = () => { const v = Math.max(1, Math.min(600, +$('practice-min').value || 0)); const l = load(); l[TODAY] = (+(l[TODAY] || 0)) + v; save(l); draw(); };
+    if ($('practice-undo')) $('practice-undo').onclick = () => { const l = load(); delete l[TODAY]; save(l); draw(); };
+  };
+  draw();
+}
+
+/* ================= Gig calendar ================= */
+{
+  const now = new Date();
+  const upcoming = (TRIB.gigs || []).filter(g => g.date >= TODAY).sort((a, b) => (a.date + (a.start || '')).localeCompare(b.date + (b.start || '')));
+  $('gigs').innerHTML = upcoming.length ? upcoming.slice(0, 5).map(g => {
+    const n = dayNumber(g.date) - DAY, when = n === 0 ? 'Tonight' : n === 1 ? 'Tomorrow' : `In ${n} days`;
+    const where = [g.venue, g.address].filter(Boolean).join(', ');
+    return `<div class="gig"><span class="badge paid">${when}</span><br><b>${esc(g.band || 'Gig')}</b> at ${esc(g.venue || '')}
+      <div class="w muted">${prettyDate(g.date)}${g.start ? ' · ' + time12h(g.start) : ''}${g.end ? '–' + time12h(g.end) : ''}${g.notes ? ' · ' + esc(g.notes) : ''}</div>
+      ${where ? `<a class="cal" style="margin:0" href="https://maps.apple.com/?daddr=${enc(where)}&dirflg=d" target="_blank" rel="noopener">Directions</a>` : ''}
+      ${calLink({title: `Gig: ${g.band || ''} at ${g.venue || ''}`, date: g.date, start: g.start, end: g.end, location: where, details: g.notes || ''})}</div>`;
+  }).join('') : '<p class="muted">No gigs on the books yet. Add them to gigs.js and they’ll show up here with directions and a calendar button.</p>';
+  const next = upcoming[0];
+  if (next && dayNumber(next.date) - DAY <= 1) $('banner').insertAdjacentHTML('afterbegin', `<div class="remind${next.date === TODAY ? ' today' : ''}"><span class="big">🎺</span><div>${next.date === TODAY ? 'Gig tonight' : 'Gig tomorrow'}: ${esc(next.band || '')} at ${esc(next.venue || '')}${next.start ? ', ' + time12h(next.start) : '.'}<small>${esc(next.notes || 'Break a leg!')}</small></div></div>`);
+}
+
+/* ================= Tiny Desk (checked every 20 minutes by the updater) ================= */
+fetch('tinydesk.json?v=' + Date.now()).then(r => r.json()).then(t => {
+  const v = (t.videos || [])[0];
+  if (!v) { $('tinydesk').innerHTML = '<p class="muted">The newest Tiny Desk arrives with the next check.</p>'; return; }
+  $('tinydesk').innerHTML = `<div class="td" id="td-player" role="button" tabindex="0" aria-label="Play ${esc(v.title)}">
+      <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt=""><span class="play"></span></div>
+    <div class="td-title">${esc(v.title.replace(/\s*\|.*$/, ''))}</div>
+    <div class="meta">Posted ${ago(v.published)} · <a href="${esc(v.url)}" target="_blank" rel="noopener">Watch on YouTube</a></div>`;
+  const play = () => { $('td-player').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.title)}"></iframe>`; };
+  $('td-player').addEventListener('click', play, {once: true});
+  $('td-player').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') play(); });
+  $('tinydesk-more').innerHTML = (t.videos || []).slice(1, 6).map(x => `<li><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title.replace(/\s*\|.*$/, ''))}</a><div class="w">${ago(x.published)}</div></li>`).join('');
+}).catch(() => $('tinydesk').innerHTML = '<p class="muted">The newest Tiny Desk arrives with the next check.</p>');
+
+/* ================= Around the house ================= */
+{
+  const t = pick(TRIB.handyTips, 4);
+  const tag = {renter: 'For the rental', owner: 'For the two-family', both: 'Anywhere'}[t[2]] || '';
+  $('handy').innerHTML = `<span class="badge ${t[2] === 'owner' ? 'paid' : 'free'}">${tag}</span><h3 style="margin-top:6px">${esc(t[0])}</h3><p>${esc(t[1])}</p>`;
+  const mName = new Date(Date.UTC(YEAR, MONTH - 1, 15)).toLocaleDateString('en-US', {month:'long', timeZone:'UTC'});
+  $('month-h').textContent = `${mName} Around the House`;
+  $('month-list').innerHTML = TRIB.houseMonths[MONTH - 1].map(x => `<li>${esc(x)}</li>`).join('');
+  if (TIKTOK_URL) { $('tiktok').href = TIKTOK_URL; $('tiktok').hidden = false; }
+}
+
+/* ================= Music pages ================= */
+{
+  const a = pick(TRIB.artists), q = enc(a[0]);
+  $('artist').innerHTML = `<div class="artist">${icon(SKI ? 'tuba' : INSTRUMENTS[DAY % 3], 'watermark')}
+    <div class="style">${esc(a[1])}</div><div class="name">${esc(a[0])}</div>
+    <p>${esc(a[2])}</p><p class="because">For fans of ${esc(a[3])}.</p>
+    <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://open.spotify.com/search/${q}">Spotify</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${q}+live">YouTube</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://music.apple.com/us/search?term=${q}">Apple Music</a></div></div>`;
+  $('tuba-fact').textContent = pick(TRIB.tubaFacts);
+  $('music-fact').textContent = pick(TRIB.musicFacts, 17);
+  const ex = pick(TRIB.exercises, 5);
+  $('exercise').innerHTML = `<h3>${esc(ex[0])}</h3><p>${esc(ex[1])}</p>
+    <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${enc(ex[2])}">Watch a lesson</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q=${enc(ex[3] + ' tuba sheet music free pdf')}">Find sheet music</a></div>`;
+  $('ski-tip').textContent = '“' + pick(TRIB.skiTips, 3) + '”';
+  if (TRIB.avatarQuotes && TRIB.avatarQuotes.length) {
+    const [qt, who] = pick(TRIB.avatarQuotes, 7);
+    $('wisdom-head').textContent = 'Avatar Quote of the Day'; $('wisdom').textContent = '“' + qt + '”'; $('wisdom-who').textContent = who;
+  } else {
+    $('wisdom-head').textContent = 'Tea-Shop Wisdom'; $('wisdom').textContent = '“' + pick(TRIB.wisdom, 7) + '”'; $('wisdom-who').textContent = 'Today’s thought, with a cup of jasmine tea';
+  }
+  $('costco-tip').textContent = pick(TRIB.costcoTips, 2);
+  const hours = WEEKDAY === 6 ? ['9:00–9:30 a.m.', 'Doors open to everyone at 9:30.'] : ['9:00–10:00 a.m.', 'Doors open to everyone at 10:00.'];
+  $('exec').innerHTML = `<div class="lbl">${WEEKDAY === 6 ? 'Saturday' : WEEKDAY === 0 ? 'Sunday' : 'Today'}</div><div class="big">${hours[0]}</div>
+    <p style="margin:6px 0 0">Executive members only. ${hours[1]} The quietest hour to shop.</p>`;
+}
+
+/* This Day in Music History, from Wikipedia */
+{
+  const MUSIC = /\b(album|song|songs|band|singer|songwriter|musician|composer|jazz|blues|orchestra|symphony|opera|concert|grammy|billboard|rapper|guitarist|pianist|trumpeter|saxophonist|drummer|bassist|tubist|trombonist|conductor|violinist|cellist|beatles|motown|rock and roll|hip hop|funk|soul music|musical|record label|woodstock|elvis|lyricist|vocalist|organist|bandleader)\b/i;
+  const draw = h => {
+    if (!h || (!h.events.length && !h.births.length)) { $('history').innerHTML = '<p class="muted">The record crates are being restocked. Check back tomorrow.</p>'; return; }
+    $('history').innerHTML = (h.events.length ? '<ul>' + h.events.map(e => `<li><b>${e.year}</b>${esc(e.text)}</li>`).join('') + '</ul>' : '') +
+      (h.births.length ? '<h4>Born on this day</h4><ul>' + h.births.map(e => `<li><b>${e.year}</b>${esc(e.text)}</li>`).join('') + '</ul>' : '') +
+      '<p class="note">From Wikipedia’s “On this day.”</p>';
+  };
+  const cached = cache.get('history');
+  if (cached) draw(cached);
+  else fetch(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/${MM}/${DD}`).then(r => r.json()).then(j => {
+    const fit = e => MUSIC.test(e.text + ' ' + (e.pages || []).map(p => p.description || '').join(' '));
+    const seen = new Set();
+    const events = (j.events || []).concat(j.selected || []).filter(fit).filter(e => { const k = e.year + e.text.slice(0, 40); if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => b.year - a.year);
+    const births = (j.births || []).filter(e => /\b(singer|musician|composer|guitarist|pianist|trumpeter|saxophonist|drummer|bassist|tubist|trombonist|conductor|rapper|songwriter|bandleader|vocalist|organist|violinist|cellist)\b/i.test(e.text)).sort((a, b) => b.year - a.year).slice(0, 4);
+    const h = {events: events.slice(0, 5), births}; cache.set('history', h); draw(h);
+  }).catch(() => draw(null));
+}
+
+/* ================= Book of the week ================= */
+{
+  const week = Math.floor((DAY - dayNumber(BOOK_WEEK_START)) / 7);
+  const b = TRIB.books[((week % TRIB.books.length) + TRIB.books.length) % TRIB.books.length];
+  $('book').innerHTML = `<div class="book"><div class="cover" id="cover">${esc(b[0])}</div><div>
+    <h3>${esc(b[0])}</h3><div class="by">by ${esc(b[1])}</div><p>${esc(b[2])}</p><p class="because" style="margin-top:6px">For fans of ${esc(b[3])}.</p>
+    <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q=${enc(b[0] + ' ' + b[1] + ' book')}">More about it</a></div></div></div>`;
+  const show = id => { if (!id) return; const img = new Image(); img.alt = b[0];
+    img.onload = () => { if (img.naturalWidth > 10) { const c = $('cover'); c.innerHTML = ''; c.classList.add('has-img'); c.appendChild(img); } };
+    img.src = `https://covers.openlibrary.org/b/id/${id}-M.jpg`; };
+  let hit = null; try { hit = localStorage.getItem('tt-cover-' + b[0]); } catch(e) {}
+  if (hit) show(hit);
+  else fetch(`https://openlibrary.org/search.json?title=${enc(b[0].replace(/\s*\(.*\)/, '').split(':')[0])}&author=${enc(b[1].split(' and ')[0])}&limit=1&fields=cover_i`)
+    .then(r => r.json()).then(j => { const id = j.docs && j.docs[0] && j.docs[0].cover_i; if (id) { try { localStorage.setItem('tt-cover-' + b[0], id); } catch(e) {} show(id); } }).catch(() => {});
+}
+
+/* ================= Memory of the day ================= */
+{
+  const empty = msg => $('memory').innerHTML = `<div class="polaroid empty"><span class="tape"></span>${icon(SKI ? 'skier' : 'tuba')}<div class="cap">Memories coming soon</div><div class="when">${msg}</div></div>`;
+  const draw = files => {
+    if (!files || !files.length) return empty('A new photo of Frank & Jenna every day');
+    const anniversary = files.filter(f => /^\d{4}-\d\d-\d\d/.test(f.name) && f.name.slice(5, 10) === `${MM}-${DD}`);
+    const f = anniversary.length ? anniversary[DAY % anniversary.length] : files[(DAY * 7 + 3) % files.length];
+    const m = f.name.match(/^(\d{4})-(\d\d)-(\d\d)[-_ ]?(.*)\.[a-z0-9]+$/i);
+    const raw = (m ? m[4] : f.name.replace(/\.[a-z0-9]+$/i, '')).replace(/[-_]+/g, ' ').trim();
+    const caption = /^(img|dsc|photo|pxl|image)\s*\d/i.test(raw) || !raw ? '' : raw.charAt(0).toUpperCase() + raw.slice(1);
+    let when = '';
+    if (m) {
+      const yrs = YEAR - +m[1];
+      when = anniversary.length && yrs > 0 ? `On this day, ${yrs} year${yrs > 1 ? 's' : ''} ago`
+        : new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], 12)).toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric', timeZone:'UTC'});
+    }
+    $('memory').innerHTML = `<div class="polaroid"><span class="tape"></span><img src="${esc(f.download_url)}" alt="${esc(caption || 'Frank and Jenna')}" loading="lazy">
+      ${caption ? `<div class="cap">${esc(caption)}</div>` : ''}${when ? `<div class="when">${esc(when)}</div>` : ''}</div>`;
+  };
+  const cached = cache.get('memories');
+  if (cached) draw(cached);
+  else fetch(`https://api.github.com/repos/${MEMORY_REPO}/contents/`).then(r => r.ok ? r.json() : []).then(list => {
+    const files = (Array.isArray(list) ? list : []).filter(f => f.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(f.name)).map(f => ({name: f.name, download_url: f.download_url}));
+    cache.set('memories', files); draw(files);
+  }).catch(() => draw([]));
+}
+}
+</script>
+</body>
+</html>

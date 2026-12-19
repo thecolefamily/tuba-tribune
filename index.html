@@ -596,7 +596,7 @@ const MEMORY_REPO = 'thecolefamily/frank-memories';      // GitHub repo for Memo
 const REVEAL_ENDS = Date.UTC(2026, 11, 26, 7, 0, 0);      // midnight Dec 26 in Denver: no wrapping paper after Christmas Day
 const FIRST_ISSUE = '2026-12-18';
 const BOOK_WEEK_START = '2026-12-14';                     // a Monday; the book changes every Monday
-const TIKTOK_URL = '';                                     // paste the TikTok collection link between the quotes
+const TIKTOK_URL = 'https://www.tiktok.com/t/ZP9aaH7WSpjHX-Vg5GY/';                                     // paste the TikTok collection link between the quotes
 const JAZZ_FEST = {start: '2027-04-22', end: '2027-05-02'};  // update each year when the dates are announced
 const GOOGLE_CLIENT_ID = '';                               // from Google Cloud (see the setup steps); leave blank until then
 const DRILL_WORDS = /\bdrill\b|\bMUTA\b|battle assembly|\bIDT\b/i;   // how drill events are recognized on his calendar
@@ -989,11 +989,11 @@ else {
     <span class="badge ${BADGE[type][0]}">${BADGE[type][1]}</span>
     <p>${esc(what)}</p><p class="why">${esc(why)}</p>
     <div class="btns">
-      <a class="btn solid" href="https://maps.apple.com/?daddr=${enc(dest)}&dirflg=d" target="_blank" rel="noopener">Directions</a>
+      <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&destination=${enc(dest)}&travelmode=driving" target="_blank" rel="noopener">Directions</a>
       <a class="btn" href="${esc(site)}" target="_blank" rel="noopener">Website</a>
       <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(dest)}" target="_blank" rel="noopener">Google reviews</a>
     </div>
-    <p class="note">“Directions” opens the iPhone Maps app with driving directions from wherever he is.</p></div>`;
+    <p class="note">“Directions” opens Google Maps with driving directions from wherever he is.</p></div>`;
 }
 
 /* ================= This Week + Next Drill =================
@@ -1188,7 +1188,7 @@ else {
     const where = [g.venue, g.address].filter(Boolean).join(', ');
     return `<div class="gig"><span class="badge paid">${when}</span><br><b>${esc(g.band || 'Gig')}</b> at ${esc(g.venue || '')}
       <div class="w muted">${prettyDate(g.date)}${g.start ? ' · ' + time12h(g.start) : ''}${g.end ? '–' + time12h(g.end) : ''}${g.notes ? ' · ' + esc(g.notes) : ''}</div>
-      ${where ? `<a class="cal" style="margin:0" href="https://maps.apple.com/?daddr=${enc(where)}&dirflg=d" target="_blank" rel="noopener">Directions</a>` : ''}
+      ${where ? `<a class="cal" style="margin:0" href="https://www.google.com/maps/dir/?api=1&destination=${enc(where)}&travelmode=driving" target="_blank" rel="noopener">Directions</a>` : ''}
       ${calLink({title: `Gig: ${g.band || ''} at ${g.venue || ''}`, date: g.date, start: g.start, end: g.end, location: where, details: g.notes || ''})}</div>`;
   }).join('') : '<p class="muted">No gigs on the books yet. Add them to gigs.js and they’ll show up here with directions and a calendar button.</p>';
   const next = upcoming[0];
@@ -1287,27 +1287,40 @@ fetch('tinydesk.json?v=' + Date.now()).then(r => r.json()).then(t => {
 /* ================= Memory of the day ================= */
 {
   const empty = msg => $('memory').innerHTML = `<div class="polaroid empty"><span class="tape"></span>${icon(SKI ? 'skier' : 'tuba')}<div class="cap">Memories coming soon</div><div class="when">${msg}</div></div>`;
+  // Reads the date (and an optional caption) from a photo's file name:
+  //   2024-06-15-our-wedding.jpg   -> June 15, 2024, caption "Our wedding"
+  //   20220709_150632.jpg          -> July 9, 2022 (phone camera style), no caption
+  const info = name => {
+    let m = name.match(/^(\d{4})-(\d\d)-(\d\d)[-_ ]?(.*)\.[a-z0-9]+$/i), y, mo, d, rest = '';
+    if (m) { [, y, mo, d, rest] = m; }
+    else if ((m = name.match(/^(?:IMG|PXL|VID|MVIMG|Screenshot)?[_-]?(\d{4})(\d\d)(\d\d)[_-]\d{6}/i))) { [, y, mo, d] = m; }
+    else rest = name.replace(/\.[a-z0-9]+$/i, '');
+    const ok = y && +y > 1990 && +y < 2100 && +mo >= 1 && +mo <= 12 && +d >= 1 && +d <= 31;
+    const raw = rest.replace(/[-_]+/g, ' ').trim();
+    const junk = !raw || /^[0-9a-f]{8} [0-9a-f]{4}/i.test(raw) || /^(img|dsc|dscn|photo|pxl|image|mvimg|screenshot)\b/i.test(raw) || /\d{3,}/.test(raw);
+    return {date: ok ? `${y}-${mo}-${d}` : '', caption: junk ? '' : raw.charAt(0).toUpperCase() + raw.slice(1)};
+  };
   const draw = files => {
     if (!files || !files.length) return empty('A new photo of Frank & Jenna every day');
-    const anniversary = files.filter(f => /^\d{4}-\d\d-\d\d/.test(f.name) && f.name.slice(5, 10) === `${MM}-${DD}`);
-    const f = anniversary.length ? anniversary[DAY % anniversary.length] : files[(DAY * 7 + 3) % files.length];
-    const m = f.name.match(/^(\d{4})-(\d\d)-(\d\d)[-_ ]?(.*)\.[a-z0-9]+$/i);
-    const raw = (m ? m[4] : f.name.replace(/\.[a-z0-9]+$/i, '')).replace(/[-_]+/g, ' ').trim();
-    const caption = /^(img|dsc|photo|pxl|image)\s*\d/i.test(raw) || !raw ? '' : raw.charAt(0).toUpperCase() + raw.slice(1);
+    const all = files.map(f => ({...f, ...info(f.name)}));
+    // Photos taken on today's date in past years come first ("On this day")
+    const anniversary = all.filter(f => f.date && f.date.slice(5) === `${MM}-${DD}` && f.date.slice(0, 4) < TODAY.slice(0, 4));
+    const f = anniversary.length ? anniversary[DAY % anniversary.length] : all[(DAY * 7 + 3) % all.length];
     let when = '';
-    if (m) {
-      const yrs = YEAR - +m[1];
-      when = anniversary.length && yrs > 0 ? `On this day, ${yrs} year${yrs > 1 ? 's' : ''} ago`
-        : new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], 12)).toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric', timeZone:'UTC'});
+    if (f.date) {
+      const yrs = YEAR - +f.date.slice(0, 4);
+      when = anniversary.length ? `On this day, ${yrs} year${yrs > 1 ? 's' : ''} ago`
+        : new Date(f.date + 'T12:00:00Z').toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric', timeZone:'UTC'});
     }
-    $('memory').innerHTML = `<div class="polaroid"><span class="tape"></span><img src="${esc(f.download_url)}" alt="${esc(caption || 'Frank and Jenna')}" loading="lazy">
-      ${caption ? `<div class="cap">${esc(caption)}</div>` : ''}${when ? `<div class="when">${esc(when)}</div>` : ''}</div>`;
+    $('memory').innerHTML = `<div class="polaroid"><span class="tape"></span><img src="${esc(f.download_url)}" alt="${esc(f.caption || 'Frank and Jenna')}" loading="lazy">
+      ${f.caption ? `<div class="cap">${esc(f.caption)}</div>` : ''}${when ? `<div class="when">${esc(when)}</div>` : ''}</div>`;
   };
   const cached = cache.get('memories');
-  if (cached) draw(cached);
+  if (cached && cached.length) draw(cached);   // an empty list is never cached, so new photos show up right away
   else fetch(`https://api.github.com/repos/${MEMORY_REPO}/contents/`).then(r => r.ok ? r.json() : []).then(list => {
     const files = (Array.isArray(list) ? list : []).filter(f => f.type === 'file' && /\.(jpe?g|png|gif|webp)$/i.test(f.name)).map(f => ({name: f.name, download_url: f.download_url}));
-    cache.set('memories', files); draw(files);
+    if (files.length) cache.set('memories', files);
+    draw(files);
   }).catch(() => draw([]));
 }
 }

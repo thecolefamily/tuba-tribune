@@ -398,7 +398,9 @@ def build_events():
 
 FAVORITES = ["soul rebels", "rebirth", "dirty dozen", "youngblood", "lake street dive", "bela fleck", "béla fleck",
              "flecktones", "sammy rae", "stevie wonder", "trombone shorty", "galactic", "preservation hall",
-             "tuba skinny", "hot 8", "snarky puppy", "vulfpeck", "lettuce", "the motet", "big gigantic"]
+             "tuba skinny", "hot 8", "snarky puppy", "vulfpeck", "lettuce", "the motet", "big gigantic",
+             "tame impala", "twiddle", "lucky chops", "glen david andrews", "jon batiste", "anderson paak",
+             "jacob collier", "cory wong", "greta van fleet", "lemon twigs", "herbie hancock"]
 GOOD_GENRES = re.compile(r"jazz|blues|r&b|funk|soul|world|reggae|latin|folk|classical|gospel", re.I)
 
 

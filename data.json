@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:49:35.473979+00:00",
+ "updated": "2026-12-19T01:10:27.698262+00:00",
  "denver": [
   {
    "title": "ICE explains work at Hudson detention center after judge ordered construction to stop",
@@ -7,6 +7,13 @@
    "source": "Colorado Public Radio",
    "domain": "cpr.org",
    "published": "2026-12-19T00:33:45+00:00"
+  },
+  {
+   "title": "Colorado veteran loses 12 llamas in reported dog attack, faces uncertain future for business",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEVzUEl6RjBPY1g3T0ltNGpoOXlac0pISWJxYWltQUJ1Y29XaEY1TG95Q05hdHE5SUVDSVg3Q1lJUjUzajdod0hDdk55VU1taEliZkRtMDF4SXMtXzU0YVJJYzk1S0NHVkF6NzNUS2ZsOURCTVprVWlQaXdDU0t1aE81cWdlWWNlakM1cGFDVVdRcHZxZlBmd2VuOTVyZ0dtdk81NklnRjcwa3prZE5mMnRHa0lrQ0F4amRDStIBwgFBVV95cUxNZnRQcWI1cm00a0tHZnJPMW5DVzFyS0R1Z0pRbnhibG5ZTHd1N1hHUThMRUlIWmNUclhNaVFXVzBweWlvamdETXRXSzNmUFBQVlRlc2g2aTM0N2xXUHFJSE8tbnRfcUhtV09obHpOU055NFdvYklDRVRNcFpIZml1djV0cWJaeUZXSC1VWGNyMGhYLTVqWC1aYi12ZXhOaHp2cEtjQkhYekRVQ3RnUTVLVDA3Y2hKSnhpQnhOSTVfQ1YzUQ?oc=5",
+   "source": "KDVR",
+   "domain": "kdvr.com",
+   "published": "2026-12-18T23:44:28+00:00"
   },
   {
    "title": "Latest forecast | Really nice weekend on deck ahead of winter weather early next week",
@@ -49,16 +56,16 @@
    "source": "Westword",
    "domain": "westword.com",
    "published": "2026-12-18T21:00:00+00:00"
-  },
-  {
-   "title": "How Denver could unlock millions for the Broncos stadium site",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDU2QU5zUnVwTVJSaVdXUW1TSFR1MklJTDlLRTFDa0tScVVOVVNfY25fWjJQdjQ4SXRlOUhDLWE5d0xuVUFFeEstMDlFM2hVRlJ0WGphWWljeGpGclllb0pzTzJ4bE9qemdCXy1JbmpJNWhwRGktTGoxWC1JNVNqcDd1ZG9LVWJCZkQ4bUd3di1jc0ZJX2dyUA?oc=5",
-   "source": "Axios",
-   "domain": "axios.com",
-   "published": "2026-12-18T20:30:51+00:00"
   }
  ],
  "rutherford": [
+  {
+   "title": "Lyndhurst girls basketball rolls in victory over Wood-Ridge",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUo3Qk5zcjJ0dXVWWWcybHlJR2hfUTdaRXdhdERfZkh4UEoxQ2JzWDdNM0tNVWhmajdzZHhqOWllVElsRVprSlRjWTFLSnVmbnhDWGVIOEpRaVpNQkUzUDh2NUFKMGo1dnEwV05fZ0VkWjVORHFLb1k3QVVmVXc1R0V6Y1c3anJNZ0FtbWZneGJ5SngwcTF5ZllDOFV5b0t6bUJNclB6cUtQRjFE?oc=5",
+   "source": "NJ.com",
+   "domain": "nj.com",
+   "published": "2026-12-19T01:00:00+00:00"
+  },
   {
    "title": "MURDER: Three Arrested, Juvenile Detained In Shooting Death Of Hackensack Man",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWNHTVVTMmZ3Y1BCVzllUFdhc043UVZIa3RkejkwbUswQUc2YnVvNHpOTHNjaGlYSTVpaUxjYmpkS01QQTdNV3VuTExxb3V5X0tnX0hPS3ZMSVpPMHJPcldRZF93ekNFcG1QZ1g4S0FibU96NkdleklQeXNReUVwTmJEbEx4N1k4UTVMQ09fMVo3NDI2czYtNWEzQlJ2dGdfbTBNZ0YwTHFkWmVzdnZyUnFXQmxFWG9ab3BodGNleXVfekt0UFJJVTRVUUdiOW5OT01iM1lzQ3E4VHE2Rnh0cWhtV1FvWndR?oc=5",
@@ -86,16 +93,302 @@
    "source": "Patch",
    "domain": "patch.com",
    "published": "2026-12-18T21:52:28+00:00"
-  },
-  {
-   "title": "16-year-old boy among 4 charged in deadly Teaneck High School football game shooting",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeURYNUdEdjRXQ1dPYmxpWDNCLXNtU0lUWk9PSDh1UzFwSjl5QURybGxOaGZzT0ZsbmlodFFQUUxrcjdGUllfZWFpWk56SjJZVVQxVS1odV85X3gwQ3JyVWE2UVJPcXoxQVUxNms5UE1BeGNybWx6bFNoLW5yWG1qcFJ2cmRZU0RsTjNNOGdENzBabW9XcFN4QVZHRkFBZkFWOHhoMmFtUGg2WEJNSUhjSVVGWTV3Y29XZ0E?oc=5",
-   "source": "NJ.com",
-   "domain": "nj.com",
-   "published": "2026-12-18T21:45:00+00:00"
   }
  ],
- "events": {},
+ "events": {
+  "title": "Things to do in Denver this weekend, Dec. 18-20",
+  "link": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/",
+  "items": [
+   {
+    "name": "Charlie Brown goes to the Nutcracker Christmas Jazz Show",
+    "venue": "St Julien Hotel & Spa, 900 Walnut St., Boulder",
+    "time": "6-9 p.m.",
+    "price": "No cover",
+    "free": true,
+    "link": "https://stjulien.com/event/charlie-brown-goes-to-the-nutcracker-christmas-jazz-show-3/",
+    "cat": "Music and nightlife",
+    "score": 8,
+    "day": "Fri",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Face Vocal Band presents Christmas, Christmas, Christmas",
+    "venue": "Paramount Theatre, 1621 Glenarm Place",
+    "time": "",
+    "price": "7:30 p.m. Prices vary",
+    "free": false,
+    "link": "https://www.ticketmaster.com/face-vocal-band-presents-christmas-christmas-denver-colorado-12-19-2026/event/1E006503AD4BA898?camefrom=CFC_KSE_wZMc5Iv2w0ud2gDh5lfwTA&utm_source=wZMc5Iv2w0ud2gDh5lfwTA&utm_medium=wZMc5Iv2w0ud2gDh5lfwTA&utm_campaign=wZMc5Iv2w0ud2gDh5lfwTA",
+    "cat": "Music and nightlife",
+    "score": 8,
+    "day": "Sat",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "The Cruella Christmas Party",
+    "venue": "Club Vinyl, 1082 Broadway",
+    "time": "7 p.m.-midnight",
+    "price": "$21",
+    "free": false,
+    "link": "https://www.eventbrite.com/e/the-cruella-christmas-party-tickets-2006351612683",
+    "cat": "Music and nightlife",
+    "score": 7,
+    "day": "Sun",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "The Salvation Army Front Range Brass Band Christmas Concert at Denver Union Station",
+    "venue": "Denver Union Station – Outdoor Christmas Tree, 1701 Wynkoop St.",
+    "time": "11 a.m.-1 p.m.",
+    "price": "Free",
+    "free": true,
+    "link": "https://www.denverunionstation.com/events/salvation-army-christmas-concert-at-denver-union-station/",
+    "cat": "Music and nightlife",
+    "score": 6,
+    "day": "Fri",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Denver’s Third Annual Mile High Drone Shows",
+    "venue": "Tivoli Quad on Auraria Campus, Sculpture Park at the Denver Performing Arts Complex and Peaks Lounge at Hyatt Regency Denver at Colorado Convention Center",
+    "time": "7 p.m.",
+    "price": "Free",
+    "free": true,
+    "link": "https://visitdenver.com/milehighholidays/drone-shows/",
+    "cat": "Just for fun",
+    "score": 5,
+    "day": "Sat–Sun",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Cherry Creek Holiday Market",
+    "venue": "105 Fillmore St.",
+    "time": "11 a.m.-9 p.m.",
+    "price": "No cover",
+    "free": true,
+    "link": "https://cherrycreeknorth.com/event/cherry-creek-holiday-market/",
+    "cat": "Just for fun",
+    "score": 4,
+    "day": "Fri–Sun",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Denver Christkindlmarket",
+    "venue": "Auraria Campus Tivoli Quad, 1000 Larimer St.",
+    "time": "11 a.m.-9 p.m.",
+    "price": "No cover",
+    "free": true,
+    "link": "https://www.christkindlmarketdenver.com/",
+    "cat": "Just for fun",
+    "score": 4,
+    "day": "Fri–Sun",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "The Collective at BASECAMP",
+    "venue": "BASECAMP Market Station, 1655 Market St.",
+    "time": "5-8 p.m.",
+    "price": "Free",
+    "free": true,
+    "link": "http://google.com/url?q=https://marketstationdenver.com/the-collective-at-basecamp/&source=gmail&ust=1796400934479000&usg=AOvVaw3TWwpAyiNF8s9A2pAjK4aJ",
+    "cat": "Art, culture, and media",
+    "score": 4,
+    "day": "Fri–Sun",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Merry Market Denver 2026",
+    "venue": "McGregor Square, 1901 Wazee St.",
+    "time": "11 a.m.-9 p.m.",
+    "price": "No cover",
+    "free": true,
+    "link": "https://www.mcgregorsquare.com/event/events-merry-market-denver-2/2026-12-19/",
+    "cat": "Just for fun",
+    "score": 4,
+    "day": "Sat–Sun",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Drag Queen Bingo Brunch",
+    "venue": "Milk Market, 1800 Wazee St., Suite 100",
+    "time": "11 a.m.-1 p.m.",
+    "price": "No cover",
+    "free": true,
+    "link": "https://dairyblock.com/events/drag-queen-bingo-brunch-3/2026-12-27/",
+    "cat": "Eat and drink",
+    "score": 4,
+    "day": "Sun",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "The Nutcracker and Food and Resource Drive",
+    "venue": "Ellie Caulkins Opera House, 1385 Curtis St.",
+    "time": "",
+    "price": "7:30 p.m. Prices vary",
+    "free": false,
+    "link": "https://coloradoballet.org/The-Nutcracker",
+    "cat": "Comedy and theater",
+    "score": 3,
+    "day": "Fri",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Denver: Holiday Lights Tour",
+    "venue": "Starting at 1701 Wynkoop St.",
+    "time": "6-8 p.m.",
+    "price": "$26-$49",
+    "free": false,
+    "link": "https://www.getyourguide.com/denver-l948/christmas-activities-tc14/?partner_id=J4KRDXX&utm_medium=online_publisher&cmp=denverholiday&fbclid=IwY2xjawWQyY1leHRuA2FlbQIxMABwZG9mBWJyaWQRMXR3RlE4ZG9ibm16UWswM0xzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfp9yFIvc13ogjrS5ib7qCvI1WwnPgu3C861qv7V5jpWAJYnWXf0z3hrkz-4U_aem_E2A3m_HMtHVLDZDofwMrZA",
+    "cat": "Just for fun",
+    "score": 3,
+    "day": "Sat",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Christmas in Color",
+    "venue": "Red Rocks Park & Amphitheatre, 18300 W. Alameda Parkway, Morrison; Water World, 8801 N. Pecos St., Federal Heights; and Centennial, 13600 Eagle Rock Road, Englewood",
+    "time": "Times vary by location",
+    "price": "Prices vary",
+    "free": false,
+    "link": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26?_gl=1*1e58dit*_gcl_au*OTEzMDAyODU1LjE3OTY5MTM0MjQ.",
+    "cat": "Just for fun",
+    "score": 2,
+    "day": "Fri–Sun",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "A Christmas Carol",
+    "venue": "Denver Center for the Performing Arts Wolf Theatre, 1101 13th St.",
+    "time": "7 p.m.",
+    "price": "$41-$195",
+    "free": false,
+    "link": "https://www.denvercenter.org/tickets-events/a-christmas-carol/",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Fri–Sun",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Kelsey Cook",
+    "venue": "Comedy Works South, 5345 Landmark Place, Greenwood Village",
+    "time": "9:15 p.m.",
+    "price": "$36-$41",
+    "free": false,
+    "link": "https://comedyworks.com/comedians/kelsey-cook",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Fri",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Billy Failing’s Holiday Sleigh Ride",
+    "venue": "Cervantes’ Masterpiece Ballroom, 2637 Welton St.",
+    "time": "8 p.m.",
+    "price": "$25-$40",
+    "free": false,
+    "link": "https://etix.com/ticket/e/1060927?fbclid=IwY2xjawWQyI1leHRuA2FlbQIxMABwZG9mBWJyaWQRMXR3RlE4ZG9ibm16UWswM0xzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfM-l5DBBpKThhu3wV5zchf9q-bv3oQAx9MFu6DyU758I5997e8b_UL-k2wL8_aem_4g4Qb9m1JN67wh1-JryDKg",
+    "cat": "Music and nightlife",
+    "score": 2,
+    "day": "Fri–Sat",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "The Nutcracker",
+    "venue": "Ellie Caulkins Opera House, 1385 Curtis St.",
+    "time": "",
+    "price": "1 p.m. and 6:30 p.m. Prices vary",
+    "free": false,
+    "link": "https://coloradoballet.org/The-Nutcracker",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Sat–Sun",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Josh Blue",
+    "venue": "The Newman Center, 2344 Iliff Ave.",
+    "time": "",
+    "price": "6 p.m. and 8:30 p.m. Prices vary",
+    "free": false,
+    "link": "https://newmancenter.evenue.net/events/JBL",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Sat",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Together for the Holidays",
+    "venue": "Armstrong Center at CCU, 113 S. Campus Drive, Lakewood",
+    "time": "2:30-4:30 p.m.",
+    "price": "Free (ages 12 and under), $13-$23 (ages 13-21), $37-$42 (age",
+    "free": false,
+    "link": "https://www.eventbrite.com/e/together-for-the-holidays-tickets-1997051762581?aff=ebdsoporgprofile",
+    "cat": "Music and nightlife",
+    "score": 2,
+    "day": "Sat–Sun",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "AHEE",
+    "venue": "Mission Ballroom, 4242 Wynkoop St.",
+    "time": "7 p.m.",
+    "price": "$50",
+    "free": false,
+    "link": "https://www.axs.com/events/1447619/ahee-tickets",
+    "cat": "Music and nightlife",
+    "score": 2,
+    "day": "Sat",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "Geoff Tice",
+    "venue": "Comedy Works South, 5345 Landmark Place, Greenwood Village",
+    "time": "6 p.m.",
+    "price": "$12-$19",
+    "free": false,
+    "link": "https://comedyworks.com/comedians/geoff-tice",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Sun",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "Kevin Fitzgerald",
+    "venue": "Comedy Works Downtown, 1226 15th St.",
+    "time": "",
+    "price": "7 p.m $19",
+    "free": false,
+    "link": "https://comedyworks.com/comedians/kevin-fitzgerald-presents",
+    "cat": "Comedy and theater",
+    "score": 2,
+    "day": "Sun",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "Grinch Drag Brunch",
+    "venue": "Denver Improv, 8246 E.",
+    "time": "2-4 p.m.",
+    "price": "$31-$49",
+    "free": false,
+    "link": "https://www.ticketweb.com/event/grinch-drag-brunch-denver-improv-tickets/15094293?pl=denverimprov&REFID=denverWP&_gl=1%2A1sanveh%2A_gcl_au%2AMTgyNTU4MTU3MS4xNzk0NDQ3MTM4%2A_ga%2ANzIyODMzNjM5LjE3NzI2Mzk3NDM.%2A_ga_WCL648ZCZH%2AczE3OTY2NzEzMTEkbzM1JGcxJHQxNzk2NjcxMzE5JGo1MiRsMCRoNDYyMTQ3MDEz%2A_ga_6E1WSZ6XV8%2AczE3OTY2NzEzMTEkbzE0JGcxJHQxNzk2NjcxMzE5JGo1MiRsMCRoMTAxNTg1NzUwOQ..&fbclid=IwY2xjawWQyhNleHRuA2FlbQIxMABwZG9mBWJyaWQRMXR3RlE4ZG9ibm16UWswM0xzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf2OjFmeRHn4BHnJ1wG3WB3jbolQMt2MwUjns0oqGMf8Km3O9m7VHvfLILmnw_aem_vWPyyoXMa4WqfXbFt96fTg",
+    "cat": "Eat and drink",
+    "score": 2,
+    "day": "Sun",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "Cookie Bake-Off",
+    "venue": "Fiction Beer Co., 7101 E. Colfax Ave.",
+    "time": "2-5 p.m.",
+    "price": "Free",
+    "free": true,
+    "link": "https://www.facebook.com/events/1842638793607614/?acontext=%7B%22event_action_history%22%3A[%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22calendar_tab_event%22%2C%22surface%22%3A%22bookmark_calendar%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22calendar_interested_events_unit%22%2C%22surface%22%3A%22bookmark_calendar%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+    "cat": "Eat and drink",
+    "score": 1,
+    "day": "Sat",
+    "date": "2026-12-19"
+   }
+  ]
+ },
  "concerts": [],
  "redrocks": [
   {

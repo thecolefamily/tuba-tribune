@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Look for a new Tiny Desk
-        run: python3 scripts/tiny_desk.py
+        run: python3 tiny_desk.py
       - name: Save
         run: |
           git config user.name "Tuba Tribune Bot"

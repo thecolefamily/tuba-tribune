@@ -1,1 +1,253 @@
-{"updated": null, "denver": [], "rutherford": [], "events": {}, "concerts": [], "costco": []}
+{
+ "updated": "2026-12-19T00:49:35.473979+00:00",
+ "denver": [
+  {
+   "title": "ICE explains work at Hudson detention center after judge ordered construction to stop",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zd2tQUnN6d2k4dmppamRjd0dHMDRNQ0N5anRRNVZrWVhUZEhtajBsR194bGxFWFFYZTJKTXdKT0NwZUVpNVByQ0E3YWJtaWNHS0FnaE03aGt6YlNUR0x6NFVSVm9VbVFRQ3JIbWx6N1o?oc=5",
+   "source": "Colorado Public Radio",
+   "domain": "cpr.org",
+   "published": "2026-12-19T00:33:45+00:00"
+  },
+  {
+   "title": "Latest forecast | Really nice weekend on deck ahead of winter weather early next week",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUhRVExkbG9rbmVNN3N1WWoxWThPUUttQ0IxaVA4cDZKc2xZZVJlcF9rbHNTNTE5TFBwOWhrd004VzJIUG0xUTZLRklXYVpUeWV5eDVUWTI5bVlJa21qd2RLZmYyb0ZNRHNYcEJlbDRaSHd5T0lHRzNpZUpHZk1mSzdBQUVqR1huckZBZjEybGtOS1EtVU9lWVNzZ1BIX3lkbEQ1U1J0UGVRUWVJLVVfYjhJZWFsYVlxSWRGa0ZNWk5Ca19iVHdKWQ?oc=5",
+   "source": "9NEWS",
+   "domain": "9news.com",
+   "published": "2026-12-18T23:36:00+00:00"
+  },
+  {
+   "title": "'Naughty and Nice' list released by Denver International Airport",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTjhLbUw2aWxGQ2gtVmFOaEZXSzNDSTAta3NjN1FZSE1nYUZidlFWRzYzY2hDYlppdlpqUmtPY19mVmE4UE4yZW9HZVlHVjdOMk1MckdPSUthSGZ3NTRhN2Jod0ZzVWFKaDlYYWdEclQ4NlAyVDBOb0t0d0FBVjdRbUVSSDM4TmdHRFQ5WmkwS0ttS3ZSQmhQWFFPYm1xdWdjUkFpNkhGbVExQXcwOUtONm5sMVNhYVpBaWVmVW9JZXhoRkNZWjM3NTIzVXZxRUFOZWhNNg?oc=5",
+   "source": "9NEWS",
+   "domain": "9news.com",
+   "published": "2026-12-18T23:11:00+00:00"
+  },
+  {
+   "title": "Virginia woman convicted of defrauding Idaho Springs cable car company",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFVSaVVpRl9FT196UVA1UEdVbzBISXBKc2RBdWpIX0M1WERYSENLcGUyZk9iOVdSX243M1kzS191anBtVVVycmE0aHpTU1FOMk1qUFlVTDFmendIVUczM29KMENYMUU0WDNtZkNidlZRQllEamE2bWJIVVlSWWNEb0ZlQ3laQTBHWU9yOUc5RUs0Y0szY3pSa18ycWhfcWM40gGmAUFVX3lxTE04eGN1WUhvRUw0WmRoUlMzaFJub2ZycmU4cWJ2NUFSVXNXMzVkQ3o0cHpyYVI5ODIxUlBxd00tZ1A2Z1dLS21UWmVUT2phZUNaSDI5bmgwWUdqdUpGSUxQek9weG5FNjBYZ0pQclJQekh0MzRJeEx3Vm8tWDRzV2Y4RVU4LUh5YUlwdUtDZmhXNUV4a09kWk9zcWdvQ3U2VTFycm0yckE?oc=5",
+   "source": "KDVR",
+   "domain": "kdvr.com",
+   "published": "2026-12-18T22:44:08+00:00"
+  },
+  {
+   "title": "Man arrested in connection with violent crime spree spanning Denver and Aurora, police say",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGxZeUhNLW9MTXJ0S2VjQllTdDhPa3BKMEhMU3R3Z3hPbmxxbmEybmJaUzR2LXZ6OUROcE1YRzdlRU9ETHFVaVV3dU5BdV96MGxCbjVleXdVVUlYYjBQbkNhd0FoUFNYajVUMUhjQXg5X2JMMkRkRWdVaDg1MVBwenl4bkpIczhGWkRFdjZyaFRKM2I5NW1JZWxvSnFVU2lKcXpxa3d5b2VSd0xoMmJweWo4dlVOSU83NlpyMA?oc=5",
+   "source": "Denver7",
+   "domain": "denver7.com",
+   "published": "2026-12-18T21:48:25+00:00"
+  },
+  {
+   "title": "Man who tampered with Jax Gratton’s body sentenced to more than 13 years in prison",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2tFaXZTcjJiX1FVbUFIa2k1U293bWoxN3hVY01tZ3BHYlpNVjhhc29ORWhXaGtGbENCcmxHNy1SWlJUT1VFMlJMVkFwVkZaNThzNDlSbm9VSFpBM1RoVkhsZG1vN2M4R1hiMFpUU3d5ak1SRlVtVUxzeUJHRTRpekR6ek50YkNOOU9XRnczNmN3WFU3VldUb1NIU0NnZWlESHFkV2Zobkp0TC1HeHBKZUNWM3ZsLW8?oc=5",
+   "source": "Denver7",
+   "domain": "denver7.com",
+   "published": "2026-12-18T21:37:29+00:00"
+  },
+  {
+   "title": "Denver’s best New Year’s Eve parties, dinners and events",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTkhJUTNsV3N3Z2ZQYXFZVjZlek11TEx2ZTU4T2hLZElLWU5tbURPS2o4M2Y3T282R2hIZE5ERVJIMXBpLU4xVkxHYXY3NG5UZEpyQmt2YzN2SXdsWFE0WVAxX2tvaWEzWmR4TndoSTItZ3Q4U0lxMXhHMnhEeUNpYi1EUkwyNk5ua0lFWVVR?oc=5",
+   "source": "Westword",
+   "domain": "westword.com",
+   "published": "2026-12-18T21:00:00+00:00"
+  },
+  {
+   "title": "How Denver could unlock millions for the Broncos stadium site",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDU2QU5zUnVwTVJSaVdXUW1TSFR1MklJTDlLRTFDa0tScVVOVVNfY25fWjJQdjQ4SXRlOUhDLWE5d0xuVUFFeEstMDlFM2hVRlJ0WGphWWljeGpGclllb0pzTzJ4bE9qemdCXy1JbmpJNWhwRGktTGoxWC1JNVNqcDd1ZG9LVWJCZkQ4bUd3di1jc0ZJX2dyUA?oc=5",
+   "source": "Axios",
+   "domain": "axios.com",
+   "published": "2026-12-18T20:30:51+00:00"
+  }
+ ],
+ "rutherford": [
+  {
+   "title": "MURDER: Three Arrested, Juvenile Detained In Shooting Death Of Hackensack Man",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWNHTVVTMmZ3Y1BCVzllUFdhc043UVZIa3RkejkwbUswQUc2YnVvNHpOTHNjaGlYSTVpaUxjYmpkS01QQTdNV3VuTExxb3V5X0tnX0hPS3ZMSVpPMHJPcldRZF93ekNFcG1QZ1g4S0FibU96NkdleklQeXNReUVwTmJEbEx4N1k4UTVMQ09fMVo3NDI2czYtNWEzQlJ2dGdfbTBNZ0YwTHFkWmVzdnZyUnFXQmxFWG9ab3BodGNleXVfekt0UFJJVTRVUUdiOW5OT01iM1lzQ3E4VHE2Rnh0cWhtV1FvWndR?oc=5",
+   "source": "TAPinto",
+   "domain": "tapinto.net",
+   "published": "2026-12-19T00:26:15+00:00"
+  },
+  {
+   "title": "WWII Veteran Who Drove Bergen County Students On School Bus Has Died",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRE5lbDh3Uk5CTjlvWlMtbFRZLUR5WG5ieTQ0NWtYazJaVVJGcE95R2NYMC1yTkJVRUdzSTN5ZVFjNHpzM2JxaWR2TDNvZTVSTWFGaWsxcWYzOERyMWI5TzJhX0VXX21UY2F6bnZwNktfNnBxVDNhVlZXUEI5OVlHT0JNWDhqWHR5QUFiU0ZxSEVNb1NvV2tDRng1UC1fRWx6bnNzN2Z6c9IBvAFBVV95cUxPWXJJcGZGSE9JZ1dvWFhfVkVWTmo2QkhYeWQzczA4dnZueEs1d0pVQ1dnQmpDa3JoWTZNdTI4bEVRTGdIUUhpWi1yTFRqdnVRSGFhU1Rselh5QzVlcmZrQnJpWVFIWlNsM2d0TloweTJ3VTRlT3g3VUlPTG1yVVp0OHZNWGdFVkpXMXhKdF8xc0doOXR4UmxMVC1zcWIyTUFRMFhqYV9RNlFjQVpDMlM3cGZVN2FfWVNrcHNLYg?oc=5",
+   "source": "Patch",
+   "domain": "patch.com",
+   "published": "2026-12-18T23:11:42+00:00"
+  },
+  {
+   "title": "10 most expensive homes sold in Bergen County, Dec. 7-13",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VmX2c0Yzd6Y3BHTWtQVVdWUUkxSkpPb1RXODFlQW5GVEJldFFVZ1dnTFlBYmlvTk1TX1lMeEpVU0JiVUwxY0x1a3lRMU5GXzVCM3AtdmpDSkdDaDh1aHZVOVhwUzlFc1ZiSm5Sdm5oQm9EU3p1QmJaSldQYVpBYl92TmlvUVVabHdLREpZS0RKRHM2ZmJEWVROUy1CVFNMRmxBTQ?oc=5",
+   "source": "NJ.com",
+   "domain": "nj.com",
+   "published": "2026-12-18T21:56:00+00:00"
+  },
+  {
+   "title": "Man Killed Elizabeth Woman In Motel Room, Dumped Her In NY: Bergen County Prosecutors",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGlnXy1IMkdLYzZzSXdQbG9sOGhrS0hOZHZoVElpR05pNEt0eXU1cnhILUtyY0RSRVpuVUI4RTNpZVpVMHN1VDAwZlhJVy1CMHBpcURUZ2FpR01uY3EtS3JESlo0QUp3OWxjanVHQ3lORmhQaEd0UU5DdGpSendwU1pSSi00SGZQS0tySjZIQnJGODJKQm5lcGhvVE1sSHlnbmJEdWs0UHVQR3fSAdoBQVVfeXFMTVlNcXl5U3JZT1BNcmFNY2JRSldZTmNXb0lhZ2xCMm1jRnhpYmpsTEhxRkZ0UzBGaG9vaFIyOUY5SjQ1YzYyakpmY1c4cUxGWTNYT19lczEwT2s1Yk1DVUNLbDdFaXRsbTA5dTN1alNxMWlhTlhsU09UMC1TRERzbjlCOHEyZGVJM01Gb0lxZTd2aldhc0JGcmlodEVUcEVJNEE4RHQxUkFoamFSWVhDWk5PTm1ZZFpiQlQ1Zm9LRTFEWHl4eGhzMmNxOFhNWmxITkdGTjZ4M0poQkE?oc=5",
+   "source": "Patch",
+   "domain": "patch.com",
+   "published": "2026-12-18T21:52:28+00:00"
+  },
+  {
+   "title": "16-year-old boy among 4 charged in deadly Teaneck High School football game shooting",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeURYNUdEdjRXQ1dPYmxpWDNCLXNtU0lUWk9PSDh1UzFwSjl5QURybGxOaGZzT0ZsbmlodFFQUUxrcjdGUllfZWFpWk56SjJZVVQxVS1odV85X3gwQ3JyVWE2UVJPcXoxQVUxNms5UE1BeGNybWx6bFNoLW5yWG1qcFJ2cmRZU0RsTjNNOGdENzBabW9XcFN4QVZHRkFBZkFWOHhoMmFtUGg2WEJNSUhjSVVGWTV3Y29XZ0E?oc=5",
+   "source": "NJ.com",
+   "domain": "nj.com",
+   "published": "2026-12-18T21:45:00+00:00"
+  }
+ ],
+ "events": {},
+ "concerts": [],
+ "redrocks": [
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-19",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-20",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-21",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-22",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-23",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-24",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-26",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-27",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-28",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/",
+   "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Christmas in Color",
+   "date": "2026-12-29",
+   "support": "",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/",
+   "venue": "Red Rocks Amphitheatre"
+  }
+ ],
+ "alerts": [],
+ "nola": [
+  {
+   "title": "Lettuce Honors The Meters With New Single “M.O.T.N.S.”",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaTEyalc1d0ZQTUtLYnZ6bFJDMndURW5EMGpBT2pNd1haQU9zUGQzM2QxSUNxT3ZrbTNEeHhadnpyejZ3ZHBiTnhmOFpURkVMbFdQOWp2dHZoVmUyWUJxRkgwZzY4a2hPcU4yWjhnLXQ4RHdZaEdBbTJFWERRQ0FLY0ExLVljM05tQXJjWERjTTlud0U?oc=5",
+   "source": "Grateful Web",
+   "domain": "gratefulweb.com",
+   "published": "2026-12-18T21:11:09+00:00"
+  },
+  {
+   "title": "BGS Class of 2026: The Year in Roots Music",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXB6Z3c1dkJpX0xkbmJpQjYzS3RydEh3REkzTG43VDBFbVVyeDFYOEgwS1lEcVcyNFVXbFFQVTNWUDZSaHhTd05hNmoxZXFMMk04SnJFNE5GUGVBcVBvaGpNQ2pKLUtUNWpIaTJXSnJnV2pySVV2U2JZNDhGQ3RjQlFHTVpQdWhY?oc=5",
+   "source": "The Bluegrass Situation",
+   "domain": "thebluegrasssituation.com",
+   "published": "2026-12-18T19:12:37+00:00"
+  },
+  {
+   "title": "Burgamy-Hancock New Originators Recapture Early New Orleans Jazz on DOWN IN HONKY TONK TOWN",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ0NZSEw2YlJyd1hzcXUzQUREQ0FCd2k2VUNXRi03QVBqa1NSdkxZQVRqZWxjYi0xdUlZaVREenBEbUVyN1Q0Y1V2RWQ0YjU5NjBqSXh5bjFJdkV5alZpeVNpQjhKLWFjS0FuVm1iZ0ZxbUtkWEY4RGZnc2xUbUFQNW9qR09VSkVVU25PWmY3b3dNWXdyN1RUTDVwaU9saWdCQVIzemZiZ0lJbkxvZnFUMWdjT25jQTRCaVdtbUVGMWwtTTFmaDVIbnVDYUdyUzlGOGNZRkl0SkZrZjhC?oc=5",
+   "source": "BroadwayWorld",
+   "domain": "broadwayworld.com",
+   "published": "2026-12-18T19:09:11+00:00"
+  },
+  {
+   "title": "How did barges and towboats help the Port of New Orleans grow after World War II?",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmRWM2dxNXBJdGt0RDh4bWtkdkpTS1JrTndSMGpYM1JwaEtBVk9fNFliRWQ4eDBiMGlVdDNlUjVjT0ptenVFeGRZaXBqSk1DbThoTlB2NTU0SGpYSE5tVDQ0dUZiNmJXMXBPRmVCd2lub191Vnp3ZzcyQi1xcWNZWEY3TzM2RGFHb0RnSVoyYkkySjhaX3NQS1Z1TU1jSmtud0o5ZjZiVUx1M0FLR25oSjBFWQ?oc=5",
+   "source": "Britannica",
+   "domain": "britannica.com",
+   "published": "2026-12-18T15:44:03+00:00"
+  }
+ ],
+ "costco": [
+  {
+   "title": "Costco January 2027 Coupon Book",
+   "link": "https://www.costcoinsider.com/costco-january-2027-coupon-book/",
+   "published": "2026-12-16T07:36:15+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco December 7th 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-december-7th-2026-coupons/",
+   "published": "2026-12-07T07:38:25+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco November 30th 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-november-30th-2026-coupons/",
+   "published": "2026-11-30T22:26:32+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco November 23rd 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-november-23rd-2026-coupons/",
+   "published": "2026-11-24T05:41:29+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco November 9th 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-november-9th-2026-coupons/",
+   "published": "2026-11-09T05:19:43+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco December 2026 Coupon Book",
+   "link": "https://www.costcoinsider.com/costco-december-2026-coupon-book/",
+   "published": "2026-11-08T07:25:16+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco November 2nd 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-november-2nd-2026-coupons/",
+   "published": "2026-11-02T05:58:32+00:00",
+   "source": "Costco Insider"
+  },
+  {
+   "title": "Costco October 26th 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-october-26th-2026-coupons/",
+   "published": "2026-10-26T23:25:37+00:00",
+   "source": "Costco Insider"
+  }
+ ]
+}

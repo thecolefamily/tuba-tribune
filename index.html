@@ -302,7 +302,8 @@ section{position:relative}
   .why{font-style:italic}
   @media (max-width:640px){ .ev-cols{grid-template-columns:1fr} }
   </style>
-  <div class="banner"><div class="icons i5"></div><h2>Out &amp; About</h2><p>Things to do, places to eat, people to meet</p></div>
+  <div class="banner"><div class="icons i5"></div><h2>Out &amp; About</h2><p>Things to do, places to eat, people to meet</p>
+    <div class="btns" style="justify-content:center"><a class="btn" id="guide-link" href="#" target="_blank" rel="noopener">📖 Our Denver guide</a></div></div>
   <div class="row r-main col-rule">
     <section>
       <h2 class="kicker"><svg class="k"></svg>Things to Do This Week</h2>
@@ -558,6 +559,7 @@ section{position:relative}
   <div class="parade" id="parade"></div>
   <footer>
     <div>The Tuba Tribune · Delivered fresh twice daily to Frank, from Jenna</div>
+    <div><a id="guide-foot" href="#" target="_blank" rel="noopener">Denver &amp; Beyond: our local guide</a></div>
     <div id="updated" class="muted"></div>
   </footer>
 </div>
@@ -821,13 +823,38 @@ const MEET = [
   ['Denver Public Library events','https://www.denverlibrary.org/events'],
   ['Visit Denver: this weekend','https://visitdenver.com/events/this-weekend/']
 ];
+function guideBox(){
+  const G = TRIB.guide; if (!G) return '';
+  const inSeason = G.things.filter(t => !t[7].length || t[7].includes(MONTH));
+  const week = Math.floor((DAY + 3) / 7);                     // changes every Monday
+  const [name, town, addr, url, desc, drive, page] = inSeason[(week * 5) % inSeason.length];
+  const dest = `${name.replace(/\s*\(.*\)/, '')}, ${addr}`;
+  // First Friday art walk on Santa Fe: show it in the week leading up to it
+  let ff = `${YEAR}-${MM}-01`; while (new Date(ff + 'T12:00:00Z').getUTCDay() !== 5) ff = isoPlus(ff, 1);
+  if (ff < TODAY) { const nm = MONTH === 12 ? `${YEAR + 1}-01-01` : `${YEAR}-${pad(MONTH + 1)}-01`; ff = nm; while (new Date(ff + 'T12:00:00Z').getUTCDay() !== 5) ff = isoPlus(ff, 1); }
+  const ffDays = dayNumber(ff) - DAY;
+  const ffLine = ffDays <= 7 ? `<p style="margin:8px 0 0"><b>${ffDays === 0 ? 'Tonight' : ffDays === 1 ? 'Tomorrow' : prettyDate(ff)}:</b> First Friday Art Walk on Santa Fe Drive. Galleries, breweries and food nearby.
+      ${calLink({title: 'First Friday Art Walk on Santa Fe', date: ff, start: '17:30', end: '21:30', location: '858 Santa Fe Dr, Denver, CO 80204', details: 'https://artdistrictonsantafe.com/'})}</p>` : '';
+  return `<div style="background:var(--paper2);border-left:5px solid var(--accent);padding:12px 14px;margin:0 0 14px">
+    <div class="sub-h" style="margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span>From our Denver guide</span><a href="${esc(G.link)}" target="_blank" rel="noopener" style="color:var(--accent)">Open the guide ›</a></div>
+    <div><b style="font-family:var(--head);font-size:19px">Pick of the week: ${esc(name)}</b><div class="w muted" style="font-size:13.5px">${town !== 'Denver' ? esc(town) + ' · ' : ''}about ${esc(drive)} from home · guide page ${page}</div>
+      <p style="margin:6px 0">${esc(desc)}</p>
+      <div class="btns" style="margin-top:4px">${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Website</a>` : ''}<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${enc(dest)}&travelmode=driving" target="_blank" rel="noopener">Directions</a></div></div>
+    ${ffLine}
+    <p style="margin:10px 0 0"><b>This month in Denver:</b> ${esc(G.months[MONTH - 1])}</p></div>`;
+}
 function renderEvents(d){
-  const ev = d.events || {}, items = ev.items || [], shows = d.concerts || [];
+  const ev = d.events || {}, shows = d.concerts || [];
+  // Events that are also in the Denver guide get a badge and go to the top of their list
+  const gkey = x => x.toLowerCase().replace(/\(.*?\)|–.*$/g, '').replace(/[^a-z0-9 ]/g, '').trim();
+  const gnames = (TRIB.guide ? TRIB.guide.things : []).map(t => gkey(t[0])).filter(n => n.length > 5);
+  const inGuide = e => gnames.some(n => gkey(e.name + ' ' + (e.venue || '')).includes(n));
+  const items = (ev.items || []).map(e => ({...e, guide: inGuide(e)})).sort((a, b) => (b.guide ? 1 : 0) - (a.guide ? 1 : 0));
   const line = e => `<li><a class="t" href="${esc(e.link || ev.link || '#')}" target="_blank" rel="noopener">${esc(e.name)}</a>
      <div class="w">${esc([e.day, e.venue].filter(Boolean).join(' · '))}${e.time ? ' · ' + esc(e.time) : ''}</div>
-     <span class="badge ${e.free ? 'free' : 'paid'}">${esc(e.price || (e.free ? 'Free' : 'Tickets'))}</span>${calLink({title: e.name, date: e.date, ...parseTimes(e.time), location: e.venue, details: (e.link || '') + (e.price ? '\n' + e.price : '')})}</li>`;
+     <span class="badge ${e.free ? 'free' : 'paid'}">${esc(e.price || (e.free ? 'Free' : 'Tickets'))}</span>${e.guide ? ' <span class="badge" style="color:var(--accent)">In our guide</span>' : ''}${calLink({title: e.name, date: e.date, ...parseTimes(e.time), location: e.venue, details: (e.link || '') + (e.price ? '\n' + e.price : '')})}</li>`;
   const free = items.filter(e => e.free).slice(0, 6), paid = items.filter(e => !e.free).slice(0, 6);
-  let html = '';
+  let html = guideBox();
   if (items.length) {
     html += `<div class="ev-cols"><div><ul class="ev"><h4><span class="badge free">Free</span> No ticket needed</h4>${free.map(line).join('') || '<li class="muted">Nothing free listed yet.</li>'}</ul></div>
       <div><ul class="ev"><h4><span class="badge paid">Tickets</span> Worth the price</h4>${paid.map(line).join('') || '<li class="muted">Nothing ticketed listed yet.</li>'}</ul></div></div>`;
@@ -979,21 +1006,42 @@ else {
   }).catch(() => $('ski').innerHTML = '<p class="muted">The snow report is stuck in I-70 traffic. Try reloading in a few minutes.</p>');
 }
 
-/* ================= Restaurant of the day ================= */
+/* ================= Restaurant of the day =================
+   Three days out of four come from Jenna's Denver guide; the fourth from the extra list in content.js. */
 {
-  const r = pick(TRIB.restaurants, 11);
-  const [name, hood, addr, site, type, what, why] = r;
-  const dest = addr.startsWith(name) ? addr : `${name}, ${addr}`;
-  const BADGE = {vegan:['free','100% vegan'], veg:['free','100% vegetarian'], friendly:['free','Great veggie options'], check:['paid','Meat-forward: Jenna, check the menu']};
-  $('resto').innerHTML = `<div class="resto"><div class="hood">${esc(hood)}</div><div class="name">${esc(name)}</div>
-    <span class="badge ${BADGE[type][0]}">${BADGE[type][1]}</span>
-    <p>${esc(what)}</p><p class="why">${esc(why)}</p>
-    <div class="btns">
-      <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&destination=${enc(dest)}&travelmode=driving" target="_blank" rel="noopener">Directions</a>
-      <a class="btn" href="${esc(site)}" target="_blank" rel="noopener">Website</a>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(dest)}" target="_blank" rel="noopener">Google reviews</a>
-    </div>
-    <p class="note">“Directions” opens Google Maps with driving directions from wherever he is.</p></div>`;
+  const G = TRIB.guide || {restaurants: []};
+  const key = x => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const BADGE = {vegan:['free','100% vegan'], veg:['free','100% vegetarian'], veganmenu:['free','Full vegan menu'], friendly:['free','Great veggie options'],
+                 check:['paid','Jenna, check the menu'], frank:['paid','Barbecue: a Frank & Rob outing']};
+  const fromGuide = G.restaurants.length && DAY % 4 !== 3;
+  let html;
+  if (fromGuide) {
+    const [name, area, addr, type, desc, drive, page] = G.restaurants[(DAY * 7) % G.restaurants.length];
+    const dest = `${name}, ${addr}`, town = (addr.match(/,\s*([A-Za-z .]+),\s*CO/) || [, 'Denver'])[1];
+    html = `<div class="resto"><div class="hood">${esc(area)} · about ${esc(drive)} from home</div><div class="name">${esc(name)}</div>
+      <span class="badge ${BADGE[type][0]}">${BADGE[type][1]}</span> <span class="badge free" style="color:var(--accent)">From our Denver guide</span>
+      <p>${esc(desc)}</p><p class="w muted" style="font-size:14px">${esc(addr)}</p>
+      <div class="btns">
+        <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&destination=${enc(dest)}&travelmode=driving" target="_blank" rel="noopener">Directions</a>
+        <a class="btn" href="https://www.google.com/search?q=${enc(name + ' ' + town + ' menu')}" target="_blank" rel="noopener">Website &amp; menu</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(dest)}" target="_blank" rel="noopener">Google reviews</a>
+      </div>
+      <p class="note">Page ${page} of <a href="${esc(G.link)}" target="_blank" rel="noopener">our Denver guide</a>. “Directions” opens Google Maps with driving directions from wherever he is.</p></div>`;
+  } else {
+    const extras = TRIB.restaurants.filter(r => !G.restaurants.some(g => key(g[0]) === key(r[0])));
+    const [name, hood, addr, site, type, what, why] = pick(extras, 11);
+    const dest = addr.startsWith(name) ? addr : `${name}, ${addr}`;
+    html = `<div class="resto"><div class="hood">${esc(hood)}</div><div class="name">${esc(name)}</div>
+      <span class="badge ${BADGE[type][0]}">${BADGE[type][1]}</span>
+      <p>${esc(what)}</p><p class="why">${esc(why)}</p>
+      <div class="btns">
+        <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&destination=${enc(dest)}&travelmode=driving" target="_blank" rel="noopener">Directions</a>
+        <a class="btn" href="${esc(site)}" target="_blank" rel="noopener">Website</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(dest)}" target="_blank" rel="noopener">Google reviews</a>
+      </div>
+      <p class="note">“Directions” opens Google Maps with driving directions from wherever he is.</p></div>`;
+  }
+  $('resto').innerHTML = html;
 }
 
 /* ================= This Week + Next Drill =================
@@ -1218,6 +1266,7 @@ fetch('tinydesk.json?v=' + Date.now()).then(r => r.json()).then(t => {
   $('month-h').textContent = `${mName} Around the House`;
   $('month-list').innerHTML = TRIB.houseMonths[MONTH - 1].map(x => `<li>${esc(x)}</li>`).join('');
   if (TIKTOK_URL) { $('tiktok').href = TIKTOK_URL; $('tiktok').hidden = false; }
+  if (TRIB.guide) { $('guide-link').href = TRIB.guide.link; $('guide-foot').href = TRIB.guide.link; }
 }
 
 /* ================= Music pages ================= */

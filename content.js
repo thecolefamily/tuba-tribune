@@ -640,3 +640,551 @@ TRIB.favoriteBands = [
   "Tame Impala", "Twiddle", "Greta Van Fleet", "The Lemon Twigs", "Queen", "Eagles", "Shag Horns", "Stephen Day",
   "Lettuce", "The Motet", "Too Many Zooz", "Tank and the Bangas", "Punch Brothers", "Big Gigantic", "Lowdown Brass Band"
 ];
+
+
+/* ---------- FROM JENNA'S DENVER GUIDE ("Denver & Beyond") ----------
+   These get top priority for restaurant and things-to-do picks.
+   Restaurants: [name, area, address, menu type, description, drive from home, guide page]
+   Things to do: [name, city, address, website, description, drive from home, guide page, months it runs (empty = all year)] */
+TRIB.guide = {
+  link: "https://drive.google.com/file/d/1-LFG1kcL5WhG2ro8ntcHjxzqLkTBi2o3/view?usp=sharing",
+  restaurants: [
+   [
+    "Yummy Hot Pot",
+    "West Side, near home",
+    "2500 W Alameda Ave, Denver, CO 80219",
+    "friendly",
+    "All-you-can-eat hot pot with a big vegetable/mushroom list; a vegetarian reviewer suggests asking for vegetable broth since refills may default to chicken. Cozy and affordable.",
+    "2 min",
+    53
+   ],
+   [
+    "Denver Hot Pot & BBQ",
+    "West Side, near home",
+    "2200 W Alameda Ave #38, Denver, CO 80223",
+    "friendly",
+    "Individual pots with many broth options, fresh veggies, self-serve sauce bar. Same plaza as Harbor Dim Sum.",
+    "2 min",
+    53
+   ],
+   [
+    "Harbor Dim Sum & Cuisine",
+    "West Side, near home",
+    "2200 W Alameda Ave #34, Denver, CO 80223",
+    "check",
+    "Cart-style dim sum plus a Sichuan section; reviewers call it authentic with large portions.",
+    "2 min",
+    53
+   ],
+   [
+    "The Empress Seafood Restaurant",
+    "West Side, near home",
+    "2825 W Alameda Ave #2901, Denver, CO 80219",
+    "check",
+    "Longtime cart dim sum, roomy with parking; inconsistent reviews, so go for dim sum rather than a full dinner.",
+    "2 min",
+    54
+   ],
+   [
+    "Phở Hong",
+    "West Side, near home",
+    "375 S Federal Blvd #109, Denver, CO 80219",
+    "check",
+    "Vietnamese plus dim sum, 4.6 stars. Open 9-9 daily.",
+    "2 min",
+    54
+   ],
+   [
+    "Tacos 420",
+    "West Side, near home",
+    "75 Federal Blvd, Denver, CO 80219",
+    "check",
+    "Closest taco spot; quality reviews are mixed, so treat as a quick-bite option.",
+    "2 min",
+    54
+   ],
+   [
+    "Tacos El Herraderro",
+    "West Side, near home",
+    "400 Federal Blvd, Denver, CO 80204",
+    "check",
+    "Salsa bar, al pastor off the trompo, open 6 am-10 pm. Authentic and inexpensive.",
+    "3 min",
+    55
+   ],
+   [
+    "Star Kitchen",
+    "West Side, near home",
+    "2917 W Mississippi Ave, Denver, CO 80219",
+    "check",
+    "Popular Cantonese dim sum (4.5, 4,000+ reviews). Closed Wednesdays.",
+    "5 min",
+    55
+   ],
+   [
+    "Tacos El Pueblita (truck)",
+    "West Side, near home",
+    "830 Federal Blvd, Denver, CO 80204",
+    "check",
+    "Locals rave about the al pastor; $2 tacos, bring cash. Dinner-to-midnight, closed Mondays.",
+    "5 min",
+    55
+   ],
+   [
+    "Sputnik",
+    "South Broadway",
+    "3 S Broadway, Denver, CO 80209",
+    "friendly",
+    "Vegan/vegetarian-friendly dive bar with a vegan burger, corndog, and art on the walls. One reviewer reported food poisoning, so use judgment.",
+    "7 min",
+    56
+   ],
+   [
+    "Moxie Eatery",
+    "South Broadway",
+    "70 Broadway #150, Denver, CO 80203",
+    "friendly",
+    "Breakfast/lunch sandwiches with vegetarian options; cozy spot on Broadway's shop row.",
+    "7 min",
+    56
+   ],
+   [
+    "City O' City",
+    "Capitol Hill",
+    "206 E 13th Ave, Denver, CO 80203",
+    "veg",
+    "Famous vegetarian/vegan Denver staple (chicken & waffles, Sardou). Combine with Wax Trax and The Common Collective.",
+    "8 min",
+    56
+   ],
+   [
+    "Somebody People",
+    "South Broadway",
+    "1165 S Broadway #104, Denver, CO 80210",
+    "vegan",
+    "Vegan Mediterranean tapas and Sunday supper, white-glove service. Date-night pick; closed Tuesdays.",
+    "9 min",
+    57
+   ],
+   [
+    "The Barn South Broadway",
+    "Englewood",
+    "3299 S Broadway, Englewood, CO 80113",
+    "check",
+    "American menu with a fancy feel and reasonable prices. Reviewers recommend the pork belly mac and cheese, brussels sprouts and fried pickles, plus the strawberry iced tea.",
+    "13 min",
+    57
+   ],
+   [
+    "fellow traveler",
+    "Englewood",
+    "3487 S Broadway, Englewood, CO 80113",
+    "vegan",
+    "Vegan biscuits and gravy, burgers, cocktails; next door to Mutiny Comics & Coffee.",
+    "14 min",
+    57
+   ],
+   [
+    "Noon Thai Plus Vegan",
+    "Englewood",
+    "3712 S Broadway, Englewood, CO 80113",
+    "veganmenu",
+    "Entire vegan Thai menu with mock meats; closed Wednesdays.",
+    "15 min",
+    58
+   ],
+   [
+    "Jaimes Mexican Restaurant",
+    "Lakewood",
+    "608 Garrison St Unit A, Lakewood, CO 80215",
+    "check",
+    "Small, lively Mexican restaurant praised for delicious food and friendly service. Rated 4.9 across 1,700+ reviews.",
+    "15 min",
+    58
+   ],
+   [
+    "Penn Street Kitchen",
+    "Englewood",
+    "500 E Hampden Ave Ste 100, Englewood, CO 80113",
+    "check",
+    "Neighborhood spot with a beautiful interior and a popular brunch with bottomless mimosas. Reviewers highlight friendly staff.",
+    "15 min",
+    58
+   ],
+   [
+    "School House Kitchen and Libations",
+    "Arvada",
+    "5660 Olde Wadsworth Blvd, Arvada, CO 80002",
+    "check",
+    "Old-schoolhouse theme in Olde Town, with big portions, a wall of whiskey, a large patio, and a rooftop with sunset views of the mountains. About 4.4 stars across 4,000+ reviews. Expect a wait at peak times.",
+    "16 min",
+    59
+   ],
+   [
+    "Smokin' Outlaw Kitchen",
+    "Englewood",
+    "4211 S Natches Ct a, Englewood, CO 80110",
+    "frank",
+    "Barbecue worth the trip: brisket, hot links and ribs. One reviewer says they were out of ribs by noon, a good sign. Rated 4.8 across 900+ reviews.",
+    "16 min",
+    59
+   ],
+   [
+    "Spice Room",
+    "Arvada",
+    "7355 Ralston Rd Unit H, Arvada, CO 80002",
+    "friendly",
+    "Indian restaurant with halal and vegan options. Reviewers recommend the masala dosa, saag paneer and green bean aloo. Rated 4.9 across about 3,900 reviews.",
+    "17 min",
+    59
+   ],
+   [
+    "Abrusci's Fire & Vine",
+    "Lakewood",
+    "2200 Youngfield St, Lakewood, CO 80215",
+    "check",
+    "Wood-fired Italian and pizza, with gluten-free options reviewers call excellent. Breadsticks and dipping sauces, pastas, risotto and cannoli get praise. Rated 4.7 across 8,000+ reviews.",
+    "17 min",
+    60
+   ],
+   [
+    "Vinny and Marie's Italian",
+    "Arvada",
+    "6408 Wadsworth Blvd, Arvada, CO 80003",
+    "check",
+    "Italian sandwiches and sweets, including a well-reviewed chicken parm sandwich. Rated 4.9 from 560+ reviews. Casual and good for takeout.",
+    "18 min",
+    60
+   ],
+   [
+    "The Lake House Kitchen & Tavern",
+    "Littleton",
+    "8026 W Bowles Ave, Littleton, CO 80123",
+    "check",
+    "Big deck about 50 feet from the lake, near Clement Park. Seafood sandwiches, brunch, and happy hour. Good for a relaxed summer evening.",
+    "19 min",
+    60
+   ],
+   [
+    "Farm House Restaurant at Breckenridge Brewery",
+    "Littleton",
+    "2990 Brewery Ln, Littleton, CO 80120",
+    "check",
+    "Brewery restaurant with a beautiful outdoor area that one reviewer calls dog- and kid-friendly. Falafel wrap, French dip and pretzel beer get praise. Menus vary by seating, so check what is offered outside.",
+    "19 min",
+    61
+   ],
+   [
+    "240 Union Restaurant",
+    "Lakewood",
+    "240 Union Blvd, Lakewood, CO 80228",
+    "check",
+    "Upscale American dining, good for a nicer night out. Reviewers mention the sea bass and trout specials and stellar service. Make a reservation, especially Saturdays.",
+    "20 min",
+    61
+   ],
+   [
+    "Angelo's Taverna",
+    "Littleton",
+    "6885 S Santa Fe Dr a, Littleton, CO 80120",
+    "check",
+    "Italian and seafood in a modern, comfortable space. Reviewers mention mussels, lobster gnocchi and gluten-free options, with attentive service.",
+    "20 min",
+    61
+   ]
+  ],
+  things: [
+   [
+    "Art District on Santa Fe – First Friday",
+    "Denver",
+    "858 Santa Fe Dr, Denver, CO 80204",
+    "https://artdistrictonsantafe.com/",
+    "Monthly gallery walk on the first Friday; breweries and food nearby and a queer-friendly, creative crowd.",
+    "7 min",
+    96,
+    []
+   ],
+   [
+    "Molly Brown House Museum",
+    "Denver",
+    "1340 Pennsylvania St, Denver, CO 80203",
+    "https://mollybrown.org/",
+    "Historic home of Titanic survivor Molly Brown (4.7 stars). Closed Mondays.",
+    "8 min",
+    96,
+    []
+   ],
+   [
+    "Museum for Black Girls",
+    "Denver",
+    "500 16th St Mall #261, Denver, CO 80202",
+    "",
+    "Immersive, highly rated (4.6) museum experience. Closed Mondays.",
+    "8 min",
+    96,
+    []
+   ],
+   [
+    "Meow Wolf – Convergence Station",
+    "Denver",
+    "1338 1st St, Denver, CO 80204",
+    "https://meowwolf.com/visit/denver",
+    "Immersive art installation; plan 3-4 hours. Can be overstimulating, but there are break areas. Evening 21+ events too.",
+    "9 min",
+    97,
+    []
+   ],
+   [
+    "International Church of Cannabis (Elevationist)",
+    "Denver",
+    "400 S Logan St, Denver, CO 80209",
+    "https://www.elevationist.org/",
+    "Gothic-revival church covered in psychedelic murals. Per past reporting, it opens to the public some weekend afternoons with no consumption allowed; confirm current hours.",
+    "9 min",
+    97,
+    []
+   ],
+   [
+    "Museum of Contemporary Art Denver",
+    "Denver",
+    "1485 Delgany St, Denver, CO 80202",
+    "https://mcadenver.org/",
+    "Smaller contemporary art museum (4.3). Closed Mondays.",
+    "9 min",
+    97,
+    []
+   ],
+   [
+    "EscapeWorks Denver – Convention Center",
+    "Denver",
+    "1529 Champa St, Denver, CO 80202",
+    "",
+    "4.9 stars, 5,000+ reviews; well-themed escape rooms with great decor.",
+    "9 min",
+    98,
+    []
+   ],
+   [
+    "Denver Art Museum",
+    "Denver",
+    "100 W 14th Ave Pkwy, Denver, CO 80204",
+    "https://www.denverartmuseum.org/",
+    "4.7 stars; reviewers say you could spend a day per floor. Closed some weekdays; check hours.",
+    "10 min",
+    98,
+    []
+   ],
+   [
+    "Denver Botanic Gardens",
+    "Denver",
+    "1007 York St, Denver, CO 80206",
+    "https://www.botanicgardens.org/",
+    "Quiet winter walk; reviewers mention wild bunnies and birds around the grounds. Shorter winter hours.",
+    "11 min",
+    98,
+    []
+   ],
+   [
+    "F1 Arcade Denver",
+    "Denver",
+    "2734 Walnut St, Denver, CO 80205",
+    "https://f1arcade.com/",
+    "Racing simulators plus bar and food; reviewers say fun for all skill levels.",
+    "12 min",
+    99,
+    []
+   ],
+   [
+    "Lakewood Cultural Center",
+    "Lakewood",
+    "470 S Allison Pkwy, Lakewood, CO 80226",
+    "",
+    "Plays, musicals and concerts, plus art galleries and classes. Reviewers praise stagecraft and affordable classes.",
+    "12 min",
+    99,
+    []
+   ],
+   [
+    "Heritage Lakewood Belmar Park",
+    "Lakewood",
+    "801 S Yarrow St, Lakewood, CO 80226",
+    "",
+    "A free living-history museum with preserved farm buildings and equipment inside Belmar Park. Good for a short visit with a gift shop and exhibits.",
+    "12 min",
+    99,
+    []
+   ],
+   [
+    "Historic Englewood Museum",
+    "Englewood",
+    "1000 Englewood Pkwy, Englewood, CO 80110",
+    "",
+    "Small museum run by volunteers with Cinderella City mall history and a VR simulation. Hours are limited, so call ahead.",
+    "13 min",
+    100,
+    []
+   ],
+   [
+    "Denver Zoo",
+    "Denver",
+    "2300 Steele St, Denver, CO 80205",
+    "https://denverzoo.org/",
+    "Open daily 9-4; free parking garage. Zoo Lights runs in the evenings (timed entry; very crowded on busy nights).",
+    "14 min",
+    100,
+    []
+   ],
+   [
+    "Denver Zoo Lights (seasonal)",
+    "Denver",
+    "2900 E 23rd Ave, Denver, CO 80205",
+    "https://denverzoo.org/zoolights",
+    "Holiday light show with hot cocoa and cider; confirm dates and buy timed tickets ahead.",
+    "14 min",
+    100,
+    [
+     11,
+     12,
+     1
+    ]
+   ],
+   [
+    "Immersive Gamebox",
+    "Denver",
+    "825 Albion St, Denver, CO 80220",
+    "https://www.immersivegamebox.com/",
+    "4.9 stars; private rooms with full-body video games for small groups.",
+    "14 min",
+    101,
+    []
+   ],
+   [
+    "Denver Museum of Nature & Science",
+    "Denver",
+    "2001 Colorado Blvd, Denver, CO 80205",
+    "https://www.dmns.org/",
+    "Dinosaurs, a Colorado gem and mineral hall, and wildlife dioramas. Open until 9 pm Fridays; special exhibits cost extra.",
+    "15 min",
+    101,
+    []
+   ],
+   [
+    "Beat The Bomb Denver",
+    "Denver",
+    "3863 Steele St Unit 1273, Denver, CO 80205",
+    "https://beatthebomb.com/",
+    "4.9-star team puzzle game where you defuse a 'bomb'; closed Mondays.",
+    "17 min",
+    102,
+    []
+   ],
+   [
+    "Skiptown Denver",
+    "Denver",
+    "3833 Steele St Ste 1332, Denver, CO 80205",
+    "",
+    "Off-leash dog park with a bar and food in one spot, plus daycare and boarding (4.3 stars, 540+ reviews). Reviewers like that dogs are grouped by temperament and that vaccines are checked, and the staff get a lot of praise. Open 6 am-9 pm daily. Good for Ringo; a few reviews mention owners needing to supervise their own dogs closely.",
+    "17 min",
+    102,
+    []
+   ],
+   [
+    "Arvada Farmers Market (Olde Town)",
+    "Arvada",
+    "5660 Olde Wadsworth Blvd, Arvada, CO 80002",
+    "",
+    "Weekend farmers market in Olde Town with produce, baked goods and crafts. Season and days change, so confirm before you go.",
+    "17 min",
+    102,
+    [
+     6,
+     7,
+     8,
+     9
+    ]
+   ],
+   [
+    "Littleton Museum",
+    "Littleton",
+    "6028 S Gallup St, Littleton, CO 80120",
+    "",
+    "Living-history museum with period farms, costumed interpreters and animals. Entry is typically free, so confirm.",
+    "17 min",
+    103,
+    []
+   ],
+   [
+    "Slick City Action Park",
+    "Lakewood",
+    "14500 W Colfax Dr Ste 610, Lakewood, CO 80401",
+    "",
+    "Indoor action park with slides and obstacle courses for kids and adults. Waivers and grippy socks are required. Better on weekday mornings to avoid crowds.",
+    "18 min",
+    103,
+    []
+   ],
+   [
+    "The Hudson Gardens & Event Center",
+    "Littleton",
+    "6115 S Santa Fe Dr, Littleton, CO 80120",
+    "",
+    "Quiet garden with ponds, art and a gift shop. Hot cocoa on cold days was popular with a reviewer. Seasonal events, so check the calendar.",
+    "18 min",
+    103,
+    []
+   ],
+   [
+    "Arvada Center for the Arts and Humanities",
+    "Arvada",
+    "6901 Wadsworth Blvd, Arvada, CO 80003",
+    "",
+    "Theater, concerts and galleries in an intimate venue. Reviewers say there is no bad seat and the acoustics are excellent. Check the calendar for shows and exhibits.",
+    "20 min",
+    104,
+    []
+   ],
+   [
+    "Red Rocks Park & Amphitheatre",
+    "Morrison",
+    "18300 W Alameda Pkwy, Morrison, CO 80465",
+    "https://www.redrocksonline.com/",
+    "Iconic outdoor venue; check the concert calendar since winter shows are limited.",
+    "25 min",
+    104,
+    [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ],
+   [
+    "Denver Botanic Gardens at Chatfield Farms",
+    "Littleton",
+    "8500 W Deer Creek Canyon Rd, Littleton, CO 80128",
+    "",
+    "A working farm and gardens with historic buildings and walking paths. Beautifully maintained and good for an easy outing. Confirm ticket prices and hours.",
+    "28 min",
+    104,
+    []
+   ]
+  ],
+  // "The Year Ahead" from the guide (page 11). Index 0 = January.
+  months: [
+    "National Western Stock Show, a 16-day livestock, rodeo and horse show, plus Lunar New Year celebrations at the Far East Center on Federal Blvd. Zoo Lights wraps up early in the month.",
+    "Denver Restaurant Week comes in late February, with multi-course dinners at $25, $35 or $45.",
+    "The St. Patrick's Day Parade downtown.",
+    "Spring in Denver: sunny days, surprise snow, and the Red Rocks season getting started.",
+    "The Red Rocks concert season is heating up.",
+    "Summer concerts and music festivals begin, like Sundrenched from Denver Beer Company.",
+    "The Cherry Creek Arts Festival, a free three-day celebration of visual, culinary and performing arts.",
+    "Red Rocks hosts a concert nearly every night.",
+    "Westwood Chile Fest in your own part of town, and the Great American Beer Festival with 3,500+ beers from 800+ breweries.",
+    "The corn maze at Denver Botanic Gardens at Chatfield, plus fall color in the mountains.",
+    "Zoo Lights and Blossoms of Light at the Botanic Gardens open late in the month. Buy timed tickets ahead.",
+    "Zoo Lights, Blossoms of Light, and the Grand Illumination and Parade of Lights downtown."
+  ]
+};

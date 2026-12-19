@@ -1,12 +1,12 @@
 The Tuba Tribune - files for github.com/thecolefamily/tuba-tribune
 
-1. Drag every file in this folder (not the folder itself) into GitHub:
-   Add file > Upload files > Commit changes.
-   GitHub replaces files that have the same name.
+1. Drag every file in this folder (not the folder itself, and not the QR-code folder) into GitHub:
+   Add file > Upload files > Commit changes. GitHub replaces files that have the same name.
 
 2. The .github/workflows folder holds the two schedules. They rarely change.
    On a Mac it's hidden; press Cmd + Shift + . (period) in Finder to see it.
-   If they ever change, open each one on GitHub, click the pencil and paste in the new text.
 
 3. data.json and tinydesk.json are NOT included on purpose. GitHub's updaters keep those
    filled in, and uploading blank copies would empty the news and Tiny Desk sections.
+
+4. QR-code folder: for printing or sharing. It doesn't go on GitHub.

@@ -1,64 +1,85 @@
 {
- "updated": "2026-12-29T20:55:44.228361+00:00",
+ "updated": "2026-12-30T13:12:15.897276+00:00",
  "denver": [
   {
-   "title": "Denver minimum wage workers to see pay increase in 2027",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm1SSWk4c0tXMUlkWFpwNVFUUWVrRTdDeGh0UTVPNDREcmhwY1QwNU5qTlNuU2twZEhaWlQyVmpjZm4tbVhRcXRvRjRnZGFBVW03a01tQzFCM1hvajJlQ2ZlQnYzeHdud2FEWUw1NzNkQ28xYmcxbV8zOWpRRk9HVGJ3Skxld2lFaUgzWdIBkgFBVV95cUxObDFGc21TTFkzcjk1MEpiaXdmckMxc2ZhUmwyZ0U0MGdDSlNIQWVDM21xdmVzakgxNGFJblUxcHdDWkhSSHBMR2h5b1NjZWFSM1VUclZyOElyVnNjVTlBbzR4clVUUWNDZ0JvVHFoS18xbTFXWEpVZ2JmZ09icFB6MjdTclVjVUZFT1NRdjh4aDg5Zw?oc=5",
-   "source": "KDVR",
-   "domain": "kdvr.com",
-   "published": "2026-12-29T19:40:05+00:00"
-  },
-  {
-   "title": "Police on scene of serious injury crash in northeast Denver",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0VNSkVuY3Z6SWJqQkFXdzBQZS1BNkRYR0RrSms0blhISFhJeldwY3lnbVd4NGhnUUcxUzJSZzN2czdLMGlYSDNCT3hvWHpLZ3N2anZVLVZJVHh3UlZraUVOdDRUWFVBeDY0ZVh0emxFcnNVNDFjMGpoUmNhZjVHbDZrU2JZb1pibUJqQks5Y2xWUdIBlwFBVV95cUxPX0swQ1VSN0lMN21UeWlyRlhmM1JibjdqVGRDWUlqX0NmQ1FtRHk1ek5BeGZSa3JucnJpSVM1LUltdUdkdmd3VG9QdEx1VVRSTDVqdVFqOFNvcmxYM0s4VGRuRThQSDVHUFRqWENFQXU4blNYMnRPUnRuX05MUk1CTVRleFVOdXlVM2cyY2FSMTA4ZmRFVnNN?oc=5",
-   "source": "KDVR",
-   "domain": "kdvr.com",
-   "published": "2026-12-29T19:34:51+00:00"
-  },
-  {
-   "title": "Denver Broncos’ Path to the No. 2 Seed In AFC Playoffs Is Simple",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVjhPb1FpQXpZSXE5SWxHaFZGd29DeE9pN0RMRDl6TTlkLWw4eEJ1ZkI1Qkk4RVk3bVNrbGgwdGY1Yk5MOTdsTW9GSEhVM2NjaWV4alRidGdNOFNVNE5IaGcwaW5zdUs4R3p3cWtUa0tFNmJ5YlQ2NG1iVVNlYjdyTFIzRlBXY1FrNDczbHdXdUVUTHFDM2VkdVZFaHVkdVZzY0VWcW1MTHpQaTZPUnNTTnRveUZ2QUFzcnU0VzJ3Nmc3YnI3X19LdEN4SGRod2NQTWlMNDAxa3ZhY0hpWk0tbVhRcGhWMm52cjQ0RzI4ejJ6UnVjbWlNTE50VlFQZC04?oc=5",
-   "source": "WHAS11",
-   "domain": "9news.com",
-   "published": "2026-12-29T17:47:00+00:00"
-  },
-  {
-   "title": "Something Shifted For The Minnesota Timberwolves After This",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOT3Q0akJfc2prNUpzNUIxSDVXcTlaSGpkQzkwTWF2V3ZjS25wcWdRNkF6VGJPMUtUcWNvdzQ0aGhYbGdyaUJxMTJQWWZtNXZvLWhoeDVOUVNZM0MxS0p3WUZmaXpBWGNlMl9USXJocEMzUjhmc2ViVTl1YTJMYkZrUDBnMkdVVFBibno3NnA2VlZBVzFaNURyVjU1QWRoYlFKajFNTHRIOWE0ZGQ0aHZwUFBsWXhkOTFmY0xpNU54WlBvMWdpYlJzSndrcVNYYjU0X3dFTG5rLVZCVjAyaGdDamhuNGNPMmpqM1pSdXQ5X2VteS1NSkJHQUNhZVNycDI2Y0dZN25aWDlHUERjc0xoaGVqWQ?oc=5",
-   "source": "9News",
-   "domain": "9news.com",
-   "published": "2026-12-29T17:04:00+00:00"
-  },
-  {
-   "title": "Denver minimum wage increase takes effect Friday, raising hourly pay to $19.84",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1VlNE1HZVJzWlBnY1IyQ09vSkNJT1JxbVZaNTFxREs5alV6Sk9CYl9HQ1BKVmNrdzRmUEpGY0YtbmZYOFVWNFpqcW1relB6QVJ6WlE2RmxPa3M5UzVVR1J6OHFTWlVWbVRWTm82YVQtSzAwcWdmdHpISENNaXR5M0FJaHY5a3NmNGNOQm1yQV85LWUwUHRRX2JaLVM0cUxFeHhhLTFaeXJ2UXdvRWh4ckJRRS12YUE?oc=5",
+   "title": "Flooding returns to Denver luxury apartment years after major defect repairs forced residents out",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVZSb3BGbXYzbkhCQ1FmTWlxZlg3b25IZGNLb283WDRjNEtNTEc5RDktS3JWNUZXNjB3NmFFUkswbmI5NldORWRaUEJyWmJMT1JHd3BEckY5MG9zQndsSnZmMHlSUVMyY3pYNmVUTXFtc3Z3RHhpYTRIb0NOSmU3YVR3ellvY1pkUndwMm5hNHF0eWo0TWhaU3hqanF3TnB1cW9qMHJ2OU9wZ2tnR2cxdjFPdmhXQl9XTXZmN0JLVHlLZ2t2Nk0yYVptQmJDcnVZS0VB?oc=5",
    "source": "Denver7",
    "domain": "denver7.com",
-   "published": "2026-12-29T15:48:03+00:00"
+   "published": "2026-12-30T12:07:36+00:00"
   },
   {
-   "title": "From Paris to Canada: Here are the new flights taking off from Denver in 2027",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzZPbFhueFdOZV9leHMtUUpCME1oMlBGWC1DOHlJTDVxdUJJaHpNWkFkXzFQVnl6LVdsT3ZHdUxkRDNBSzhxejByWHJqQmx6aFI3NFZtOVZvaUd1QldUNzFQWFNlWGFpdTB5cnN0eFpGdE5GMHJteW5aWUJVWEVRNk5ZbGtuTVpFbkpCMlg0OEIxTjBlaEI5WlhwcHl2MmFSMTRjQjBLNmdsT3hQelNFRmVyaTg0Nkk?oc=5",
+   "title": "Denver family demands answers after their missing 17-year-old son is found dead",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcDBJZWhvajRSNWpRTXV1Q21xVjVBV3pzSmh2NlU0S0tVNUp0Y0tZNDFMczl3Y0VnYWdTZDhfTzJzODZaUXBrbXZwRGdVeDZ1ZU5sSXpkQV95cTZiSUpySFhnLTQ2NC1vSUcwQlJVYzNiSWVZR1NkSndnQWJVSDU1RHdzU2J6MEZlWFV6THctcUw3b1FJa25fekFhMkF0dzcyYVpaYXNfTGtLT0QzZTVFZUFYcWpXRmtpYng4?oc=5",
    "source": "Denver7",
    "domain": "denver7.com",
-   "published": "2026-12-29T14:47:09+00:00"
+   "published": "2026-12-30T11:57:36+00:00"
   },
   {
-   "title": "Stabbing suspect arrested after argument over talking in Colorado movie theater",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMy0yRFU4dXN3Mkl4QmNWQ0VaYnBxM1RsenR1ejZLZ1Z6S2hfZ1RXMXZfZ2QtMzI0YmZrVTBCTWotYlhZWnBtTDdNdDBXVUpOMnRGWk12ODlVX21CVzJSODZlOU9KZjJKd2JqNW1CejlPTHZvWU1YSWVvWEFEOW4wQW5PbkZQczIzYnB3bFV2a1M?oc=5",
+   "title": "‘South Denver’ was once its own alcohol-free city. Would you visit its museum?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVMmE4Z0I0VkVDMG5GLUx2b183Ri1SNnY4bTRXOGJmNDFtTi05NmxmMW1OWkQyWTJ2cFFWVW1Cb0FORDM5LXc4d2ZCUmZscngwVGhKYXNENnkyb2xNcERLMHp5YlZ1bmtxWFZZTUp3?oc=5",
+   "source": "Denverite",
+   "domain": "denverite.com",
+   "published": "2026-12-30T11:13:00+00:00"
+  },
+  {
+   "title": "Marshall Fire: Wednesday marks 5 years since Colorado’s most destructive wildfire",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jdE9GQzRjNFlTMXVZUGRXSGZIWl9yVGJJTk9RV3pwQUxHZnJqRl93c0Y0anRrS1h1anpNdk54NkR3MlhGMWY0aU50TEhWcjdFVDNjc1dWYW53b1ZqNVRKWjNoUk1XTkF6M3dkTDVZUdIBdEFVX3lxTE5HbVRjcFpLZUxOY01vN21pYzlZdGh1czc1TzZjV1llMkxUeWFBeWhOSnloTUVydnc5dHpFOXh6X1ZwWE9NWGVvTmdNb2Rud2llRURuZFNWTGJuSFVPODNfa3Z5UTZVelk0RGREX3p1ZFVJZGJQ?oc=5",
+   "source": "KDVR",
+   "domain": "kdvr.com",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Denver man stranded in Cuba after military strikes cause cascade of flight cancellations",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWkdVamRoVXdlRVQ5Y3R6OWpNU0tQdU8tNW54bktlMHRjNTJzRkppczh1RXpxUjlQREtaQVBYY3hqTjJXalRsYW1fYnpkRTF2MzJwa1gyUDdkdTU0Q2l5eFBCblNHVmFwZGlFWTRNT1VtS3VrMTNQWjRqZ01EcEI4RWE5UU1NYVdoYzVlanhnaDNkU2RON1JVcENfT0ZIVXFTWnFtTmlSMkYwWkVkcFIzamNJVzE4dkhpUVZnT1JTUFU5ZDd3WGlR?oc=5",
    "source": "CBS News",
    "domain": "cbsnews.com",
-   "published": "2026-12-29T13:55:51+00:00"
+   "published": "2026-12-30T05:34:00+00:00"
   },
   {
-   "title": "Neon Disco New Year’s Eve Party & New Year’s Day PJ Party Brunch",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEZhcFdjRjdOWTQ5anpaR1d6MlkzTFBlMEJRUTdrZUJKdlFCREJRZjU2MGhwWE1rQ0wtdU1YV2g1dTFIMEpsNXlnblFSR0JnekRzaTJWWFpZdm5kbjlOX3E0TEpmMTd4NXhrR0dFVkpUWTNDVksxZVMzbTlUQ3B2Y2FsX0Z1dGtXR2pOeEtzeXdKTl82Y09ldm9lUjdEcmNXX0VR?oc=5",
-   "source": "Westword",
-   "domain": "westword.com",
-   "published": "2026-12-29T13:51:26+00:00"
+   "title": "Woman told police in Oklahoma she was connected to a kidnapping in Colorado Springs",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcDgyM3p2T3ZPZzFxaXJBcDFyZG01d0JOZTI3UElSWk4wUktPeDhVV1dCc2h6ZjVYS3B1WG50WGJrNVVuN0k5cEJka0dtV2VLX0hBT25SdkRiSUloQUUtZVdBb25jemFwWldUWlZ5WUFUVGtpSkMtN1drNGNNd3JPVU9yVmpMVVdQaDdZQy05a3pFYXVUVFhXZW9CT3h6bm1rVTZxdWRsQmQtTEtEM2U1ZVl6YnR0OV91bGVCNG9NdG0?oc=5",
+   "source": "CBS News",
+   "domain": "cbsnews.com",
+   "published": "2026-12-30T04:04:00+00:00"
+  },
+  {
+   "title": "Here are some of the new laws taking effect Jan. 1 in Colorado",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHRTMUFnN3NQYTN3dW5ZakNsVnR5dE52bjJyM0VkbkctX2M2MFNRcVlNUzctdjY3d3lzUWZKcTlqQW5QR0djamMzaEYtUF9vV1d0bmw0dWpydmV0Z1RzLVdmLXZ6OG9VVkctLU40TmxzazBLaGdQX18zVkRFUXg4VVpDX0ZHRlgxdnpROVRRcm9PMFNxWXRYdXk0WkF4NEtIZjJKWm1ZbG5XQWl5bjY1cVRRa3Z6Qm1QVUlWSmFvMkU?oc=5",
+   "source": "9News",
+   "domain": "9news.com",
+   "published": "2026-12-30T03:41:00+00:00"
+  },
+  {
+   "title": "UCHealth doctor killed in suspected DUI crash in Texas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRGI4Umc4QWw4MEE5dkc1Qk5lVDI1Vi15bTNiQ1FGamFxTWVPN2tiOEdZVmt2eEtKTzUzTjlVWEhJUGZlLVk1VVdvSE5ucWF0ck1GQTJLNWc1OXJLUzZOcHVpOUVLTlJ4VHMycVNkUFo4OGdrV0N2SjZsOEE1MW1wcXBXSkhGMjV3eEVDZkFRSdIBlAFBVV95cUxPZFFWUjBtdjExV19KcDI5dWNSZmlwZWZLNE8wVUNiOTVocllJY1ZTc0hqaVNySkNxNHhqTVZDeGJQdkZ1OUpiTlFLZS1Pbjc1Tk10T2VMWEJvZUl3MlpYRTdtTEE2QndyRlRuZzA5TW9zelVpaklncUhHYU1QaExHSGlxRjN0cS1KYXZ0V3BSR2NfcjY3?oc=5",
+   "source": "KDVR",
+   "domain": "kdvr.com",
+   "published": "2026-12-30T03:14:11+00:00"
   }
  ],
  "rutherford": [
+  {
+   "title": "Small Bergen County town says it was victim of cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkZ3NGczZWtKWGdlbVV4aGR3enJRTDJHaWNFcGpGTjlYZlpKY0E4TkpHeHFWMkdRT211b1dxelFqUUgzeFdBVFFJVk1QbXduQlJwNURUcFlGdVc4dUdqdkg0djZkam5QcWFiYVVMT2dTOHpaTlU2RHFXNkZjTHJ5bXhZMkhIWk5KdjJRQjJTWQ?oc=5",
+   "source": "NJ.com",
+   "domain": "nj.com",
+   "published": "2026-12-30T02:20:00+00:00"
+  },
+  {
+   "title": "‘Pure chaos’ at American Dream mall in NJ after gunfire sends Boxing Day shoppers fleeing",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFpVaDdCbFhsU0Vmb3NacDJ1UkdzalZZdnIxelU5OGlacjhZeFZseFYtSUttUzg4VS02LXZDUzZTWU9hN2JBcHpKM2xadWRhZkpJeGpiQ1ZkdUM3M090d1NjWFI5TE5Edlp1bGNwcUtRblpCbHZESmdlWFd1MXRjRmZPeTlwS1N3VnVQcURWaG1XQWU1NlVlTGdwRTZQS1B6YS1WbG5hSjJiQzZNZjhIOXlGeUlncEk?oc=5",
+   "source": "Gothamist",
+   "domain": "gothamist.com",
+   "published": "2026-12-29T23:14:00+00:00"
+  },
+  {
+   "title": "Bergen County Collection of Household Hazardous Waste, Shredding, Electronics Disposal & More: 2027 Dates",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOUl5eHlXanpOSGlMNFMtNlc3LWYxR240WkFYcHdSdDMxandpLUVaTnVmMnU4OWRSQ3RuR3pVNUhZeURqZ1htbHYtUTVJdnNXMFVFd291VUhJcDFRaGZ3cS1NeFBTX2pweGdsZ3dQeWhRaE52RTFEZGtBWjhSNGNCTTdOUHlRSWNxR1NTaEJGcUpBZDBIMnhwLUlJQWNKTlNWWVB6R1ByUUxQdHhiNkZGbHRESVFFLVJkRlRCQVFITWgwa1EyaVE5YVNyYjk5SHQ2c2tHY2dmVi15N2pTZDk5ZEdCYnVkcDg?oc=5",
+   "source": "TAPinto",
+   "domain": "tapinto.net",
+   "published": "2026-12-29T22:30:00+00:00"
+  },
   {
    "title": "Park Ridge Man Arrested For DWI With Child In Car On Day After Christmas: NY State Police",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVlwakt1WE9TM0NmZlVaRnFDVmtpaG5BZnlKSWtjbDk3M2ZsdkstQUhEMjByV0xFQXhRa0U5XzRleEJQT2lnQURYUzJXeV9jckpSbTMyZldZYVRMVVRhVUQ0YWlyajBPY0prVmFKVWRsM3pRTklTeFhuZjlneWF0eUQwVElnOWs0ZjFUM3FFbl9lVTNjTTBrSEh6amlVeVJqSUlGZEpFTmN1U2dhZjgtNWp30gHXAUFVX3lxTFBvdVZ6cUxvWFp4d0dFMHg1RDNmTmZ0TnZWekxRdlhXbDFfQlNLdmRrTGI5RWhIclBLaUthYS1KbFBxdkpqcjRtZjdaLXUwNFhNN3BtTDgyc1V1dVU2Vm9scTdubDQzeDRJM2thN1JGNE93Z3hxNVZxd2ZFY0dqdXpaWjBKcUNUOV9WVzN6aGhYVUtRWXpvY05uTjVpTHZ5Rzd5dExPTGJCeFVwT2FnNGRVcU9WUjNJOWw5MUNYLWp0TG9aLURVSV8yd2ZmNUUzbG1MVEFNWVJJ?oc=5",
@@ -72,27 +93,6 @@
    "source": "ABC7 New York",
    "domain": "abc7ny.com",
    "published": "2026-12-29T17:27:15+00:00"
-  },
-  {
-   "title": "Police Chase 2 Men In Stolen Porsche On Route 4: Teaneck Cops",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3JtRS1NMXlnUmNuaUp0NUFfMHhjNTZfV1NZM3g3ZGViaEE2TXB1YjBtbFV0NUFmaDUyTi1Pb1RSZGNycVdjbEJuTlJPM0VGbUtvMHc2M0dGZng3SHIxQVRESG1uWXI5aUFFODVOUU5uTjNBSi1ER2lZOEV6TkhRMGw4VXlmbnoxR05BXzhvZWllSVR1U2fSAa8BQVVfeXFMT1Y0ektNUkEzZWFWd2N3c3YwcFZUU1E1OEV5SlVHR2pLa0QzaFB3YXdiZUVNVzlMQnpXV3RwTVdINm1BeXRIYXZ1T0ZFc1V0RXZCM2dmOEV3dVZtT0s3YWY1ckNwTHZYX0hIcnNqTWNOUEhkd25CNVpCY0t1TXZnWmRqLUxmWmtKV2VPOHM3blAxTElQeGV6alIwbU52bU1RZmFvTWJvNW1sbDUtTl9SZw?oc=5",
-   "source": "Patch",
-   "domain": "patch.com",
-   "published": "2026-12-29T16:42:26+00:00"
-  },
-  {
-   "title": "Paramus Park Mall Listed for Sale After Default on $120 Million Mortgage",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdG1fdGNCeDc5bmFrZk1sSFcxeDd4TGFvUFFXSFVEMGNVd1JCZThsTFV4NE15b3oxY2VtSHl6ZWUtNzlnUWdzTkd1ZTNBYUl3NEdqRGtLRHNDbXBlT2ZYUHJKVm5iQTdG?oc=5",
-   "source": "Jersey Digs",
-   "domain": "jerseydigs.com",
-   "published": "2026-12-29T14:46:50+00:00"
-  },
-  {
-   "title": "Paramus DPW Announces Bergen County Collection of Household Hazardous Waste, Shredding, Electronics Disposal & More",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTDNPOTZNMEJwbndlNENHczM4VkpLSi05VkZfSGlwektibTV6RUg3cTlIN0tvVlNESWw1WVFtQUVEa2k3NVBxWkRlVC1pYjdlbEpMdG5DUy04Yng0bFh0Tzdzc05HeC1YREVNMWNJRWQxM2EzOEpMMTR3bXdMWmtJdEdZTUlCcjZlTldrVDZaSUM2LXd3RWJVN0xkVVdCdzI5UXl1eDVocVNyMDI5aXktakNIcTlMbXF0b0JkbzVEMmdRUFZyYVFqS0kyc2ZKeXRkYWlJdFUyYUVET1ppNExwbU52V2c0SXBOOS1qODJIRGJNSFdNQTlXMEZNV25sMzc1MWZN?oc=5",
-   "source": "TAPinto",
-   "domain": "tapinto.net",
-   "published": "2026-12-28T23:24:42+00:00"
   }
  ],
  "events": {
@@ -393,44 +393,37 @@
  "redrocks": [
   {
    "name": "Subscribe for updates",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "support": "",
    "url": "https://www.redrocksonline.com/signup/",
    "venue": "Red Rocks Amphitheatre"
   },
   {
    "name": "Christmas in Color",
-   "date": "2026-12-30",
-   "support": "",
-   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/",
-   "venue": "Red Rocks Amphitheatre"
-  },
-  {
-   "name": "Christmas in Color",
    "date": "2026-12-31",
    "support": "",
-   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
    "venue": "Red Rocks Amphitheatre"
   },
   {
    "name": "Christmas in Color",
    "date": "2027-01-01",
    "support": "",
-   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
    "venue": "Red Rocks Amphitheatre"
   },
   {
    "name": "Christmas in Color",
    "date": "2027-01-02",
    "support": "",
-   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
    "venue": "Red Rocks Amphitheatre"
   },
   {
    "name": "Christmas in Color",
    "date": "2027-03-04",
    "support": "",
-   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/",
    "venue": "Red Rocks Amphitheatre"
   },
   {
@@ -460,40 +453,53 @@
    "support": "SIDEPIECE X Ship Wrek",
    "url": "https://www.redrocksonline.com/events/kai-wachi-1695051/",
    "venue": "Red Rocks Amphitheatre"
+  },
+  {
+   "name": "Girl Math",
+   "date": "2027-04-02",
+   "support": "Nora En Pure Presents Purified Red Rocks",
+   "url": "https://www.redrocksonline.com/events/sidepiece-x-ship-wrek-1593462/",
+   "venue": "Red Rocks Amphitheatre"
   }
  ],
  "alerts": [],
  "nola": [
+  {
+   "title": "The Daily Star Events - James Martin: Wednesdays at the Carousel Bar",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzZfMnpjemw0dXhfc2ZOUTRjdTZldGdXZlNhQmRvUlg5amFSaER3RXR5V0lNNGJXbXlJdHNab3k0a1p2T0lkcVBWR2FPOVN2bENDemJraXhfSUozTEs1N3VIS1dYdk9fWjhOVWZMbV9sRmZKNEtoaFlvY01Gczl0am9UOVVYYkJOVzVIVXE3Q1Z3X2lBejJCdzZIRklHMU1PQ3BMbjdGSVBQQ0lnRkRuWWtKdlFfaTQ2?oc=5",
+   "source": "hammondstar.com",
+   "domain": "hammondstar.com",
+   "published": "2026-12-30T09:19:01+00:00"
+  },
+  {
+   "title": "Liner Notes: Bullet News For August 9th",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMEN1N3NlOTZuUExqS1hMdVU3NjhNUmk3d29YUDJheFZGU2x3elFCdjFCVFJDd2ZYZ1NaX2pXUFhSVm5zTm5SVVFoNGUxNTUyNXlFRlRiMGY2SGlDenNFcXJzRkNnTkxEN20zQ2IyRnk?oc=5",
+   "source": "Billboard",
+   "domain": "ca.billboard.com",
+   "published": "2026-12-30T01:47:59+00:00"
+  },
+  {
+   "title": "We remember musicians that passed away",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xMGE5M0N4d2t4YmFqRlpWSkJZODJiclJtZFotRUVsRzFja2MxM2xtYU9MUjN5Y0E0QURyRldjR2pHWFpLRnZqSmhCS2I4TC1jWG04UlRzOHVQUzFfQlkyM25QbGFTVmR5eWlwX1hoX0Z5Wkltb3hF?oc=5",
+   "source": "OffBeat Magazine",
+   "domain": "offbeat.com",
+   "published": "2026-12-29T21:02:49+00:00"
+  },
   {
    "title": "OffBeat Guide to New Year’s Eve",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjeE9WekNrcGsyVkpoTWVGYm9zam1NaVBmM09BUmJiQ3JXOWdrcmZ1OVNuTTQ1LU01OWpIdHJfU1p1aWxoZW1IdXJNc2ZLT0dYajVrSkNKYkpZdmhaZkdGWm11X1JCQmhKUDhVQg?oc=5",
    "source": "OffBeat Magazine",
    "domain": "offbeat.com",
    "published": "2026-12-29T20:30:01+00:00"
-  },
-  {
-   "title": "Black Stars We Lost In 2026",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYmprVzBXLVhGTFQxOFBsNUNEV0c2NEYtUVlNengwMnN4V2NQU3VyVERDVDA3ME50YXhOLVBMeHhlOWJQX29XdFdHcFdicXBIYW13T0hnX0lkSVJScGE1RUFLczdRN2FLTDIyd1VGMjhCUjBubi1vRzhiNE51dVY2RQ?oc=5",
-   "source": "BIN: Black Information Network",
-   "domain": "jackson.binnews.com",
-   "published": "2026-12-29T19:13:00+00:00"
-  },
-  {
-   "title": "In 1952, Louis Armstrong threw a private party at the apartment of a Berlin jazz fan who owned over 3,000 records; today, his classics can be heard at the Colosseum",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenZnbnBocGFUWE1UQ2hHWnVpUGVmZHFKUkpFWDBZanI5SmhtNjZVTjJoT044YTFjdG93V0Q5a2doZHVUSUN0bGpfajZ6bXF0ckp4Szhna1dkamNDNzl5ZjRwTG1XZndLQ0hBSVYyZWFIU3h0WUVBT0tneEV4LXdZRjgwdmJ3UC1o?oc=5",
-   "source": "Secret Berlin",
-   "domain": "secretberlin.co",
-   "published": "2026-12-29T18:11:17+00:00"
-  },
-  {
-   "title": "Meet the North Alabama city that forever changed the course of American music",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlJ4TjhtWUI5UHZFbk11N093ZjdNLXlKQUVBLWJUb0xPR0UwMzhvMDlYN2JFd29RcnZlbGF1NVNYYndRZ1ZFWFRmOTM1OHk2cGtsSjFLQXRYUEtTcGVlRzFjd2d4Z1Y4VWJVU3JxLXQzYmJCamZoc0FNRHI2ZEJBc3IzZUFjdS1pcDlSalBtTDFyM2VSN0lkR05xYlRULWMyLVFr?oc=5",
-   "source": "256 Today",
-   "domain": "256today.com",
-   "published": "2026-12-29T18:00:16+00:00"
   }
  ],
  "costco": [
+  {
+   "title": "Costco December 28th 2026 Coupons",
+   "link": "https://www.costcoinsider.com/costco-december-28th-2026-coupons/",
+   "published": "2026-12-30T02:27:00+00:00",
+   "source": "Costco Insider"
+  },
   {
    "title": "Costco January 2027 Coupon Book",
    "link": "https://www.costcoinsider.com/costco-january-2027-coupon-book/",
@@ -534,12 +540,6 @@
    "title": "Costco November 2nd 2026 Coupons",
    "link": "https://www.costcoinsider.com/costco-november-2nd-2026-coupons/",
    "published": "2026-11-02T05:58:32+00:00",
-   "source": "Costco Insider"
-  },
-  {
-   "title": "Costco October 26th 2026 Coupons",
-   "link": "https://www.costcoinsider.com/costco-october-26th-2026-coupons/",
-   "published": "2026-10-26T23:25:37+00:00",
    "source": "Costco Insider"
   }
  ]
